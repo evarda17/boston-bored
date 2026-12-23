@@ -40,7 +40,7 @@ TYPE_MOODS = {
     "standup": ["shows"], "cinema": ["shows", "chill"], "other": [],
 }
 KEYWORD_MOODS = {
-    "dancing": ["dance", "party", "dj", "salsa", "bachata", "պար"],
+    "dancing": ["dance", "party", "dj ", "salsa", "bachata", "պարային", "պարեր", "պարի", "танц"],
     "lights": ["christmas", "new year", "ամանոր", "նոր տարի", "սուրբ ծնունդ", "новый год", "рождеств"],
     "art": ["exhibition", "ցուցահանդես", "выставк", "gallery"],
     "learn": ["master class", "workshop", "lecture", "մաստեր", "дасը", "лекци"],
@@ -87,12 +87,20 @@ def list_events(client) -> dict[str, str]:
     return found
 
 
+PRICE_WORDS = ["արժեք", "մուտքավճար", "տոմս", "price", "цена", "стоимость", "вход"]
+
+
 def parse_price(text: str) -> tuple[int, int]:
+    """Read prices only from the part of the text that talks about price (titles can hold numbers)."""
     t = text.lower()
-    if any(w in t for w in ["free", "անվճար", "бесплат", "մուտքն ազատ"]):
+    if any(w in t for w in ["անվճար", "free entry", "бесплатн", "մուտքն ազատ", "մուտքը ազատ"]):
         return 0, 0
-    nums = [int(n.replace(",", "").replace(" ", "")) for n in re.findall(r"\d[\d,\s]{2,}\d|\d{3,}", text)]
-    nums = [n for n in nums if 100 <= n <= 1_000_000]
+    starts = [t.find(w) for w in PRICE_WORDS if w in t]
+    if not starts:
+        return -1, -1
+    segment = text[min(starts): min(starts) + 160]
+    nums = [int(re.sub(r"[,\s]", "", n)) for n in re.findall(r"\d{1,3}(?:[,\s]\d{3})+|\d{3,6}", segment)]
+    nums = [n for n in nums if 500 <= n <= 500_000]
     return (min(nums), max(nums)) if nums else (-1, -1)
 
 
@@ -110,9 +118,9 @@ def moods_for(label: str, text: str) -> list[str]:
         for key, val in TYPE_MOODS.items():
             if key in label:
                 moods += val
-    low = text.lower()
+    low = f" {text.lower()} "
     for mood, words in KEYWORD_MOODS.items():
-        if any(w in low for w in words):
+        if any(re.search(rf"(?<!\w){re.escape(w.strip())}", low) for w in words):
             moods.append(mood)
     return list(dict.fromkeys(moods)) or ["shows"]
 
@@ -139,7 +147,9 @@ def parse_event(html: str, eid: str, label: str) -> dict | None:
     desc = re.sub(r"\s+", " ", desc)
     if len(desc) > 220:
         desc = desc[:217].rsplit(" ", 1)[0] + "…"
-    pmin, pmax = parse_price(price_text + " " + desc[:200])
+    pmin, pmax = parse_price(price_text)
+    if pmin < 0:
+        pmin, pmax = parse_price(desc)
     text = f"{title} {desc} {label}"
     company = ["friends", "date"]
     if any(w in text.lower() for w in FAMILY_WORDS) or label in ("for kids", "puppetry", "circus"):
