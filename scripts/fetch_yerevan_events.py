@@ -23,6 +23,7 @@ import httpx
 from bs4 import BeautifulSoup
 
 from scripts import souly_events, ticketon_events
+from scripts.translate_titles import add_translations
 
 BASE = "https://www.tomsarkgh.am"
 CATEGORIES = ["Concert", "Theater", "Opera-Ballet", "Clubs-pubs", "For-kids", "Other"]
@@ -232,6 +233,8 @@ def main() -> None:
     if len(events) < 5:
         raise SystemExit(f"Only {len(events)} events parsed; keeping the old file.")
     city["events"] = events
+    sent = add_translations(events)
+    print(f"Translated {sent} new title(s); the rest came from the cache or the title itself")
     city["source"] = {"name": "Tomsarkgh.am", "url": BASE, "updated": now.isoformat(timespec="minutes")}
     city["sources"] = [{"name": "Tomsarkgh.am", "url": BASE},
                        {"name": "TicketOn", "url": ticketon_events.BASE},
