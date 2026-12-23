@@ -194,13 +194,17 @@ function recommend(city, a, k = 5) {
 function why(e, start, city) {
   const tt = t();
   const bits = e.categories.filter((c) => state.answers.mood.includes(c)).slice(0, 2).map((c) => tt.mood[c]);
-  if (e.price_max === 0) bits.push(tt.free);
-  else if (e.price_min > 0) bits.push(e.price_min === e.price_max ? money(city, e.price_max)
-            : `${money(city, e.price_min)}–${money(city, e.price_max)}`);
   const area = city.areas.find((x) => x.value === e.area);
   if (area) bits.push(L(area.label));
   bits.push(start.toLocaleString(LOCALE[state.lang], { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: city.tz || undefined }));
   return bits.join(" · ");
+}
+
+function priceText(e, city) {
+  if (e.price_max === 0) return t().free;
+  if (e.price_min > 0) return e.price_min === e.price_max ? money(city, e.price_max)
+    : `${money(city, e.price_min)}–${money(city, e.price_max)}`;
+  return "";
 }
 
 // ---------- UI ----------
@@ -209,9 +213,11 @@ function header(city) {
     `<button data-city="${id}" class="${id === state.city ? "on" : ""}">${id === "boston" ? "Boston" : "Yerevan"}</button>`).join("");
   $("langs").innerHTML = [["en", "EN"], ["ru", "РУ"], ["hy", "ՀԱՅ"]].map(([id, label]) =>
     `<button data-lang="${id}" class="${id === state.lang ? "on" : ""}">${label}</button>`).join("");
-  document.querySelectorAll("[data-city]").forEach((b) => b.onclick = () => switchTo({ city: b.dataset.city }));
-  document.querySelectorAll("[data-lang]").forEach((b) => b.onclick = () => switchTo({ lang: b.dataset.lang }));
-  $("title").textContent = t().title(L(city.name));
+  document.querySelectorAll("#cities [data-city]").forEach((b) => b.onclick = () => switchTo({ city: b.dataset.city }));
+  document.querySelectorAll("#langs [data-lang]").forEach((b) => b.onclick = () => switchTo({ lang: b.dataset.lang }));
+  document.body.dataset.city = state.city;
+  const title = t().title(L(city.name));
+  $("title").innerHTML = title.endsWith("?") ? `${title.slice(0, -1)}<span class="q">?</span>` : title;
   $("subtitle").textContent = t().subtitle;
   $("note").innerHTML = city.source
     ? `${t().real} ${(city.sources || [city.source]).map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`).join(", ")} · ${new Date(city.source.updated).toLocaleDateString(LOCALE[state.lang])}`
@@ -267,8 +273,9 @@ function show(city) {
   const res = $("results"); res.classList.remove("hidden");
   const recs = recommend(city, state.answers);
   res.innerHTML = `<h2>${tt.results}</h2>` + (recs.length ? recs.map(({ e, start }) => `
-    <div class="card"><h3>${L(e.title)}</h3><p class="why">${why(e, start, city)}</p>
-    <p class="desc">${L(e.description)}</p><p class="venue">${e.venue}${e.url ? ` · <a href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}</p></div>`).join("")
+    <article class="card"><div class="body"><h3>${L(e.title)}</h3><p class="why">${why(e, start, city)}</p>
+    <p class="desc">${L(e.description)}</p><p class="venue">${e.venue}</p></div>
+    ${(e.url || priceText(e, city)) ? `<div class="stub"><span class="price">${priceText(e, city)}</span>${e.url ? `<a class="tix" href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}</div>` : ""}</article>`).join("")
     : `<p class="empty">${tt.none}</p>`) +
     `<div class="nav"><button class="btn ghost" id="again">${tt.again}</button></div>`;
   $("again").onclick = () => { state.step = 0; state.answers = { mood: [], company: [], when: [], budget: [], area: [], text: "" };
