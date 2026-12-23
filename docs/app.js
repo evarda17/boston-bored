@@ -1,0 +1,272 @@
+// Bored? — static web version (runs fully in the browser, no server).
+// Same ranking idea as the Python app: filter -> score (mood + text + company) -> diversify (MMR).
+
+const T = {
+  en: {
+    title: (c) => `Bored in ${c}?`,
+    subtitle: "Five quick questions, a short list of things to do.",
+    q: {
+      mood: ["What are you in the mood for?", "Pick as many as you like"],
+      company: ["Who's coming?", "Pick all that apply"],
+      when: ["When?", "Pick all that work"],
+      budget: ["Budget?", "Pick all that are OK"],
+      area: ["Where?", "Pick all that are close enough"],
+    },
+    mood: { dancing: "Dancing", live_music: "Live music", art: "Art & museums", markets: "Markets & shopping",
+            food_drink: "Food & drinks", shows: "Shows & comedy", outdoors: "Outdoors",
+            lights: "Light shows & seasonal", learn: "Learn something", chill: "Something chill" },
+    company: { solo: "Just me", date: "A date", friends: "Friends", family: "Family / kids" },
+    when: { now: "Right now", tonight: "Tonight", weekend: "This weekend", week: "Anytime this week" },
+    budget: { free: "Free", low: "Under", mid: "Under", any: "Doesn't matter" },
+    anywhere: "Anywhere", free: "Free",
+    next: "Next", back: "Back", show: "Show me ideas", again: "Start over",
+    placeholder: "Anything else? e.g. something cozy, with music",
+    finding: "Finding things to do…", results: "Here's what I'd do",
+    none: "Nothing matches all of that. Try widening the time or budget.",
+    note: "Test version with sample events (made up). Tell Eliza what you think!",
+  },
+  ru: {
+    title: (c) => `Скучно в ${c === "Бостон" ? "Бостоне" : "Ереване"}?`,
+    subtitle: "Пять быстрых вопросов и короткий список, чем заняться.",
+    q: {
+      mood: ["Чего хочется?", "Можно выбрать несколько"],
+      company: ["С кем идёте?", "Выберите всё, что подходит"],
+      when: ["Когда?", "Выберите всё, что подходит"],
+      budget: ["Бюджет?", "Выберите всё, что подходит"],
+      area: ["Где?", "Выберите районы, куда удобно"],
+    },
+    mood: { dancing: "Танцы", live_music: "Живая музыка", art: "Искусство и музеи", markets: "Ярмарки и шопинг",
+            food_drink: "Еда и напитки", shows: "Шоу и комедия", outdoors: "На свежем воздухе",
+            lights: "Огни и праздники", learn: "Узнать новое", chill: "Что-то спокойное" },
+    company: { solo: "Один / одна", date: "Свидание", friends: "С друзьями", family: "С семьёй / детьми" },
+    when: { now: "Прямо сейчас", tonight: "Сегодня вечером", weekend: "В выходные", week: "На этой неделе" },
+    budget: { free: "Бесплатно", low: "До", mid: "До", any: "Неважно" },
+    anywhere: "Где угодно", free: "Бесплатно",
+    next: "Дальше", back: "Назад", show: "Показать идеи", again: "Начать заново",
+    placeholder: "Что-нибудь ещё? Например: уютно, с музыкой",
+    finding: "Ищем, чем заняться…", results: "Вот что я бы выбрала",
+    none: "Ничего не подходит под всё сразу. Попробуйте расширить время или бюджет.",
+    note: "Тестовая версия с примерами событий (придуманными). Расскажите Элизе, что думаете!",
+  },
+  hy: {
+    title: (c) => `Ձանձրանո՞ւմ ես ${c === "Բոստոն" ? "Բոստոնում" : "Երևանում"}`,
+    subtitle: "Հինգ արագ հարց և կարճ ցուցակ, թե ինչով զբաղվել։",
+    q: {
+      mood: ["Ինչի՞ տրամադրություն ունես", "Կարող ես ընտրել մի քանիսը"],
+      company: ["Ո՞ւմ հետ ես գնում", "Ընտրիր բոլոր համապատասխանները"],
+      when: ["Ե՞րբ", "Ընտրիր բոլոր հարմարները"],
+      budget: ["Բյուջե՞", "Ընտրիր բոլոր հարմարները"],
+      area: ["Որտե՞ղ", "Ընտրիր մոտ թաղամասերը"],
+    },
+    mood: { dancing: "Պար", live_music: "Կենդանի երաժշտություն", art: "Արվեստ և թանգարաններ", markets: "Տոնավաճառներ և գնումներ",
+            food_drink: "Ուտելիք և խմիչք", shows: "Ներկայացումներ և հումոր", outdoors: "Բացօթյա",
+            lights: "Լույսեր և տոներ", learn: "Նոր բան սովորել", chill: "Ինչ-որ հանգիստ բան" },
+    company: { solo: "Մենակ", date: "Ժամադրություն", friends: "Ընկերներով", family: "Ընտանիքով / երեխաներով" },
+    when: { now: "Հենց հիմա", tonight: "Այսօր երեկոյան", weekend: "Հանգստյան օրերին", week: "Այս շաբաթ" },
+    budget: { free: "Անվճար", low: "Մինչև", mid: "Մինչև", any: "Միևնույն է" },
+    anywhere: "Ցանկացած տեղ", free: "Անվճար",
+    next: "Առաջ", back: "Հետ", show: "Ցույց տուր գաղափարներ", again: "Սկսել նորից",
+    placeholder: "Ուրիշ բան? Օրինակ՝ հարմարավետ, երաժշտությամբ",
+    finding: "Փնտրում եմ…", results: "Ահա թե ինչ կընտրեի",
+    none: "Ոչինչ չի համապատասխանում ամեն ինչին։ Փորձիր ընդլայնել ժամը կամ բյուջեն։",
+    note: "Փորձնական տարբերակ՝ օրինակ միջոցառումներով (հորինված)։ Ասա Էլիզային, թե ինչ ես կարծում։",
+  },
+};
+const LOCALE = { en: "en-US", ru: "ru-RU", hy: "hy-AM" };
+const W = { mood: 0.55, text: 0.25, company: 0.20 };
+
+const params = new URLSearchParams(location.search);
+const state = {
+  city: params.get("city") === "yerevan" ? "yerevan" : (params.get("city") || "boston"),
+  lang: params.get("lang") || ((navigator.language || "en").slice(0, 2) in T ? navigator.language.slice(0, 2) : "en"),
+  data: {}, step: 0,
+  answers: { mood: [], company: [], when: [], budget: [], area: [], text: "" },
+};
+const $ = (id) => document.getElementById(id);
+const t = () => T[state.lang];
+const L = (obj) => (obj && (obj[state.lang] || obj.en)) || "";
+
+async function loadCity(id) {
+  if (!state.data[id]) state.data[id] = await (await fetch(`data/${id}.json`)).json();
+  return state.data[id];
+}
+
+function money(city, n) {
+  const v = n.toLocaleString(LOCALE[state.lang]);
+  return city.currency_after ? `${v} ${city.currency}` : `${city.currency}${v}`;
+}
+
+function questions(city) {
+  const tt = t();
+  const opts = (group, keys) => keys.map((k) => ({ value: k, label: tt[group][k] }));
+  return [
+    { key: "mood", options: opts("mood", Object.keys(tt.mood)) },
+    { key: "company", options: opts("company", Object.keys(tt.company)) },
+    { key: "when", options: opts("when", Object.keys(tt.when)) },
+    { key: "budget", options: [
+      { value: "free", label: tt.budget.free },
+      { value: "low", label: `${tt.budget.low} ${money(city, city.budgets.low)}` },
+      { value: "mid", label: `${tt.budget.mid} ${money(city, city.budgets.mid)}` },
+      { value: "any", label: tt.budget.any }] },
+    { key: "area", options: [...city.areas.map((a) => ({ value: a.value, label: L(a.label) })),
+                             { value: "anywhere", label: tt.anywhere }] },
+  ];
+}
+
+// ---------- recommender ----------
+function eventTimes(e, today) {
+  const [h, m] = e.start_time.split(":").map(Number);
+  const start = new Date(today); start.setDate(start.getDate() + e.day_offset); start.setHours(h, m, 0, 0);
+  return { start, end: new Date(start.getTime() + e.hours * 3600e3) };
+}
+
+function windows(choices, now) {
+  const list = choices.length ? choices : ["week"];
+  const dayEnd = new Date(now); dayEnd.setHours(23, 59, 0, 0);
+  return list.map((c) => {
+    if (c === "now") return [new Date(now - 3600e3), new Date(+now + 4 * 3600e3)];
+    if (c === "tonight") { const s = new Date(now); s.setHours(17, 0, 0, 0); return [new Date(Math.max(now, s)), dayEnd]; }
+    if (c === "weekend") {
+      const sat = new Date(now); sat.setHours(0, 0, 0, 0);
+      const dow = now.getDay(); // 0 Sun ... 6 Sat
+      sat.setDate(sat.getDate() + (dow === 0 ? -1 : 6 - dow));
+      const end = new Date(sat); end.setDate(end.getDate() + 2); end.setMinutes(-1);
+      return [new Date(Math.max(now, sat)), end];
+    }
+    return [now, new Date(+now + 7 * 864e5)];
+  });
+}
+
+function passes(e, a, city, now, today) {
+  const { start } = eventTimes(e, today);
+  if (!windows(a.when, now).some(([s, f]) => start >= s && start <= f)) return false;
+  if (a.budget.length) {
+    const caps = { free: 0, low: city.budgets.low, mid: city.budgets.mid, any: Infinity };
+    const cap = Math.max(...a.budget.map((b) => caps[b]));
+    if (e.price_min > cap) return false;
+  }
+  const areas = a.area.filter((x) => x !== "anywhere");
+  if (areas.length && !a.area.includes("anywhere") && !areas.includes(e.area)) return false;
+  return true;
+}
+
+const words = (s) => (s || "").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || [];
+
+function textScore(e, query) {
+  const q = new Set(words(query));
+  if (!q.size) return 0;
+  const ev = new Set(words(`${L(e.title)} ${L(e.description)} ${e.title.en} ${e.description.en}`));
+  let hit = 0; q.forEach((w) => { if ([...ev].some((x) => x.startsWith(w) || w.startsWith(x))) hit++; });
+  return hit / q.size;
+}
+
+function recommend(city, a, k = 5) {
+  const now = new Date(), today = new Date(); today.setHours(0, 0, 0, 0);
+  const tt = t();
+  const query = [...a.mood.map((m) => tt.mood[m]), ...a.company.map((c) => tt.company[c]), a.text].join(" ");
+  const scored = city.events.filter((e) => passes(e, a, city, now, today)).map((e) => {
+    const mood = a.mood.length ? a.mood.filter((m) => e.categories.includes(m)).length / a.mood.length : 0.5;
+    const comp = a.company.length ? (a.company.some((c) => e.company.includes(c)) ? 1 : 0) : 0.5;
+    return { e, s: W.mood * mood + W.text * textScore(e, query) + W.company * comp };
+  }).sort((x, y) => y.s - x.s);
+  const chosen = [];
+  while (scored.length && chosen.length < k) {
+    let best = 0, bestVal = -Infinity;
+    scored.forEach((c, i) => {
+      const overlap = chosen.length ? Math.max(...chosen.map((d) => {
+        const A = new Set(c.e.categories), B = new Set(d.e.categories);
+        const inter = [...A].filter((x) => B.has(x)).length;
+        return inter / new Set([...A, ...B]).size;
+      })) : 0;
+      const val = 0.8 * c.s - 0.2 * overlap;
+      if (val > bestVal) { bestVal = val; best = i; }
+    });
+    chosen.push(scored.splice(best, 1)[0]);
+  }
+  return chosen.map(({ e }) => ({ e, start: eventTimes(e, today).start }));
+}
+
+function why(e, start, city) {
+  const tt = t();
+  const bits = e.categories.filter((c) => state.answers.mood.includes(c)).slice(0, 2).map((c) => tt.mood[c]);
+  bits.push(e.price_max === 0 ? tt.free : e.price_min === e.price_max ? money(city, e.price_max)
+            : `${money(city, e.price_min)}–${money(city, e.price_max)}`);
+  const area = city.areas.find((x) => x.value === e.area);
+  if (area) bits.push(L(area.label));
+  bits.push(start.toLocaleString(LOCALE[state.lang], { weekday: "short", hour: "numeric", minute: "2-digit" }));
+  return bits.join(" · ");
+}
+
+// ---------- UI ----------
+function header(city) {
+  $("cities").innerHTML = ["boston", "yerevan"].map((id) =>
+    `<button data-city="${id}" class="${id === state.city ? "on" : ""}">${id === "boston" ? "Boston" : "Yerevan"}</button>`).join("");
+  $("langs").innerHTML = [["en", "EN"], ["ru", "РУ"], ["hy", "ՀԱՅ"]].map(([id, label]) =>
+    `<button data-lang="${id}" class="${id === state.lang ? "on" : ""}">${label}</button>`).join("");
+  document.querySelectorAll("[data-city]").forEach((b) => b.onclick = () => switchTo({ city: b.dataset.city }));
+  document.querySelectorAll("[data-lang]").forEach((b) => b.onclick = () => switchTo({ lang: b.dataset.lang }));
+  $("title").textContent = t().title(L(city.name));
+  $("subtitle").textContent = t().subtitle;
+  $("note").textContent = t().note;
+  document.documentElement.lang = state.lang;
+  document.title = t().title(L(city.name));
+}
+
+async function switchTo(change) {
+  if (change.city && change.city !== state.city) {
+    state.city = change.city; state.step = 0;
+    state.answers = { mood: [], company: [], when: [], budget: [], area: [], text: "" };
+  }
+  if (change.lang) state.lang = change.lang;
+  const p = new URLSearchParams({ city: state.city, lang: state.lang });
+  history.replaceState(null, "", `?${p}`);
+  $("results").classList.add("hidden"); $("quiz").classList.remove("hidden");
+  render();
+}
+
+async function render() {
+  const city = await loadCity(state.city);
+  header(city);
+  const qs = questions(city), q = qs[state.step], last = state.step === qs.length - 1, tt = t();
+  $("bar").style.width = `${(state.step / qs.length) * 100}%`;
+  const chosen = state.answers[q.key];
+  $("quiz").innerHTML = `
+    <h2>${tt.q[q.key][0]}</h2><p class="hint">${tt.q[q.key][1]}</p>
+    <div class="chips">${q.options.map((o) =>
+      `<button class="chip" aria-pressed="${chosen.includes(o.value)}" data-v="${o.value}">${o.label}</button>`).join("")}</div>
+    ${last ? `<textarea id="free" placeholder="${tt.placeholder}">${state.answers.text}</textarea>` : ""}
+    <div class="nav">
+      ${state.step > 0 ? `<button class="btn ghost" id="back">${tt.back}</button>` : "<span></span>"}
+      <button class="btn primary" id="next">${last ? tt.show : tt.next}</button>
+    </div>`;
+  document.querySelectorAll(".chip").forEach((b) => b.onclick = () => {
+    const list = state.answers[q.key], i = list.indexOf(b.dataset.v);
+    i >= 0 ? list.splice(i, 1) : list.push(b.dataset.v);
+    b.setAttribute("aria-pressed", i < 0);
+  });
+  if ($("back")) $("back").onclick = () => { state.step--; render(); };
+  $("next").onclick = () => {
+    if ($("free")) state.answers.text = $("free").value;
+    if (last) return show(city);
+    state.step++; render();
+  };
+}
+
+function show(city) {
+  const tt = t();
+  $("bar").style.width = "100%";
+  $("quiz").classList.add("hidden");
+  const res = $("results"); res.classList.remove("hidden");
+  const recs = recommend(city, state.answers);
+  res.innerHTML = `<h2>${tt.results}</h2>` + (recs.length ? recs.map(({ e, start }) => `
+    <div class="card"><h3>${L(e.title)}</h3><p class="why">${why(e, start, city)}</p>
+    <p class="desc">${L(e.description)}</p><p class="venue">${e.venue}</p></div>`).join("")
+    : `<p class="empty">${tt.none}</p>`) +
+    `<div class="nav"><button class="btn ghost" id="again">${tt.again}</button></div>`;
+  $("again").onclick = () => { state.step = 0; state.answers = { mood: [], company: [], when: [], budget: [], area: [], text: "" };
+    res.classList.add("hidden"); $("quiz").classList.remove("hidden"); render(); };
+}
+
+if (!(state.lang in T)) state.lang = "en";
+if (!["boston", "yerevan"].includes(state.city)) state.city = "boston";
+render();

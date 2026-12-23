@@ -8,9 +8,19 @@ A small web app that asks five quick questions and suggests a short list of thin
   <img src="docs/results.png" width="280" alt="Results screen">
 </p>
 
+**Try it on your phone:** https://evarda17.github.io/boston-bored/ — Boston and Yerevan, in English, Russian and Armenian (sample events).
+
 ## Why
 
 Event sites show you everything at once. This app keeps it simple: tell it your mood, who you're with, when, your budget and where. It returns **five varied ideas**, each with a one-line reason. Every question is multi-select, because "I'm up for dancing *or* food" is how people actually decide.
+
+## Web version
+
+`docs/` holds a browser-only version (plain HTML and JavaScript, no server) that GitHub Pages hosts for free. It uses the same ranking idea as the Python app, with simpler keyword text matching instead of TF-IDF, and supports more than one city:
+
+- **Cities:** Boston and Yerevan (`docs/data/<city>.json`)
+- **Languages:** English, Russian and Armenian
+- **Links:** `?city=yerevan&lang=ru` opens Yerevan in Russian
 
 ## Quick start
 
@@ -94,7 +104,7 @@ Both run automatically on every push.
 
 - Pilot with friends in Boston and use their feedback as test data
 - Add more Boston event sources
-- A second city: Yerevan
+- Real events for Yerevan
 
 ---
 
