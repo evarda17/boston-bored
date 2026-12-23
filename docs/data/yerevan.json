@@ -2068,6 +2068,32 @@
    "type": "concert"
   },
   {
+   "id": "s28fc3df912302020",
+   "title": {
+    "en": "Reza Pishro"
+   },
+   "description": {
+    "en": "Warmup: - DJ Sarmen - DJ Vahid Zandavar Questions: +374 99 955 225"
+   },
+   "categories": [
+    "live_music",
+    "dancing",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-30T20:20:00+04:00",
+   "hours": 3,
+   "venue": "Souly Music Hall",
+   "area": "kentron",
+   "price_min": 23000,
+   "price_max": 23000,
+   "url": "https://esora.app/en/events/reza-pishro-28fc3df9",
+   "type": "concert"
+  },
+  {
    "id": "t46147",
    "title": {
     "en": "Opera Ball / Օպերա Բալլ"
@@ -2166,6 +2192,32 @@
    "price_min": -1,
    "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51803",
+   "type": "concert"
+  },
+  {
+   "id": "sf316ee9912312200",
+   "title": {
+    "en": "New Year Night 2027"
+   },
+   "description": {
+    "en": "New Year's Eve celebration featuring live performances and entertainment until morning: • Disco Show with Lilion • The Icon tribute show by Mark Alex • Folk Funk Show with Harut Arshakyan • Guest artists: Razmik…"
+   },
+   "categories": [
+    "live_music",
+    "lights",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-31T22:00:00+04:00",
+   "hours": 3,
+   "venue": "Souly Music Hall",
+   "area": "kentron",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://esora.app/en/events/new-years-eve-celebration-f316ee99",
    "type": "concert"
   },
   {
@@ -2488,12 +2540,72 @@
    "price_max": 5000,
    "url": "https://www.tomsarkgh.am/en/event/44954",
    "type": "opera"
+  },
+  {
+   "id": "s0aabcffc02071900",
+   "title": {
+    "en": "Magamet Dzybov"
+   },
+   "description": {
+    "en": "Magamet Dzybov performs in Yerevan for the first time, featuring a mix of lyrical ballads and Caucasian rhythms, including hits such as \"Queen of Spades\", \"Russian Roulette\", \"Lalebi\", and \"Ne moya\". Questions: +374…"
+   },
+   "categories": [
+    "live_music",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-02-07T19:00:00+04:00",
+   "hours": 3,
+   "venue": "Souly Music Hall",
+   "area": "kentron",
+   "price_min": 15000,
+   "price_max": 15000,
+   "url": "https://esora.app/en/events/magamet-dzibovy-souly-music-hall-um-0aabcffc",
+   "type": "concert"
+  },
+  {
+   "id": "s8b0bfd9002201900",
+   "title": {
+    "en": "Eldar Dalgatov"
+   },
+   "description": {
+    "en": "Eldar Dalgatov performs in Yerevan for the first time. The concert features his popular hits, including \"Milashka\", \"Razbila Serdtse\", \"Polyubil\", \"Slyozy\", \"Shokoladka\", and \"Ne svodi s uma\", alongside new tracks…"
+   },
+   "categories": [
+    "live_music",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-02-20T19:00:00+04:00",
+   "hours": 3,
+   "venue": "Souly Music Hall",
+   "area": "kentron",
+   "price_min": 15000,
+   "price_max": 15000,
+   "url": "https://esora.app/en/events/eldar-dalgatovn-arajin-angam-yerevanum-8b0bfd90",
+   "type": "concert"
   }
  ],
  "source": {
   "name": "Tomsarkgh.am",
   "url": "https://www.tomsarkgh.am",
-  "updated": "2026-12-23T07:13+04:00"
+  "updated": "2026-12-23T07:59+04:00"
  },
- "tz": "Asia/Yerevan"
+ "tz": "Asia/Yerevan",
+ "sources": [
+  {
+   "name": "Tomsarkgh.am",
+   "url": "https://www.tomsarkgh.am"
+  },
+  {
+   "name": "esora.app (Souly Music Hall)",
+   "url": "https://esora.app/en/organizers/souly-music-hall"
+  }
+ ]
 }
