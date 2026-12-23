@@ -132,31 +132,6 @@
    "type": "conferences/seminars/lectures"
   },
   {
-   "id": "bgrationconsultations",
-   "title": {
-    "en": "Free Immigration Consultations"
-   },
-   "description": {
-    "en": "Ask an immigration lawyer for advice. Do you need immigration advice from a lawyer? The Mayor’s Office for Immigrant Advancement offers free immigration consultations on the first and third Wednesday of every month…"
-   },
-   "categories": [
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-06T12:00:00-05:00",
-   "hours": 6,
-   "venue": "By phone only",
-   "area": "",
-   "price_min": 0,
-   "price_max": 0,
-   "url": "https://www.boston.gov/calendar/free-immigration-consultations",
-   "type": "city event"
-  },
-  {
    "id": "m54660720169512",
    "title": {
     "en": "MIT Japan Program Ikebana Workshop"
@@ -314,7 +289,7 @@
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-23T00:17-05:00"
+  "updated": "2026-12-23T00:20-05:00"
  },
  "sources": [
   {
