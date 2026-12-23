@@ -81,6 +81,136 @@
    "type": "city event"
   },
   {
+   "id": "ddantes-sat1226",
+   "title": {
+    "en": "Dante's Salsa & Bachata"
+   },
+   "description": {
+    "en": "Beginner-friendly salsa & bachata class 9–10pm, then social dancing (salsa, bachata, merengue) until about 1am. 21+, full bar. Some Saturdays are special theme parties: check before going. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T20:40:00-05:00",
+   "hours": 4.3,
+   "venue": "Dante Alighieri Society, 41 Hampshire St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.salsavida.com/event/massachusetts/cambridge/dantes-salsa-bachata/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-sat1226",
+   "title": {
+    "en": "Bachata/Salsa Saturdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 9:15–10:15pm, then Boston's biggest weekly Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T21:15:00-05:00",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-sun1227",
+   "title": {
+    "en": "Bachata Sundays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 7:15–8:45pm, practice dancing until 9:45pm. 18+. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-27T19:15:00-05:00",
+   "hours": 2.5,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-mon1228",
+   "title": {
+    "en": "Bachata Mondays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 8:15–9:15pm, then social dancing until midnight. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-28T20:15:00-05:00",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-tue1229",
+   "title": {
+    "en": "Salsa/Bachata Tuesdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 8:15–9:45pm, social until 11:30pm. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-29T20:15:00-05:00",
+   "hours": 3.25,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
    "id": "bbeginningboston",
    "title": {
     "en": "Beginning Boston"
@@ -105,6 +235,162 @@
    "price_max": -1,
    "url": "https://www.boston.gov/calendar/beginning-boston",
    "type": "city event"
+  },
+  {
+   "id": "dhavana-fri0101",
+   "title": {
+    "en": "Friday Night Bachata/Salsa at Havana Club"
+   },
+   "description": {
+    "en": "Beginner and intermediate lessons 9:15–10:15pm, then a big Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-01T21:15:00-05:00",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "ddantes-sat0102",
+   "title": {
+    "en": "Dante's Salsa & Bachata"
+   },
+   "description": {
+    "en": "Beginner-friendly salsa & bachata class 9–10pm, then social dancing (salsa, bachata, merengue) until about 1am. 21+, full bar. Some Saturdays are special theme parties: check before going. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-02T20:40:00-05:00",
+   "hours": 4.3,
+   "venue": "Dante Alighieri Society, 41 Hampshire St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.salsavida.com/event/massachusetts/cambridge/dantes-salsa-bachata/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-sat0102",
+   "title": {
+    "en": "Bachata/Salsa Saturdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 9:15–10:15pm, then Boston's biggest weekly Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-02T21:15:00-05:00",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-sun0103",
+   "title": {
+    "en": "Bachata Sundays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 7:15–8:45pm, practice dancing until 9:45pm. 18+. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-03T19:15:00-05:00",
+   "hours": 2.5,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-mon0104",
+   "title": {
+    "en": "Bachata Mondays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 8:15–9:15pm, then social dancing until midnight. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-04T20:15:00-05:00",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-tue0105",
+   "title": {
+    "en": "Salsa/Bachata Tuesdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 8:15–9:45pm, social until 11:30pm. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T20:15:00-05:00",
+   "hours": 3.25,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   },
   {
    "id": "m54666417647588",
@@ -209,6 +495,84 @@
    "type": "iap (independent activities period)"
   },
   {
+   "id": "dhavana-thu0107",
+   "title": {
+    "en": "Bachata Thursdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 8:45–9:45pm, dance party until 12:30. 21+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-07T20:45:00-05:00",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dtambo-monthly0108",
+   "title": {
+    "en": "Tambo Salsa Social (Salsa y Control)"
+   },
+   "description": {
+    "en": "Monthly Friday social: salsa class 8:45pm, then DJ Sonerito's salsa & bachata mix 9:30pm–1am. $20 class + social, $15 social only. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-08T20:30:00-05:00",
+   "hours": 4.5,
+   "venue": "Dante Alighieri Society, 41 Hampshire St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 20,
+   "url": "https://www.salsaycontrol.com/events",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-fri0108",
+   "title": {
+    "en": "Friday Night Bachata/Salsa at Havana Club"
+   },
+   "description": {
+    "en": "Beginner and intermediate lessons 9:15–10:15pm, then a big Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-08T21:15:00-05:00",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
    "id": "m54036631812629",
    "title": {
     "en": "Drop-In Chess"
@@ -233,6 +597,84 @@
    "price_max": -1,
    "url": "https://calendar.mit.edu/event/mit-museum-drop-in-chess",
    "type": "meetings/gatherings"
+  },
+  {
+   "id": "ddantes-sat0109",
+   "title": {
+    "en": "Dante's Salsa & Bachata"
+   },
+   "description": {
+    "en": "Beginner-friendly salsa & bachata class 9–10pm, then social dancing (salsa, bachata, merengue) until about 1am. 21+, full bar. Some Saturdays are special theme parties: check before going. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-09T20:40:00-05:00",
+   "hours": 4.3,
+   "venue": "Dante Alighieri Society, 41 Hampshire St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.salsavida.com/event/massachusetts/cambridge/dantes-salsa-bachata/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-sat0109",
+   "title": {
+    "en": "Bachata/Salsa Saturdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 9:15–10:15pm, then Boston's biggest weekly Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-09T21:15:00-05:00",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-sun0110",
+   "title": {
+    "en": "Bachata Sundays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 7:15–8:45pm, practice dancing until 9:45pm. 18+. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-10T19:15:00-05:00",
+   "hours": 2.5,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   },
   {
    "id": "m54527775264201",
@@ -260,6 +702,84 @@
    "type": "iap (independent activities period)"
   },
   {
+   "id": "dryt-salsa-monwed0111",
+   "title": {
+    "en": "Beginner Salsa class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner salsa series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-11T19:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
+  },
+  {
+   "id": "dryt-bachata-monwed0111",
+   "title": {
+    "en": "Beginner Bachata class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner bachata series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-11T20:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
+  },
+  {
+   "id": "dhavana-mon0111",
+   "title": {
+    "en": "Bachata Mondays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 8:15–9:15pm, then social dancing until midnight. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-11T20:15:00-05:00",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
    "id": "m54527775264201",
    "title": {
     "en": "Adventures in Scanning Electron Microscopy"
@@ -283,13 +803,191 @@
    "price_max": -1,
    "url": "https://calendar.mit.edu/event/adventures-in-scanning-electron-microscopy-5267",
    "type": "iap (independent activities period)"
+  },
+  {
+   "id": "dhavana-tue0112",
+   "title": {
+    "en": "Salsa/Bachata Tuesdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 8:15–9:45pm, social until 11:30pm. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-12T20:15:00-05:00",
+   "hours": 3.25,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "m54657664587557",
+   "title": {
+    "en": "MIT VMS Boot Camp: Enterprise B2B Sales for Startups IAP 2027"
+   },
+   "description": {
+    "en": "MIT Venture Mentoring Service IAP BOOT CAMP: Enterprise B2B Sales for Startups Where: Hybrid In Person @ MIT iHQ (E38, 292 Main Street), 7th Floor and Zoom When: Wednesday, January 13, and Thursday, January 14, from…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-13T09:30:00-05:00",
+   "hours": 5,
+   "venue": "MIT Building E38 + Zoom (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterprise-b2b-sales-for-startups",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "m51251276953629",
+   "title": {
+    "en": "Build for Ukraine 2027 (EC.S01/EC.S11)"
+   },
+   "description": {
+    "en": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-13T10:00:00-05:00",
+   "hours": 4,
+   "venue": "Building E38 (MIT Welcome Center) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11",
+   "type": "workshops/fairs"
+  },
+  {
+   "id": "m54666417647588",
+   "title": {
+    "en": "Disagreeing Well"
+   },
+   "description": {
+    "en": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-13T11:00:00-05:00",
+   "hours": 2,
+   "venue": "Building W11 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/disagreeing-well-8296",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "bnrollmentassistance0",
+   "title": {
+    "en": "MassHealth Enrollment Assistance"
+   },
+   "description": {
+    "en": "Changes are coming to MassHealth in 2027. If you received a message from MassHealth about your coverage, the Mayor’s Health Line can help. Trained staff can help you figure out what you need to qualify for…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-13T11:00:00-05:00",
+   "hours": 5,
+   "venue": "Boston City Hall",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/calendar/masshealth-enrollment-assistance-0",
+   "type": "city event"
+  },
+  {
+   "id": "dryt-salsa-monwed0113",
+   "title": {
+    "en": "Beginner Salsa class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner salsa series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-13T19:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
+  },
+  {
+   "id": "dryt-bachata-monwed0113",
+   "title": {
+    "en": "Beginner Bachata class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner bachata series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-13T20:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-23T00:20-05:00"
+  "updated": "2026-12-23T12:06-05:00"
  },
  "sources": [
   {
@@ -299,6 +997,10 @@
   {
    "name": "City of Boston",
    "url": "https://www.boston.gov/events"
+  },
+  {
+   "name": "dance studios' own sites",
+   "url": "https://www.havanaclubsalsa.com/"
   }
  ]
 }
