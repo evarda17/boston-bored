@@ -1,45 +1,252 @@
 {
  "_about": "Regular Latin dance nights, entered by hand from each organizer's own website (checked 2026-12-23). The refresh turns these into dated events for the next 3 weeks. Re-check each 'checked' date every month or two.",
  "series": [
-  {"id": "havana-mon", "title": "Bachata Mondays at Havana Club", "weekday": 0, "start": "20:15", "hours": 3.75,
-   "venue": "Havana Club, 288 Green St", "area": "cambridge_somerville", "price": [15, 15],
+  {
+   "id": "havana-mon",
+   "title": "Bachata Mondays at Havana Club",
+   "weekday": 0,
+   "start": "20:15",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    15
+   ],
    "description": "Bachata lessons 8:15–9:15pm, then social dancing until midnight. 18+. Bring cash for admission.",
-   "url": "https://www.havanaclubsalsa.com/", "checked": "2026-12-23", "skip": []},
-  {"id": "havana-tue", "title": "Salsa/Bachata Tuesdays at Havana Club", "weekday": 1, "start": "20:15", "hours": 3.25,
-   "venue": "Havana Club, 288 Green St", "area": "cambridge_somerville", "price": [15, 15],
+   "url": "https://www.havanaclubsalsa.com/",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "havana-tue",
+   "title": "Salsa/Bachata Tuesdays at Havana Club",
+   "weekday": 1,
+   "start": "20:15",
+   "hours": 3.25,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    15
+   ],
    "description": "Lessons 8:15–9:45pm, social until 11:30pm. 18+. Bring cash for admission.",
-   "url": "https://www.havanaclubsalsa.com/", "checked": "2026-12-23", "skip": []},
-  {"id": "havana-thu", "title": "Bachata Thursdays at Havana Club", "weekday": 3, "start": "20:45", "hours": 3.75,
-   "venue": "Havana Club, 288 Green St", "area": "cambridge_somerville", "price": [15, 15],
+   "url": "https://www.havanaclubsalsa.com/",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "havana-thu",
+   "title": "Bachata Thursdays at Havana Club",
+   "weekday": 3,
+   "start": "20:45",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    15
+   ],
    "description": "Lessons 8:45–9:45pm, dance party until 12:30. 21+. Bring cash for admission.",
-   "url": "https://www.havanaclubsalsa.com/", "checked": "2026-12-23", "skip": ["2026-12-24", "2026-12-31"]},
-  {"id": "havana-fri", "title": "Friday Night Bachata/Salsa at Havana Club", "weekday": 4, "start": "21:15", "hours": 4.75,
-   "venue": "Havana Club, 288 Green St", "area": "cambridge_somerville", "price": [15, 15],
+   "url": "https://www.havanaclubsalsa.com/",
+   "checked": "2026-12-23",
+   "skip": [
+    "2026-12-24",
+    "2026-12-31"
+   ]
+  },
+  {
+   "id": "havana-fri",
+   "title": "Friday Night Bachata/Salsa at Havana Club",
+   "weekday": 4,
+   "start": "21:15",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    15
+   ],
    "description": "Beginner and intermediate lessons 9:15–10:15pm, then a big Latin dance party until 2am. 21+. Bring cash.",
-   "url": "https://www.havanaclubsalsa.com/", "checked": "2026-12-23", "skip": ["2026-12-25"]},
-  {"id": "havana-sat", "title": "Bachata/Salsa Saturdays at Havana Club", "weekday": 5, "start": "21:15", "hours": 4.75,
-   "venue": "Havana Club, 288 Green St", "area": "cambridge_somerville", "price": [15, 15],
+   "url": "https://www.havanaclubsalsa.com/",
+   "checked": "2026-12-23",
+   "skip": [
+    "2026-12-25"
+   ]
+  },
+  {
+   "id": "havana-sat",
+   "title": "Bachata/Salsa Saturdays at Havana Club",
+   "weekday": 5,
+   "start": "21:15",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    15
+   ],
    "description": "Lessons 9:15–10:15pm, then Boston's biggest weekly Latin dance party until 2am. 21+. Bring cash.",
-   "url": "https://www.havanaclubsalsa.com/", "checked": "2026-12-23", "skip": []},
-  {"id": "havana-sun", "title": "Bachata Sundays at Havana Club", "weekday": 6, "start": "19:15", "hours": 2.5,
-   "venue": "Havana Club, 288 Green St", "area": "cambridge_somerville", "price": [15, 15],
+   "url": "https://www.havanaclubsalsa.com/",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "havana-sun",
+   "title": "Bachata Sundays at Havana Club",
+   "weekday": 6,
+   "start": "19:15",
+   "hours": 2.5,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    15
+   ],
    "description": "Bachata lessons 7:15–8:45pm, practice dancing until 9:45pm. 18+.",
-   "url": "https://www.havanaclubsalsa.com/", "checked": "2026-12-23", "skip": []},
-  {"id": "dantes-sat", "title": "Dante's Salsa & Bachata", "weekday": 5, "start": "20:40", "hours": 4.3,
-   "venue": "Dante Alighieri Society, 41 Hampshire St", "area": "cambridge_somerville", "price": [15, 15],
+   "url": "https://www.havanaclubsalsa.com/",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "dantes-sat",
+   "title": "Dante's Salsa & Bachata",
+   "weekday": 5,
+   "start": "20:40",
+   "hours": 4.3,
+   "venue": "Dante Alighieri Society, 41 Hampshire St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    15
+   ],
    "description": "Beginner-friendly salsa & bachata class 9–10pm, then social dancing (salsa, bachata, merengue) until about 1am. 21+, full bar. Some Saturdays are special theme parties: check before going.",
-   "url": "https://www.salsavida.com/event/massachusetts/cambridge/dantes-salsa-bachata/", "checked": "2026-12-23", "skip": []},
-  {"id": "tambo-monthly", "title": "Tambo Salsa Social (Salsa y Control)", "nth_weekday": [4, 2], "start": "20:30", "hours": 4.5,
-   "venue": "Dante Alighieri Society, 41 Hampshire St", "area": "cambridge_somerville", "price": [15, 20],
+   "url": "https://www.salsavida.com/event/massachusetts/cambridge/dantes-salsa-bachata/",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "tambo-monthly",
+   "title": "Tambo Salsa Social (Salsa y Control)",
+   "nth_weekday": [
+    4,
+    2
+   ],
+   "start": "20:30",
+   "hours": 4.5,
+   "venue": "Dante Alighieri Society, 41 Hampshire St",
+   "area": "cambridge_somerville",
+   "price": [
+    15,
+    20
+   ],
    "description": "Monthly Friday social: salsa class 8:45pm, then DJ Sonerito's salsa & bachata mix 9:30pm–1am. $20 class + social, $15 social only.",
-   "url": "https://www.salsaycontrol.com/events", "checked": "2026-12-23", "skip": []},
-  {"id": "ryt-salsa-monwed", "title": "Beginner Salsa class at Rumba y Timbal", "weekdays": [0, 2], "start": "19:00", "hours": 1,
-   "venue": "Rumba y Timbal, 7 Temple St", "area": "cambridge_somerville", "price": [70, 70], "from": "2027-01-11",
+   "url": "https://www.salsaycontrol.com/events",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "ryt-salsa-monwed",
+   "title": "Beginner Salsa class at Rumba y Timbal",
+   "weekdays": [
+    0,
+    2
+   ],
+   "start": "19:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price": [
+    70,
+    70
+   ],
+   "from": "2027-01-11",
    "description": "New beginner salsa series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed.",
-   "url": "https://www.rumbaytimbal.com/", "checked": "2026-12-23", "skip": [], "kind": "class"},
-  {"id": "ryt-bachata-monwed", "title": "Beginner Bachata class at Rumba y Timbal", "weekdays": [0, 2], "start": "20:00", "hours": 1,
-   "venue": "Rumba y Timbal, 7 Temple St", "area": "cambridge_somerville", "price": [70, 70], "from": "2027-01-11",
+   "url": "https://www.rumbaytimbal.com/",
+   "checked": "2026-12-23",
+   "skip": [],
+   "kind": "class"
+  },
+  {
+   "id": "ryt-bachata-monwed",
+   "title": "Beginner Bachata class at Rumba y Timbal",
+   "weekdays": [
+    0,
+    2
+   ],
+   "start": "20:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price": [
+    70,
+    70
+   ],
+   "from": "2027-01-11",
    "description": "New beginner bachata series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed.",
-   "url": "https://www.rumbaytimbal.com/", "checked": "2026-12-23", "skip": [], "kind": "class"}
+   "url": "https://www.rumbaytimbal.com/",
+   "checked": "2026-12-23",
+   "skip": [],
+   "kind": "class"
+  },
+  {
+   "id": "saborcito-barco",
+   "title": "Saborcito @ El Barco: Salsa/Bachata Night",
+   "weekday": 3,
+   "every_n_weeks": 2,
+   "from": "2027-01-14",
+   "start": "20:00",
+   "hours": 3,
+   "venue": "El Barco, 50 Dalton St",
+   "area": "downtown_backbay",
+   "price": [
+    13,
+    13
+   ],
+   "description": "Every other Thursday: salsa class by Salsa y Control 8–8:45pm, then social dancing until 11pm. Hosted by Sabor Latino Boston; tickets about $12.51.",
+   "url": "https://www.eventbrite.com/o/sabor-latino-boston-63775846633",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "saborcito-anchor",
+   "title": "Saborcito Mondays at The Anchor (outdoor)",
+   "weekday": 0,
+   "season": [
+    "06-15",
+    "10-31"
+   ],
+   "start": "18:00",
+   "hours": 3.5,
+   "venue": "The Anchor, 1 Shipyard Park, Charlestown",
+   "area": "",
+   "price": [
+    0,
+    0
+   ],
+   "description": "Summer and fall only: free outdoor salsa & bachata lesson at 6pm by the Charlestown waterfront, then social dancing until 9:30pm. Hosted by Sabor Latino Boston and Salsa y Control.",
+   "url": "https://www.eventbrite.com/o/sabor-latino-boston-63775846633",
+   "checked": "2026-12-23",
+   "skip": []
+  },
+  {
+   "id": "barco-nye",
+   "title": "New Year's Eve 2027 at El Barco",
+   "dates": [
+    "2026-12-31"
+   ],
+   "start": "21:00",
+   "hours": 5,
+   "venue": "El Barco, 50 Dalton St",
+   "area": "downtown_backbay",
+   "price": [
+    -1,
+    -1
+   ],
+   "description": "New Year's Eve party with music and dancing, 9pm–2am. Ticket prices are on the event page.",
+   "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-el-barco-tickets-2004929861186",
+   "checked": "2026-12-23",
+   "skip": []
+  }
  ]
 }

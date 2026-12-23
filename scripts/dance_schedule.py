@@ -14,11 +14,18 @@ def _dates(s: dict, first: date, last: date):
     d = start
     while d <= last:
         wd = d.weekday()
-        if "nth_weekday" in s:
+        if "dates" in s:
+            ok = d.isoformat() in s["dates"]
+        elif "every_n_weeks" in s:
+            anchor = date.fromisoformat(s["from"])
+            ok = wd == s["weekday"] and (d - anchor).days % (7 * s["every_n_weeks"]) == 0
+        elif "nth_weekday" in s:
             want_wd, n = s["nth_weekday"]
             ok = wd == want_wd and (d.day - 1) // 7 + 1 == n
         else:
             ok = wd in s.get("weekdays", [s.get("weekday")])
+        if ok and "season" in s:
+            ok = s["season"][0] <= d.strftime("%m-%d") <= s["season"][1]
         if ok and d.isoformat() not in s.get("skip", []):
             yield d
         d += timedelta(days=1)
