@@ -20,6 +20,8 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
+from scripts.dance_schedule import dance_events
+
 OUT = Path(__file__).resolve().parents[1] / "docs" / "data" / "boston.json"
 TZ = ZoneInfo("America/New_York")
 HEADERS = {"User-Agent": "BostonBored/0.1 (small personal portfolio; github.com/evarda17/boston-bored)"}
@@ -204,6 +206,9 @@ def main() -> None:
                 got = []
             print(f"{len(got)} events from {name}")
             events += got
+    dance = dance_events(now, horizon)
+    print(f"{len(dance)} dance nights from the hand-checked studio schedule")
+    events += dance
     events.sort(key=lambda e: e["start"])
     if len(events) < 5:
         raise SystemExit(f"Only {len(events)} events parsed; keeping the old file.")
@@ -211,7 +216,8 @@ def main() -> None:
     city["source"] = {"name": "MIT Events, City of Boston", "url": "https://calendar.mit.edu",
                       "updated": now.isoformat(timespec="minutes")}
     city["sources"] = [{"name": "MIT Events", "url": "https://calendar.mit.edu"},
-                       {"name": "City of Boston", "url": "https://www.boston.gov/events"}]
+                       {"name": "City of Boston", "url": "https://www.boston.gov/events"},
+                       {"name": "dance studios' own sites", "url": "https://www.havanaclubsalsa.com/"}]
     OUT.write_text(json.dumps(city, ensure_ascii=False, indent=1))
     print(f"Saved {len(events)} upcoming Boston events to {OUT}")
 
