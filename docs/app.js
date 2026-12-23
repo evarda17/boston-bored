@@ -24,6 +24,7 @@ const T = {
     finding: "Finding things to do…", results: "Here's what I'd do",
     none: "Nothing matches all of that. Try widening the time or budget.",
     note: "Test version with sample events (made up). Tell Eliza what you think!",
+    real: "Real upcoming events from", tickets: "Tickets",
   },
   ru: {
     title: (c) => `Скучно в ${c === "Бостон" ? "Бостоне" : "Ереване"}?`,
@@ -47,6 +48,7 @@ const T = {
     finding: "Ищем, чем заняться…", results: "Вот что я бы выбрала",
     none: "Ничего не подходит под всё сразу. Попробуйте расширить время или бюджет.",
     note: "Тестовая версия с примерами событий (придуманными). Расскажите Элизе, что думаете!",
+    real: "Реальные события с сайта", tickets: "Билеты",
   },
   hy: {
     title: (c) => `Ձանձրանո՞ւմ ես ${c === "Բոստոն" ? "Բոստոնում" : "Երևանում"}`,
@@ -70,6 +72,7 @@ const T = {
     finding: "Փնտրում եմ…", results: "Ահա թե ինչ կընտրեի",
     none: "Ոչինչ չի համապատասխանում ամեն ինչին։ Փորձիր ընդլայնել ժամը կամ բյուջեն։",
     note: "Փորձնական տարբերակ՝ օրինակ միջոցառումներով (հորինված)։ Ասա Էլիզային, թե ինչ ես կարծում։",
+    real: "Իրական միջոցառումներ՝", tickets: "Տոմսեր",
   },
 };
 const LOCALE = { en: "en-US", ru: "ru-RU", hy: "hy-AM" };
@@ -115,6 +118,7 @@ function questions(city) {
 
 // ---------- recommender ----------
 function eventTimes(e, today) {
+  if (e.start) { const start = new Date(e.start); return { start, end: new Date(start.getTime() + (e.hours || 2) * 3600e3) }; }
   const [h, m] = e.start_time.split(":").map(Number);
   const start = new Date(today); start.setDate(start.getDate() + e.day_offset); start.setHours(h, m, 0, 0);
   return { start, end: new Date(start.getTime() + e.hours * 3600e3) };
@@ -143,7 +147,8 @@ function passes(e, a, city, now, today) {
   if (a.budget.length) {
     const caps = { free: 0, low: city.budgets.low, mid: city.budgets.mid, any: Infinity };
     const cap = Math.max(...a.budget.map((b) => caps[b]));
-    if (e.price_min > cap) return false;
+    if (e.price_min < 0) { if (cap === 0) return false; }  // unknown price: hide only when "free" is asked
+    else if (e.price_min > cap) return false;
   }
   const areas = a.area.filter((x) => x !== "anywhere");
   if (areas.length && !a.area.includes("anywhere") && !areas.includes(e.area)) return false;
@@ -189,7 +194,8 @@ function recommend(city, a, k = 5) {
 function why(e, start, city) {
   const tt = t();
   const bits = e.categories.filter((c) => state.answers.mood.includes(c)).slice(0, 2).map((c) => tt.mood[c]);
-  bits.push(e.price_max === 0 ? tt.free : e.price_min === e.price_max ? money(city, e.price_max)
+  if (e.price_max === 0) bits.push(tt.free);
+  else if (e.price_min > 0) bits.push(e.price_min === e.price_max ? money(city, e.price_max)
             : `${money(city, e.price_min)}–${money(city, e.price_max)}`);
   const area = city.areas.find((x) => x.value === e.area);
   if (area) bits.push(L(area.label));
@@ -207,7 +213,9 @@ function header(city) {
   document.querySelectorAll("[data-lang]").forEach((b) => b.onclick = () => switchTo({ lang: b.dataset.lang }));
   $("title").textContent = t().title(L(city.name));
   $("subtitle").textContent = t().subtitle;
-  $("note").textContent = t().note;
+  $("note").innerHTML = city.source
+    ? `${t().real} <a href="${city.source.url}" target="_blank" rel="noopener">${city.source.name}</a> · ${new Date(city.source.updated).toLocaleDateString(LOCALE[state.lang])}`
+    : t().note;
   document.documentElement.lang = state.lang;
   document.title = t().title(L(city.name));
 }
@@ -260,7 +268,7 @@ function show(city) {
   const recs = recommend(city, state.answers);
   res.innerHTML = `<h2>${tt.results}</h2>` + (recs.length ? recs.map(({ e, start }) => `
     <div class="card"><h3>${L(e.title)}</h3><p class="why">${why(e, start, city)}</p>
-    <p class="desc">${L(e.description)}</p><p class="venue">${e.venue}</p></div>`).join("")
+    <p class="desc">${L(e.description)}</p><p class="venue">${e.venue}${e.url ? ` · <a href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}</p></div>`).join("")
     : `<p class="empty">${tt.none}</p>`) +
     `<div class="nav"><button class="btn ghost" id="again">${tt.again}</button></div>`;
   $("again").onclick = () => { state.step = 0; state.answers = { mood: [], company: [], when: [], budget: [], area: [], text: "" };

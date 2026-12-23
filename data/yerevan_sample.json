@@ -1,0 +1,988 @@
+{
+ "id": "yerevan",
+ "name": {
+  "en": "Yerevan",
+  "ru": "Ереван",
+  "hy": "Երևան"
+ },
+ "currency": "֏",
+ "currency_after": true,
+ "budgets": {
+  "free": 0,
+  "low": 5000,
+  "mid": 15000
+ },
+ "areas": [
+  {
+   "value": "kentron",
+   "label": {
+    "en": "Center (Kentron)",
+    "ru": "Центр (Кентрон)",
+    "hy": "Կենտրոն"
+   }
+  },
+  {
+   "value": "arabkir",
+   "label": {
+    "en": "Arabkir / Komitas",
+    "ru": "Арабкир / Комитас",
+    "hy": "Արաբկիր / Կոմիտաս"
+   }
+  },
+  {
+   "value": "malatia",
+   "label": {
+    "en": "Malatia / Ajapnyak",
+    "ru": "Малатия / Аджапняк",
+    "hy": "Մալաթիա / Աջափնյակ"
+   }
+  },
+  {
+   "value": "nor_nork",
+   "label": {
+    "en": "Nor Nork / Avan",
+    "ru": "Нор-Норк / Аван",
+    "hy": "Նոր Նորք / Ավան"
+   }
+  },
+  {
+   "value": "south",
+   "label": {
+    "en": "Shengavit / Erebuni",
+    "ru": "Шенгавит / Эребуни",
+    "hy": "Շենգավիթ / Էրեբունի"
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "y01",
+   "title": {
+    "en": "Salsa social night",
+    "ru": "Сальса-вечеринка",
+    "hy": "Սալսայի երեկո"
+   },
+   "description": {
+    "en": "Short beginner lesson, then open dancing with a DJ. No partner needed.",
+    "ru": "Короткий урок для начинающих, потом танцы под диджея. Партнёр не нужен.",
+    "hy": "Կարճ դաս սկսնակների համար, հետո պարեր DJ-ի հետ։ Զույգ պետք չէ։"
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "day_offset": 0,
+   "start_time": "20:00",
+   "hours": 3,
+   "venue": "Studio Ritm",
+   "area": "kentron",
+   "price_min": 2000,
+   "price_max": 3000
+  },
+  {
+   "id": "y02",
+   "title": {
+    "en": "Armenian folk dance circle",
+    "ru": "Армянские народные танцы",
+    "hy": "Ազգային պարերի խմբակ"
+   },
+   "description": {
+    "en": "Learn kochari and other circle dances. Everyone joins in, all ages.",
+    "ru": "Учим кочари и другие хороводные танцы. Все танцуют вместе, любой возраст.",
+    "hy": "Սովորում ենք քոչարի և այլ շուրջպարեր։ Բոլորը միասին, բոլոր տարիքի։"
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "family"
+   ],
+   "day_offset": 2,
+   "start_time": "18:30",
+   "hours": 2,
+   "venue": "Community Hall Arabkir",
+   "area": "arabkir",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y03",
+   "title": {
+    "en": "Bachata and kizomba party",
+    "ru": "Вечеринка бачата и кизомба",
+    "hy": "Բաչատայի և կիզոմբայի երեկույթ"
+   },
+   "description": {
+    "en": "Latin dance party until late, casual crowd.",
+    "ru": "Латиноамериканская вечеринка до поздна, расслабленная атмосфера.",
+    "hy": "Լատինական պարերի երեկույթ մինչև ուշ, հանգիստ մթնոլորտ։"
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "day_offset": 4,
+   "start_time": "22:00",
+   "hours": 3,
+   "venue": "Club Sol Yerevan",
+   "area": "kentron",
+   "price_min": 3000,
+   "price_max": 5000
+  },
+  {
+   "id": "y04",
+   "title": {
+    "en": "Live jazz evening",
+    "ru": "Вечер живого джаза",
+    "hy": "Կենդանի ջազի երեկո"
+   },
+   "description": {
+    "en": "A local jazz trio in a cozy basement club.",
+    "ru": "Местное джазовое трио в уютном подвальном клубе.",
+    "hy": "Տեղական ջազ եռյակ հարմարավետ ակումբում։"
+   },
+   "categories": [
+    "live_music",
+    "chill"
+   ],
+   "company": [
+    "date",
+    "friends",
+    "solo"
+   ],
+   "day_offset": 1,
+   "start_time": "20:30",
+   "hours": 2,
+   "venue": "Blue Cellar Club",
+   "area": "kentron",
+   "price_min": 3000,
+   "price_max": 5000
+  },
+  {
+   "id": "y05",
+   "title": {
+    "en": "Duduk and string quartet concert",
+    "ru": "Концерт: дудук и струнный квартет",
+    "hy": "Համերգ՝ դուդուկ և լարային քառյակ"
+   },
+   "description": {
+    "en": "Armenian melodies and classical pieces in a small hall.",
+    "ru": "Армянские мелодии и классика в небольшом зале.",
+    "hy": "Հայկական մեղեդիներ և դասական ստեղծագործություններ փոքր դահլիճում։"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "date",
+    "family",
+    "solo"
+   ],
+   "day_offset": 3,
+   "start_time": "19:00",
+   "hours": 2,
+   "venue": "Chamber Hall Kentron",
+   "area": "kentron",
+   "price_min": 4000,
+   "price_max": 8000
+  },
+  {
+   "id": "y06",
+   "title": {
+    "en": "Open-air rock night",
+    "ru": "Рок-вечер под открытым небом",
+    "hy": "Ռոք երեկո բացօթյա"
+   },
+   "description": {
+    "en": "Three local bands, standing area, food stalls.",
+    "ru": "Три местные группы, танцпол, еда.",
+    "hy": "Երեք տեղական խումբ, ուտելիքի կրպակներ։"
+   },
+   "categories": [
+    "live_music",
+    "outdoors"
+   ],
+   "company": [
+    "friends"
+   ],
+   "day_offset": 5,
+   "start_time": "19:00",
+   "hours": 3,
+   "venue": "Park Stage Nor Nork",
+   "area": "nor_nork",
+   "price_min": 2000,
+   "price_max": 2000
+  },
+  {
+   "id": "y07",
+   "title": {
+    "en": "Free gallery evening",
+    "ru": "Бесплатный вечер в галерее",
+    "hy": "Անվճար երեկո պատկերասրահում"
+   },
+   "description": {
+    "en": "Contemporary Armenian artists, free entry and a short guided tour.",
+    "ru": "Современные армянские художники, вход свободный, короткая экскурсия.",
+    "hy": "Ժամանակակից հայ արվեստագետներ, մուտքն ազատ է, կարճ էքսկուրսիա։"
+   },
+   "categories": [
+    "art",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "day_offset": 2,
+   "start_time": "18:00",
+   "hours": 3,
+   "venue": "Gallery 21",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y08",
+   "title": {
+    "en": "Weekend craft and art market",
+    "ru": "Ярмарка ремёсел и искусства",
+    "hy": "Արհեստների և արվեստի տոնավաճառ"
+   },
+   "description": {
+    "en": "Paintings, carpets, jewelry, ceramics and souvenirs from local makers.",
+    "ru": "Картины, ковры, украшения, керамика и сувениры от местных мастеров.",
+    "hy": "Նկարներ, գորգեր, զարդեր, խեցեգործություն և հուշանվերներ տեղական վարպետներից։"
+   },
+   "categories": [
+    "markets",
+    "art"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "family",
+    "date"
+   ],
+   "day_offset": 5,
+   "start_time": "10:00",
+   "hours": 7,
+   "venue": "Open-air market, city center",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y09",
+   "title": {
+    "en": "Watercolor class for beginners",
+    "ru": "Акварель для начинающих",
+    "hy": "Ջրաներկ սկսնակների համար"
+   },
+   "description": {
+    "en": "Two hours, all materials included, take your painting home.",
+    "ru": "Два часа, все материалы включены, картина остаётся у вас.",
+    "hy": "Երկու ժամ, բոլոր նյութերը ներառված են, նկարը մնում է ձեզ։"
+   },
+   "categories": [
+    "art",
+    "learn",
+    "chill"
+   ],
+   "company": [
+    "solo",
+    "date",
+    "friends"
+   ],
+   "day_offset": 3,
+   "start_time": "18:30",
+   "hours": 2,
+   "venue": "Art Studio Komitas",
+   "area": "arabkir",
+   "price_min": 6000,
+   "price_max": 6000
+  },
+  {
+   "id": "y10",
+   "title": {
+    "en": "Pottery taster",
+    "ru": "Пробное занятие по керамике",
+    "hy": "Խեցեգործության փորձնական դաս"
+   },
+   "description": {
+    "en": "Try the pottery wheel in a small group.",
+    "ru": "Попробуйте гончарный круг в небольшой группе.",
+    "hy": "Փորձեք բրուտի անիվը փոքր խմբում։"
+   },
+   "categories": [
+    "learn",
+    "art"
+   ],
+   "company": [
+    "date",
+    "friends",
+    "solo"
+   ],
+   "day_offset": 4,
+   "start_time": "17:00",
+   "hours": 2,
+   "venue": "Clay House",
+   "area": "arabkir",
+   "price_min": 8000,
+   "price_max": 8000
+  },
+  {
+   "id": "y11",
+   "title": {
+    "en": "Holiday food fair",
+    "ru": "Новогодняя гастро-ярмарка",
+    "hy": "Տոնական ուտեստների տոնավաճառ"
+   },
+   "description": {
+    "en": "Gata, gingerbread, mulled wine and local treats under festive lights.",
+    "ru": "Гата, пряники, глинтвейн и местные сладости под праздничными огнями.",
+    "hy": "Գաթա, մեղրաբլիթ, տաք գինի և տեղական քաղցրավենիք տոնական լույսերի ներքո։"
+   },
+   "categories": [
+    "markets",
+    "food_drink",
+    "lights"
+   ],
+   "company": [
+    "family",
+    "friends",
+    "date"
+   ],
+   "day_offset": 4,
+   "start_time": "16:00",
+   "hours": 5,
+   "venue": "Festive square, city center",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y12",
+   "title": {
+    "en": "Armenian wine tasting",
+    "ru": "Дегустация армянских вин",
+    "hy": "Հայկական գինիների համտես"
+   },
+   "description": {
+    "en": "Six wines from small Armenian wineries with cheese and lavash.",
+    "ru": "Шесть вин небольших армянских виноделен с сыром и лавашем.",
+    "hy": "Վեց գինի փոքր հայկական գինեգործարաններից՝ պանրով և լավաշով։"
+   },
+   "categories": [
+    "food_drink"
+   ],
+   "company": [
+    "date",
+    "friends"
+   ],
+   "day_offset": 2,
+   "start_time": "19:00",
+   "hours": 2,
+   "venue": "Wine Corner Saryan",
+   "area": "kentron",
+   "price_min": 9000,
+   "price_max": 9000
+  },
+  {
+   "id": "y13",
+   "title": {
+    "en": "Cooking class: dolma and gata",
+    "ru": "Мастер-класс: долма и гата",
+    "hy": "Խոհարարական դաս՝ տոլմա և գաթա"
+   },
+   "description": {
+    "en": "Cook two Armenian classics, then eat together.",
+    "ru": "Готовим два армянских блюда, потом едим вместе.",
+    "hy": "Պատրաստում ենք երկու հայկական ուտեստ, հետո միասին ճաշում ենք։"
+   },
+   "categories": [
+    "food_drink",
+    "learn"
+   ],
+   "company": [
+    "family",
+    "friends",
+    "date"
+   ],
+   "day_offset": 5,
+   "start_time": "12:00",
+   "hours": 3,
+   "venue": "Home Kitchen Studio",
+   "area": "malatia",
+   "price_min": 10000,
+   "price_max": 12000
+  },
+  {
+   "id": "y14",
+   "title": {
+    "en": "Craft beer evening",
+    "ru": "Вечер крафтового пива",
+    "hy": "Կրաֆտ գարեջրի երեկո"
+   },
+   "description": {
+    "en": "Local brewery tasting flight and board games.",
+    "ru": "Дегустация местной пивоварни и настольные игры.",
+    "hy": "Տեղական գարեջրի համտես և սեղանի խաղեր։"
+   },
+   "categories": [
+    "food_drink",
+    "chill"
+   ],
+   "company": [
+    "friends"
+   ],
+   "day_offset": 1,
+   "start_time": "19:00",
+   "hours": 3,
+   "venue": "Hop Yard",
+   "area": "arabkir",
+   "price_min": 3000,
+   "price_max": 4000
+  },
+  {
+   "id": "y15",
+   "title": {
+    "en": "Stand-up comedy night",
+    "ru": "Стендап-вечер",
+    "hy": "Սթենդափ երեկո"
+   },
+   "description": {
+    "en": "Local comedians in Armenian and Russian.",
+    "ru": "Местные комики на армянском и русском.",
+    "hy": "Տեղական կատակերգուներ՝ հայերեն և ռուսերեն։"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "day_offset": 1,
+   "start_time": "20:00",
+   "hours": 2,
+   "venue": "Laugh Hall",
+   "area": "kentron",
+   "price_min": 3000,
+   "price_max": 5000
+  },
+  {
+   "id": "y16",
+   "title": {
+    "en": "Puppet theater for kids",
+    "ru": "Кукольный театр для детей",
+    "hy": "Տիկնիկային թատրոն երեխաների համար"
+   },
+   "description": {
+    "en": "A winter fairy tale, about an hour, ages 3 and up.",
+    "ru": "Зимняя сказка, около часа, от 3 лет.",
+    "hy": "Ձմեռային հեքիաթ, մոտ մեկ ժամ, 3 տարեկանից։"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "family"
+   ],
+   "day_offset": 5,
+   "start_time": "12:00",
+   "hours": 1,
+   "venue": "Children's Puppet Stage",
+   "area": "kentron",
+   "price_min": 1500,
+   "price_max": 2500
+  },
+  {
+   "id": "y17",
+   "title": {
+    "en": "Drama theater: new season",
+    "ru": "Драмтеатр: новый сезон",
+    "hy": "Դրամատիկական թատրոն՝ նոր սեզոն"
+   },
+   "description": {
+    "en": "An evening performance of a modern Armenian play.",
+    "ru": "Вечерний спектакль по современной армянской пьесе.",
+    "hy": "Երեկոյան ներկայացում ժամանակակից հայկական պիեսի հիման վրա։"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "date",
+    "family",
+    "friends"
+   ],
+   "day_offset": 3,
+   "start_time": "19:00",
+   "hours": 2,
+   "venue": "City Drama Theater",
+   "area": "kentron",
+   "price_min": 3000,
+   "price_max": 6000
+  },
+  {
+   "id": "y18",
+   "title": {
+    "en": "Movie night under heaters",
+    "ru": "Кино под открытым небом с обогревом",
+    "hy": "Կինո բացօթյա՝ տաքացուցիչներով"
+   },
+   "description": {
+    "en": "Classic film with blankets, tea and popcorn.",
+    "ru": "Классический фильм, пледы, чай и попкорн.",
+    "hy": "Դասական ֆիլմ, ծածկոցներ, թեյ և ադիբուդի։"
+   },
+   "categories": [
+    "shows",
+    "chill"
+   ],
+   "company": [
+    "date",
+    "friends",
+    "family"
+   ],
+   "day_offset": 3,
+   "start_time": "19:00",
+   "hours": 2,
+   "venue": "Rooftop Cinema",
+   "area": "kentron",
+   "price_min": 2500,
+   "price_max": 2500
+  },
+  {
+   "id": "y19",
+   "title": {
+    "en": "Cascade stairs sunset walk",
+    "ru": "Прогулка по Каскаду на закате",
+    "hy": "Կասկադի զբոսանք մայրամուտին"
+   },
+   "description": {
+    "en": "Walk up the stairs for the view of the city and Ararat on a clear day.",
+    "ru": "Подъём по лестнице с видом на город и Арарат в ясную погоду.",
+    "hy": "Բարձրացեք աստիճաններով՝ քաղաքի և պարզ օրերին Արարատի տեսարանով։"
+   },
+   "categories": [
+    "outdoors",
+    "chill"
+   ],
+   "company": [
+    "solo",
+    "date",
+    "friends",
+    "family"
+   ],
+   "day_offset": 1,
+   "start_time": "16:00",
+   "hours": 2,
+   "venue": "Cascade",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y20",
+   "title": {
+    "en": "Guided city history walk",
+    "ru": "Экскурсия по истории города",
+    "hy": "Քաղաքի պատմության զբոսանք"
+   },
+   "description": {
+    "en": "Two hours through old Yerevan streets with a local guide.",
+    "ru": "Два часа по улицам старого Еревана с местным гидом.",
+    "hy": "Երկու ժամ հին Երևանի փողոցներով՝ տեղացի էքսկուրսավարի հետ։"
+   },
+   "categories": [
+    "learn",
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "family",
+    "friends"
+   ],
+   "day_offset": 5,
+   "start_time": "11:00",
+   "hours": 2,
+   "venue": "Meeting point, Republic Square",
+   "area": "kentron",
+   "price_min": 3000,
+   "price_max": 3000
+  },
+  {
+   "id": "y21",
+   "title": {
+    "en": "Ice skating rink",
+    "ru": "Каток",
+    "hy": "Սահադաշտ"
+   },
+   "description": {
+    "en": "Outdoor skating, skate rental available.",
+    "ru": "Каток под открытым небом, есть прокат коньков.",
+    "hy": "Բացօթյա սահադաշտ, կա չմուշկների վարձույթ։"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "family",
+    "date",
+    "friends"
+   ],
+   "day_offset": 2,
+   "start_time": "16:00",
+   "hours": 4,
+   "venue": "Winter rink, city park",
+   "area": "kentron",
+   "price_min": 2000,
+   "price_max": 3000
+  },
+  {
+   "id": "y22",
+   "title": {
+    "en": "Hike to a hilltop viewpoint",
+    "ru": "Поход к смотровой площадке",
+    "hy": "Արշավ դեպի դիտակետ"
+   },
+   "description": {
+    "en": "Easy 2-hour walk on the city's edge, bring warm clothes.",
+    "ru": "Лёгкая двухчасовая прогулка на окраине города, возьмите тёплую одежду.",
+    "hy": "Հեշտ երկժամյա զբոսանք քաղաքի եզրին, տաք հագուստ վերցրեք։"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "friends",
+    "solo"
+   ],
+   "day_offset": 6,
+   "start_time": "10:00",
+   "hours": 3,
+   "venue": "Trailhead, Avan",
+   "area": "nor_nork",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y23",
+   "title": {
+    "en": "New Year lights walk",
+    "ru": "Прогулка по новогодним огням",
+    "hy": "Ամանորյա լույսերի զբոսանք"
+   },
+   "description": {
+    "en": "The main streets lit up for the holidays, with hot drinks along the way.",
+    "ru": "Главные улицы в праздничной подсветке, по пути горячие напитки.",
+    "hy": "Տոնական լույսերով զարդարված գլխավոր փողոցներ, ճանապարհին տաք ըմպելիքներ։"
+   },
+   "categories": [
+    "lights",
+    "outdoors"
+   ],
+   "company": [
+    "family",
+    "date",
+    "friends"
+   ],
+   "day_offset": 3,
+   "start_time": "18:00",
+   "hours": 2,
+   "venue": "Northern Avenue",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y24",
+   "title": {
+    "en": "Singing fountains show",
+    "ru": "Шоу поющих фонтанов",
+    "hy": "Երգող շատրվանների շոու"
+   },
+   "description": {
+    "en": "Music and light show at the fountains in the evening.",
+    "ru": "Музыкально-световое шоу фонтанов вечером.",
+    "hy": "Երաժշտական և լուսային շոու շատրվանների մոտ՝ երեկոյան։"
+   },
+   "categories": [
+    "lights",
+    "shows"
+   ],
+   "company": [
+    "family",
+    "date",
+    "friends"
+   ],
+   "day_offset": 4,
+   "start_time": "20:00",
+   "hours": 1,
+   "venue": "Fountain square",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y25",
+   "title": {
+    "en": "Lantern-making workshop",
+    "ru": "Мастер-класс по фонарикам",
+    "hy": "Լապտերների պատրաստման դաս"
+   },
+   "description": {
+    "en": "Make a paper lantern, then join the evening lantern walk.",
+    "ru": "Сделайте бумажный фонарик и присоединяйтесь к вечерней прогулке.",
+    "hy": "Պատրաստեք թղթե լապտեր և միացեք երեկոյան զբոսանքին։"
+   },
+   "categories": [
+    "lights",
+    "learn",
+    "art"
+   ],
+   "company": [
+    "family",
+    "friends"
+   ],
+   "day_offset": 2,
+   "start_time": "15:00",
+   "hours": 3,
+   "venue": "Youth Center Malatia",
+   "area": "malatia",
+   "price_min": 0,
+   "price_max": 1000
+  },
+  {
+   "id": "y26",
+   "title": {
+    "en": "Tech meetup: data and AI",
+    "ru": "Митап: данные и ИИ",
+    "hy": "Հանդիպում՝ տվյալներ և արհեստական բանականություն"
+   },
+   "description": {
+    "en": "Two short talks and networking.",
+    "ru": "Два коротких доклада и нетворкинг.",
+    "hy": "Երկու կարճ ելույթ և ծանոթություններ։"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends"
+   ],
+   "day_offset": 2,
+   "start_time": "19:00",
+   "hours": 2,
+   "venue": "Tech Hub",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y27",
+   "title": {
+    "en": "Board game cafe",
+    "ru": "Кафе настольных игр",
+    "hy": "Սեղանի խաղերի սրճարան"
+   },
+   "description": {
+    "en": "Hundreds of games and a host to help you choose.",
+    "ru": "Сотни игр и ведущий, который поможет выбрать.",
+    "hy": "Հարյուրավոր խաղեր և վարող, ով կօգնի ընտրել։"
+   },
+   "categories": [
+    "chill",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "family",
+    "date"
+   ],
+   "day_offset": 0,
+   "start_time": "18:00",
+   "hours": 4,
+   "venue": "Game Room",
+   "area": "arabkir",
+   "price_min": 1500,
+   "price_max": 2000
+  },
+  {
+   "id": "y28",
+   "title": {
+    "en": "Book reading and tea",
+    "ru": "Чтение книги и чай",
+    "hy": "Գրքի ընթերցում և թեյ"
+   },
+   "description": {
+    "en": "An author reads from a new novel; tea and sweets served.",
+    "ru": "Автор читает отрывки из нового романа; чай и сладости.",
+    "hy": "Հեղինակը կարդում է նոր վեպից, թեյ և քաղցրավենիք։"
+   },
+   "categories": [
+    "chill",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "date"
+   ],
+   "day_offset": 1,
+   "start_time": "19:00",
+   "hours": 1.5,
+   "venue": "Corner Bookshop",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y29",
+   "title": {
+    "en": "Yoga and sound bath",
+    "ru": "Йога и саунд-хилинг",
+    "hy": "Յոգա և ձայնային թերապիա"
+   },
+   "description": {
+    "en": "Gentle yoga, then a relaxing sound bath. Mats provided.",
+    "ru": "Мягкая йога, потом расслабляющий саунд-хилинг. Коврики есть.",
+    "hy": "Մեղմ յոգա, հետո հանգստացնող ձայնային թերապիա։ Գորգերը կան։"
+   },
+   "categories": [
+    "chill"
+   ],
+   "company": [
+    "solo",
+    "date"
+   ],
+   "day_offset": 0,
+   "start_time": "19:30",
+   "hours": 1.5,
+   "venue": "Quiet Space Studio",
+   "area": "arabkir",
+   "price_min": 4000,
+   "price_max": 4000
+  },
+  {
+   "id": "y30",
+   "title": {
+    "en": "Knitting and crochet circle",
+    "ru": "Кружок вязания",
+    "hy": "Գործելու խմբակ"
+   },
+   "description": {
+    "en": "Bring a project or learn the basics; yarn to borrow.",
+    "ru": "Приносите своё вязание или учитесь с нуля; пряжа есть.",
+    "hy": "Բերեք ձեր գործը կամ սովորեք հիմունքները, թել կա։"
+   },
+   "categories": [
+    "chill",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends"
+   ],
+   "day_offset": 3,
+   "start_time": "18:00",
+   "hours": 2,
+   "venue": "Library, Shengavit",
+   "area": "south",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y31",
+   "title": {
+    "en": "Kids science morning",
+    "ru": "Научное утро для детей",
+    "hy": "Գիտական առավոտ երեխաների համար"
+   },
+   "description": {
+    "en": "Hands-on experiments for ages 5 to 11.",
+    "ru": "Опыты своими руками для детей 5–11 лет.",
+    "hy": "Փորձեր 5-11 տարեկան երեխաների համար։"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "family"
+   ],
+   "day_offset": 5,
+   "start_time": "11:00",
+   "hours": 2,
+   "venue": "Science Center",
+   "area": "south",
+   "price_min": 1000,
+   "price_max": 1000
+  },
+  {
+   "id": "y32",
+   "title": {
+    "en": "Trivia night",
+    "ru": "Квиз-вечер",
+    "hy": "Վիկտորինայի երեկո"
+   },
+   "description": {
+    "en": "Teams of up to six, in Armenian and Russian.",
+    "ru": "Команды до шести человек, на армянском и русском.",
+    "hy": "Մինչև վեց հոգանոց թիմեր՝ հայերեն և ռուսերեն։"
+   },
+   "categories": [
+    "food_drink",
+    "chill"
+   ],
+   "company": [
+    "friends"
+   ],
+   "day_offset": 2,
+   "start_time": "20:00",
+   "hours": 2,
+   "venue": "The Pub",
+   "area": "kentron",
+   "price_min": 0,
+   "price_max": 0
+  },
+  {
+   "id": "y33",
+   "title": {
+    "en": "Flea market",
+    "ru": "Блошиный рынок",
+    "hy": "Հին իրերի շուկա"
+   },
+   "description": {
+    "en": "Vintage items, records, books and old Soviet treasures.",
+    "ru": "Винтаж, пластинки, книги и советские находки.",
+    "hy": "Հին իրեր, ձայնապնակներ, գրքեր և սովետական գտածոներ։"
+   },
+   "categories": [
+    "markets"
+   ],
+   "company": [
+    "solo",
+    "friends"
+   ],
+   "day_offset": 6,
+   "start_time": "10:00",
+   "hours": 5,
+   "venue": "Market hall, Shengavit",
+   "area": "south",
+   "price_min": 0,
+   "price_max": 0
+  }
+ ]
+}
