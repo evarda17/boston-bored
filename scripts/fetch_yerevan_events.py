@@ -12,6 +12,7 @@ them in the app's format. Every card in the app links back to Tomsarkgh.
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import re
 import time
@@ -21,7 +22,7 @@ from pathlib import Path
 import httpx
 from bs4 import BeautifulSoup
 
-from scripts import souly_events
+from scripts import souly_events, ticketon_events
 
 BASE = "https://www.tomsarkgh.am"
 CATEGORIES = ["Concert", "Theater", "Opera-Ballet", "Clubs-pubs", "For-kids", "Other"]
@@ -167,6 +168,26 @@ def parse_event(html: str, eid: str, label: str) -> dict | None:
     }
 
 
+VENUE_STOP = {"theatre", "theater", "named", "after", "state", "national", "academic", "center", "centre",
+              "restaurant", "music", "yerevan", "house", "concert", "complex", "sports", "great", "small",
+              "armenian", "chamber", "artistic", "drama", "ground", "floor"}
+
+
+def _venue_tokens(name: str) -> set[str]:
+    norm = re.sub(r"[^a-zа-яա-ֆ ]", " ", name.lower()).replace("y", "i")
+    return {w for w in norm.split() if len(w) >= 4 and w.replace("i", "y") not in VENUE_STOP and w not in VENUE_STOP}
+
+
+def same_event(a: dict, b: dict) -> bool:
+    """Same start minute at what looks like the same venue (sites spell venues differently)."""
+    if a["start"][:16] != b["start"][:16]:
+        return False
+    if _venue_tokens(a["venue"]) & _venue_tokens(b["venue"]):
+        return True
+    ta, tb = a["title"]["en"].lower(), b["title"]["en"].lower()
+    return difflib.SequenceMatcher(None, ta, tb).ratio() > 0.6
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=150, help="max event pages to read")
@@ -188,21 +209,33 @@ def main() -> None:
                 continue
             if ev and now - timedelta(hours=2) <= datetime.fromisoformat(ev["start"]) <= horizon:
                 events.append(ev)
+        souly_horizon = now + timedelta(days=90)
+        try:
+            ticketon = ticketon_events.fetch(client, get, moods_for, area_for, FAMILY_WORDS, horizon, souly_horizon)
+        except httpx.HTTPError as err:
+            print(f"TicketOn skipped: {err}")
+            ticketon = []
+        print(f"{len(ticketon)} upcoming Yerevan events read from TicketOn")
         try:
             souly = souly_events.fetch(client, get, moods_for, area_for)
         except httpx.HTTPError as err:
-            print(f"Souly skipped: {err}")
+            print(f"Souly (esora) skipped: {err}")
             souly = []
-        souly = [e for e in souly if now - timedelta(hours=2) <= datetime.fromisoformat(e["start"]) <= now + timedelta(days=90)]
-        print(f"{len(souly)} Souly Music Hall events added from esora.app")
-        events += souly
+        souly = [e for e in souly if now - timedelta(hours=2) <= datetime.fromisoformat(e["start"]) <= souly_horizon]
+        before = len(events)
+        for extra in (ticketon, souly):  # Tomsarkgh first, then TicketOn, then esora
+            for e in extra:
+                if not any(same_event(e, kept) for kept in events):
+                    events.append(e)
+        print(f"Added {len(events) - before} new events after removing duplicates")
     events.sort(key=lambda e: e["start"])
     if len(events) < 5:
         raise SystemExit(f"Only {len(events)} events parsed; keeping the old file.")
     city["events"] = events
     city["source"] = {"name": "Tomsarkgh.am", "url": BASE, "updated": now.isoformat(timespec="minutes")}
     city["sources"] = [{"name": "Tomsarkgh.am", "url": BASE},
-                       {"name": "esora.app (Souly Music Hall)", "url": souly_events.ORGANIZER}]
+                       {"name": "TicketOn", "url": ticketon_events.BASE},
+                       {"name": "esora.app", "url": souly_events.ORGANIZER}]
     OUT.write_text(json.dumps(city, ensure_ascii=False, indent=1))
     known = sum(1 for e in events if e["area"])
     print(f"Saved {len(events)} upcoming events ({known} with a known district) to {OUT}")
