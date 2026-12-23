@@ -74,7 +74,7 @@
    "hours": 2,
    "venue": "Yerevan National Puppet Theatre named after Hovhannes Tumanyan",
    "area": "kentron",
-   "price_min": 911,
+   "price_min": 1500,
    "price_max": 4000,
    "url": "https://www.tomsarkgh.am/en/event/51858",
    "type": "puppetry"
@@ -114,7 +114,6 @@
    "categories": [
     "shows",
     "learn",
-    "dancing",
     "lights"
    ],
    "company": [
@@ -163,7 +162,7 @@
     "en": "-ը տարածաշրջանի ամենասիրված ժամանցի վայրն է, նախատեսված ամբողջ ընտանիքի համար։ Ավելի քան 27 ատրակցիոն, մանկական խաղահրապարակ, արկադային խաղեր և հեքիաթային միջավայր, որոնք կապահովեն անմոռանալի հիշողություններ…"
    },
    "categories": [
-    "dancing"
+    "shows"
    ],
    "company": [
     "family",
@@ -223,8 +222,8 @@
    "hours": 2,
    "venue": "Drama Theatre named after Hrachya Ghaplanyan",
    "area": "kentron",
-   "price_min": 0,
-   "price_max": 0,
+   "price_min": 1500,
+   "price_max": 5500,
    "url": "https://www.tomsarkgh.am/en/event/47299",
    "type": "theater"
   },
@@ -238,7 +237,6 @@
    },
    "categories": [
     "shows",
-    "dancing",
     "lights"
    ],
    "company": [
@@ -265,7 +263,6 @@
    "categories": [
     "shows",
     "learn",
-    "dancing",
     "lights"
    ],
    "company": [
@@ -398,8 +395,8 @@
    "hours": 2,
    "venue": "Komitas Chamber Music House",
    "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 3000,
+   "price_max": 5000,
    "url": "https://www.tomsarkgh.am/en/event/49230",
    "type": "classical"
   },
@@ -437,8 +434,7 @@
     "en": "ՖՈՆՏԱՆԻԱ Ջրային կրկեսային շոու՝ Տաշիր Արենայում Մինչև 5 տարեկան երեխայի մուտքն անվճար է։ Հայկական Ֆոնտանիա գյուղում, որի հրապարակում շատրվաններն ամբողջ տարին արթուն են, պապիկին ու տատիկին այցելում են իրենց սիրելի…"
    },
    "categories": [
-    "shows",
-    "dancing"
+    "shows"
    ],
    "company": [
     "family",
@@ -448,8 +444,8 @@
    "hours": 2,
    "venue": "Tashir Arena",
    "area": "",
-   "price_min": 0,
-   "price_max": 0,
+   "price_min": 5000,
+   "price_max": 19000,
    "url": "https://www.tomsarkgh.am/en/event/51705",
    "type": "circus"
   },
@@ -546,7 +542,7 @@
    "hours": 2,
    "venue": "Hin Ani Music Hall",
    "area": "kentron",
-   "price_min": 9000,
+   "price_min": 7000,
    "price_max": 9000,
    "url": "https://www.tomsarkgh.am/en/event/44985",
    "type": "clubs"
@@ -595,8 +591,8 @@
    "hours": 2,
    "venue": "Sasuntsi David station",
    "area": "",
-   "price_min": 224,
-   "price_max": 224,
+   "price_min": -1,
+   "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/50168",
    "type": "for kids"
   },
@@ -633,8 +629,7 @@
     "en": "Մշակութային երեկո Արդեանում Խաչմերուկ կերպարվեստի և երաժշտության Դեկտեմբերի 24-ին Արդեանը սիրով հրավիրում է ներկա գտնվելու «Տարեմուտի խաղաղ համերգ․ հին ու նոր բարի՜ երգեր» խորագիրը կրող երաժշտական երեկոյին։ Երեկոյի…"
    },
    "categories": [
-    "live_music",
-    "dancing"
+    "live_music"
    ],
    "company": [
     "friends",
@@ -694,8 +689,8 @@
    "hours": 2,
    "venue": "Ճարտարապետների միության դահլիճ",
    "area": "",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 4000,
+   "price_max": 6000,
    "url": "https://www.tomsarkgh.am/en/event/51914",
    "type": "concert"
   },
@@ -733,8 +728,7 @@
     "en": "ARM 18 + Ամրագրման նվազագույն քանակը 4 անձ (4 անձից պակասի դեպքում նստում եք բառի մոտ) Մուտքավճար՝ 10.000 դր Վայրը՝ Պարոնյան 40 Մուտքը սպորտային համազգեստով, շորտերով ու հողաթափերով արգելվում է։ Տղաների մուտքը միայն…"
    },
    "categories": [
-    "live_music",
-    "dancing"
+    "live_music"
    ],
    "company": [
     "friends",
@@ -939,7 +933,7 @@
    "hours": 2,
    "venue": "Նոր Նորքի մշակույթի տուն",
    "area": "",
-   "price_min": 2027,
+   "price_min": 2500,
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/52008",
    "type": "concert"
@@ -963,8 +957,8 @@
    "hours": 2,
    "venue": "Russian drama theatre named after K. Stanislavsky",
    "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 5000,
+   "price_max": 7000,
    "url": "https://www.tomsarkgh.am/en/event/51187",
    "type": "comedy"
   },
@@ -1001,8 +995,7 @@
     "en": "Հին Անի Մյուզիք Հոլլ-ում ամենասիրելի և տարբերվող երգչուհի ԼԻԱՆԱ-ն է… Երեկո՝ լի ջերմությամբ և գեղեցիկ կատարումներով Սայաթ-Նովա 19(Անի Պլազա հյուրանոցի հարևանությամբ) ՈՒՇԱԴՐՈՒԹՅՈՒՆ Սեղանները միացնելու համար պարտադիր է…"
    },
    "categories": [
-    "live_music",
-    "dancing"
+    "live_music"
    ],
    "company": [
     "friends",
@@ -1036,8 +1029,8 @@
    "hours": 2,
    "venue": "Ad Libitum Art Club",
    "area": "kentron",
-   "price_min": 3000,
-   "price_max": 3000,
+   "price_min": -1,
+   "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/52040",
    "type": "concert"
   },
@@ -1134,8 +1127,8 @@
    "hours": 2,
    "venue": "Victory Park",
    "area": "",
-   "price_min": 500,
-   "price_max": 500,
+   "price_min": -1,
+   "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51965",
    "type": "for kids"
   },
@@ -1149,8 +1142,7 @@
    },
    "categories": [
     "shows",
-    "learn",
-    "dancing"
+    "learn"
    ],
    "company": [
     "family"
@@ -1184,8 +1176,8 @@
    "hours": 2,
    "venue": "Կինոյի տուն",
    "area": "",
-   "price_min": 0,
-   "price_max": 0,
+   "price_min": 2000,
+   "price_max": 6000,
    "url": "https://www.tomsarkgh.am/en/event/51893",
    "type": "for kids"
   },
@@ -1247,7 +1239,6 @@
    },
    "categories": [
     "live_music",
-    "dancing",
     "lights"
    ],
    "company": [
@@ -1258,7 +1249,7 @@
    "hours": 2,
    "venue": "Aram Khachaturyan Concert Hall",
    "area": "kentron",
-   "price_min": 2627,
+   "price_min": 3000,
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/47390",
    "type": "classical"
@@ -1299,7 +1290,6 @@
    },
    "categories": [
     "live_music",
-    "dancing",
     "lights"
    ],
    "company": [
@@ -1310,7 +1300,7 @@
    "hours": 2,
    "venue": "Karen Demirchyan Sports and Concerts Complex",
    "area": "",
-   "price_min": 2026,
+   "price_min": 5000,
    "price_max": 5000,
    "url": "https://www.tomsarkgh.am/en/event/51828",
    "type": "concert"
@@ -1324,8 +1314,7 @@
     "en": "Կան երգեր, որոնք պարզապես լսում ենք, և կան երգեր, որոնք զգում ենք առաջին իսկ նոտայից։ Դեկտեմբերի 26-ին Ad Libitum Art Club-ի մտերմիկ բեմում ելույթ կունենան Ֆորշն ու Դավիթ Մուշեղյանը՝ կենդանի կատարումներով, սիրված…"
    },
    "categories": [
-    "live_music",
-    "dancing"
+    "live_music"
    ],
    "company": [
     "friends",
@@ -1384,8 +1373,8 @@
    "hours": 2,
    "venue": "Hin Ani Music Hall",
    "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 11000,
+   "price_max": 15000,
    "url": "https://www.tomsarkgh.am/en/event/44241",
    "type": "clubs"
   },
@@ -1399,7 +1388,6 @@
    },
    "categories": [
     "live_music",
-    "dancing",
     "lights"
    ],
    "company": [
@@ -1585,7 +1573,7 @@
    "venue": "Bohem theatre",
    "area": "kentron",
    "price_min": 3000,
-   "price_max": 12000,
+   "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/49786",
    "type": "comedy"
   },
@@ -1609,8 +1597,8 @@
    "hours": 2,
    "venue": "Pulpulak Jazz Club & Restaurant",
    "area": "kentron",
-   "price_min": 5000,
-   "price_max": 5000,
+   "price_min": -1,
+   "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51014",
    "type": "jazz"
   },
@@ -1659,8 +1647,8 @@
    "hours": 2,
    "venue": "Hin Ani Music Hall",
    "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 5000,
+   "price_max": 6000,
    "url": "https://www.tomsarkgh.am/en/event/46906",
    "type": "clubs & pubs"
   },
@@ -1684,8 +1672,8 @@
    "hours": 2,
    "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
    "area": "kentron",
-   "price_min": 0,
-   "price_max": 0,
+   "price_min": 10000,
+   "price_max": 15000,
    "url": "https://www.tomsarkgh.am/en/event/51847",
    "type": "concert"
   },
@@ -1709,8 +1697,8 @@
    "hours": 2,
    "venue": "Youth Experimental Theatre (Pap Tagavor street 26 (Amiryan))",
    "area": "",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 1500,
+   "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/51876",
    "type": "theater"
   },
@@ -1809,7 +1797,7 @@
    "hours": 2,
    "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
    "area": "kentron",
-   "price_min": 2819,
+   "price_min": 4000,
    "price_max": 15000,
    "url": "https://www.tomsarkgh.am/en/event/51920",
    "type": "dance"
@@ -1823,8 +1811,7 @@
     "en": "16+ Տևողություն՝ 1 ժամ 20 րոպե Կամերային թատրոնը շարունակում է իր երաժշտական-դոկումենտալ ներկայացումների շարքը, որի առաջին մեծ հաջողություններից էր «Ազնավուր․ ճանապարհորդություն ժամանակի և երաժշտության միջով»…"
    },
    "categories": [
-    "shows",
-    "dancing"
+    "shows"
    ],
    "company": [
     "friends",
@@ -1872,8 +1859,7 @@
     "en": "Հին Անի Մյուզիք Հոլլ-ի բեմում՝ Արսեն և Արթուր Սաֆարյաններն են… Անմոռանալի զգացողությունների մի ամբողջ վերհուշ` լցված կիթառների թովիչ մեղեդիներով … ՈՒՇԱԴՐՈՒԹՅՈՒՆ Սեղանները միացնելու համար պարտադիր է տոմսերը գնելու…"
    },
    "categories": [
-    "live_music",
-    "dancing"
+    "live_music"
    ],
    "company": [
     "friends",
@@ -1883,7 +1869,7 @@
    "hours": 2,
    "venue": "Hin Ani Music Hall",
    "area": "kentron",
-   "price_min": 8000,
+   "price_min": 6000,
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/44364",
    "type": "concert"
@@ -1898,8 +1884,7 @@
    },
    "categories": [
     "shows",
-    "learn",
-    "dancing"
+    "learn"
    ],
    "company": [
     "family"
@@ -2006,7 +1991,7 @@
    "venue": "Aram Khachaturyan Concert Hall",
    "area": "kentron",
    "price_min": 5000,
-   "price_max": 25000,
+   "price_max": 5000,
    "url": "https://www.tomsarkgh.am/en/event/48483",
    "type": "dance"
   },
@@ -2077,7 +2062,7 @@
    "hours": 2,
    "venue": "Hin Ani Music Hall",
    "area": "kentron",
-   "price_min": 8000,
+   "price_min": 6000,
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/44294",
    "type": "concert"
@@ -2168,7 +2153,6 @@
    },
    "categories": [
     "live_music",
-    "dancing",
     "lights"
    ],
    "company": [
@@ -2179,8 +2163,8 @@
    "hours": 2,
    "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
    "area": "kentron",
-   "price_min": 3122,
-   "price_max": 3122,
+   "price_min": -1,
+   "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51803",
    "type": "concert"
   },
@@ -2204,8 +2188,8 @@
    "hours": 2,
    "venue": "«Livingston» Restaurant",
    "area": "",
-   "price_min": 2027,
-   "price_max": 2027,
+   "price_min": -1,
+   "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51943",
    "type": "concert"
   },
@@ -2229,8 +2213,8 @@
    "hours": 2,
    "venue": "Adana Complex",
    "area": "",
-   "price_min": 100,
-   "price_max": 2027,
+   "price_min": -1,
+   "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51841",
    "type": "concert"
   },
@@ -2352,8 +2336,8 @@
    "hours": 2,
    "venue": "Hin Ani Music Hall",
    "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 5000,
+   "price_max": 6000,
    "url": "https://www.tomsarkgh.am/en/event/47715",
    "type": "concert"
   },
@@ -2379,7 +2363,7 @@
    "hours": 2,
    "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
    "area": "kentron",
-   "price_min": 2019,
+   "price_min": 5000,
    "price_max": 25000,
    "url": "https://www.tomsarkgh.am/en/event/51809",
    "type": "opera & ballet"
@@ -2427,8 +2411,8 @@
    "hours": 2,
    "venue": "Hamazgayin State Theater named after Sos Sargsyan",
    "area": "",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 1000,
+   "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/48143",
    "type": "theater"
   },
@@ -2451,8 +2435,8 @@
    "hours": 2,
    "venue": "Theatre on the Roof",
    "area": "malatia",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 5000,
+   "price_max": 6000,
    "url": "https://www.tomsarkgh.am/en/event/52036",
    "type": "theater"
   },
@@ -2475,8 +2459,8 @@
    "hours": 2,
    "venue": "Hin Ani Music Hall",
    "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
+   "price_min": 5000,
+   "price_max": 7000,
    "url": "https://www.tomsarkgh.am/en/event/44153",
    "type": "concert"
   },
@@ -2509,6 +2493,6 @@
  "source": {
   "name": "Tomsarkgh.am",
   "url": "https://www.tomsarkgh.am",
-  "updated": "2026-12-23T07:06+04:00"
+  "updated": "2026-12-23T07:13+04:00"
  }
 }
