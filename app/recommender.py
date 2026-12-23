@@ -7,8 +7,8 @@ Pipeline:
      0.25 * text match     (TF-IDF similarity between the answers and the event text)
      0.20 * company match  (does it suit who you're going with)
 3. Diversify with MMR, so five salsa nights don't crowd out everything else.
-4. Optional: let Claude re-rank the top candidates and write the "why" line
-   (set ANTHROPIC_API_KEY). Without a key the app still works end to end.
+4. Optional: an LLM re-ranks the top candidates and writes the "why" line
+   (set ANTHROPIC_API_KEY). Without a key the app works the same, minus this step.
 """
 from __future__ import annotations
 
@@ -154,7 +154,7 @@ def recommend(events: list[Event], a: Answers, k: int = 5, now: datetime | None 
     return recs
 
 
-# ---------- optional Claude re-ranking ----------
+# ---------- optional LLM re-ranking ----------
 
 PROMPT = """You help someone in Boston who is bored pick what to do.
 Their answers: {answers}
@@ -175,7 +175,7 @@ def llm_rerank(scored: list[tuple[Event, float]], a: Answers, k: int) -> list[Re
         for e, _ in scored
     ]
     body = {
-        "model": os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5"),
+        "model": os.getenv("LLM_MODEL", "claude-sonnet-5-5"),
         "max_tokens": 600,
         "messages": [{"role": "user", "content": PROMPT.format(
             answers=a.model_dump_json(), events=json.dumps(payload), k=k)}],
