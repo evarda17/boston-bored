@@ -21,6 +21,8 @@ from pathlib import Path
 import httpx
 from bs4 import BeautifulSoup
 
+from scripts import souly_events
+
 BASE = "https://www.tomsarkgh.am"
 CATEGORIES = ["Concert", "Theater", "Opera-Ballet", "Clubs-pubs", "For-kids", "Other"]
 OUT = Path(__file__).resolve().parents[1] / "docs" / "data" / "yerevan.json"
@@ -186,11 +188,21 @@ def main() -> None:
                 continue
             if ev and now - timedelta(hours=2) <= datetime.fromisoformat(ev["start"]) <= horizon:
                 events.append(ev)
+        try:
+            souly = souly_events.fetch(client, get, moods_for, area_for)
+        except httpx.HTTPError as err:
+            print(f"Souly skipped: {err}")
+            souly = []
+        souly = [e for e in souly if now - timedelta(hours=2) <= datetime.fromisoformat(e["start"]) <= now + timedelta(days=90)]
+        print(f"{len(souly)} Souly Music Hall events added from esora.app")
+        events += souly
     events.sort(key=lambda e: e["start"])
     if len(events) < 5:
         raise SystemExit(f"Only {len(events)} events parsed; keeping the old file.")
     city["events"] = events
     city["source"] = {"name": "Tomsarkgh.am", "url": BASE, "updated": now.isoformat(timespec="minutes")}
+    city["sources"] = [{"name": "Tomsarkgh.am", "url": BASE},
+                       {"name": "esora.app (Souly Music Hall)", "url": souly_events.ORGANIZER}]
     OUT.write_text(json.dumps(city, ensure_ascii=False, indent=1))
     known = sum(1 for e in events if e["area"])
     print(f"Saved {len(events)} upcoming events ({known} with a known district) to {OUT}")

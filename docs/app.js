@@ -214,7 +214,7 @@ function header(city) {
   $("title").textContent = t().title(L(city.name));
   $("subtitle").textContent = t().subtitle;
   $("note").innerHTML = city.source
-    ? `${t().real} <a href="${city.source.url}" target="_blank" rel="noopener">${city.source.name}</a> · ${new Date(city.source.updated).toLocaleDateString(LOCALE[state.lang])}`
+    ? `${t().real} ${(city.sources || [city.source]).map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`).join(", ")} · ${new Date(city.source.updated).toLocaleDateString(LOCALE[state.lang])}`
     : t().note;
   document.documentElement.lang = state.lang;
   document.title = t().title(L(city.name));
