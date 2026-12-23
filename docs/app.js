@@ -199,7 +199,7 @@ function why(e, start, city) {
             : `${money(city, e.price_min)}–${money(city, e.price_max)}`);
   const area = city.areas.find((x) => x.value === e.area);
   if (area) bits.push(L(area.label));
-  bits.push(start.toLocaleString(LOCALE[state.lang], { weekday: "short", hour: "numeric", minute: "2-digit" }));
+  bits.push(start.toLocaleString(LOCALE[state.lang], { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: city.tz || undefined }));
   return bits.join(" · ");
 }
 

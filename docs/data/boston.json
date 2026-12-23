@@ -1070,5 +1070,6 @@
    "price_min": 12,
    "price_max": 12
   }
- ]
+ ],
+ "tz": "America/New_York"
 }
