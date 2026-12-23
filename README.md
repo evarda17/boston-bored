@@ -14,6 +14,10 @@ A small web app that asks five quick questions and suggests a short list of thin
 
 Event sites show you everything at once. This app keeps it simple: tell it your mood, who you're with, when, your budget and where. It returns **five varied ideas**, each with a one-line reason. Every question is multi-select, because "I'm up for dancing *or* food" is how people actually decide.
 
+## Related writing
+
+[The December glow-up: holiday light shows and foot traffic](https://www.precisely.com/blog/cat-location-intelligence/the-december-glow-up-holiday-light-shows-and-foot-traffic/) (Precisely blog, Dec 2026): an interactive analysis of anonymized visit data at 36 zoos and botanical gardens and three downtown tree lightings. Venues with holiday light shows were a median 46% busier than in early November, while zoos without shows were 32% quieter. It's the same question behind this app's "lights" mood: what actually gets people out of the house in winter.
+
 ## Web version
 
 `docs/` holds a browser-only version (plain HTML and JavaScript, no server) that GitHub Pages hosts for free. It uses the same ranking idea as the Python app, with simpler keyword text matching instead of TF-IDF, and supports more than one city:
