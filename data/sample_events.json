@@ -1,0 +1,891 @@
+[
+ {
+  "id": "s01",
+  "title": "Beginner salsa social",
+  "description": "Free 30-minute lesson, then open social dancing with a live DJ. No partner needed.",
+  "categories": [
+   "dancing"
+  ],
+  "company": [
+   "solo",
+   "friends",
+   "date"
+  ],
+  "day_offset": 0,
+  "start_time": "20:00",
+  "hours": 3,
+  "venue": "Riverside Dance Hall",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 0,
+  "price_max": 15,
+  "url": ""
+ },
+ {
+  "id": "s02",
+  "title": "Bachata night with live band",
+  "description": "Bachata and salsa dancing with a live Latin band; casual crowd, all levels.",
+  "categories": [
+   "dancing",
+   "live_music"
+  ],
+  "company": [
+   "friends",
+   "date"
+  ],
+  "day_offset": 1,
+  "start_time": "21:00",
+  "hours": 3,
+  "venue": "Harbor Room",
+  "neighborhood": "seaport_southie",
+  "price_min": 15,
+  "price_max": 20,
+  "url": ""
+ },
+ {
+  "id": "s03",
+  "title": "Swing dance Sunday",
+  "description": "Lindy hop lesson and social dance to a jazz trio.",
+  "categories": [
+   "dancing",
+   "live_music"
+  ],
+  "company": [
+   "solo",
+   "friends",
+   "date"
+  ],
+  "day_offset": 5,
+  "start_time": "18:00",
+  "hours": 3,
+  "venue": "Elm Street Ballroom",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 10,
+  "price_max": 12,
+  "url": ""
+ },
+ {
+  "id": "s04",
+  "title": "Silent disco on the waterfront",
+  "description": "Three DJ channels on wireless headphones; dance by the harbor.",
+  "categories": [
+   "dancing",
+   "outdoors"
+  ],
+  "company": [
+   "friends"
+  ],
+  "day_offset": 2,
+  "start_time": "19:30",
+  "hours": 2,
+  "venue": "Pier Lawn",
+  "neighborhood": "seaport_southie",
+  "price_min": 20,
+  "price_max": 25,
+  "url": ""
+ },
+ {
+  "id": "s05",
+  "title": "Open mic jazz jam",
+  "description": "Bring an instrument or just listen. Relaxed, friendly room.",
+  "categories": [
+   "live_music",
+   "chill"
+  ],
+  "company": [
+   "solo",
+   "friends",
+   "date"
+  ],
+  "day_offset": 0,
+  "start_time": "19:00",
+  "hours": 3,
+  "venue": "Blue Lantern Cafe",
+  "neighborhood": "jp_roxbury",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s06",
+  "title": "Indie rock showcase",
+  "description": "Four local bands, standing room, cash bar.",
+  "categories": [
+   "live_music"
+  ],
+  "company": [
+   "friends"
+  ],
+  "day_offset": 1,
+  "start_time": "20:30",
+  "hours": 3,
+  "venue": "Brick Basement",
+  "neighborhood": "allston_brighton",
+  "price_min": 18,
+  "price_max": 22,
+  "url": ""
+ },
+ {
+  "id": "s07",
+  "title": "Chamber orchestra by candlelight",
+  "description": "Vivaldi and Bach by candlelight in a historic church.",
+  "categories": [
+   "live_music",
+   "chill"
+  ],
+  "company": [
+   "date",
+   "solo"
+  ],
+  "day_offset": 3,
+  "start_time": "19:30",
+  "hours": 2,
+  "venue": "Old Stone Church",
+  "neighborhood": "downtown_backbay",
+  "price_min": 35,
+  "price_max": 55,
+  "url": ""
+ },
+ {
+  "id": "s08",
+  "title": "Free museum evening",
+  "description": "Galleries open late with free admission and a pop-up talk on modern prints.",
+  "categories": [
+   "art",
+   "learn"
+  ],
+  "company": [
+   "solo",
+   "friends",
+   "date"
+  ],
+  "day_offset": 2,
+  "start_time": "17:00",
+  "hours": 4,
+  "venue": "City Art Museum",
+  "neighborhood": "downtown_backbay",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s09",
+  "title": "Gallery walk: SoWa artists",
+  "description": "Open studios and small galleries, self-guided walk.",
+  "categories": [
+   "art",
+   "outdoors"
+  ],
+  "company": [
+   "solo",
+   "friends",
+   "date"
+  ],
+  "day_offset": 4,
+  "start_time": "11:00",
+  "hours": 4,
+  "venue": "SoWa Studios",
+  "neighborhood": "downtown_backbay",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s10",
+  "title": "Mural and street art tour",
+  "description": "Guided walking tour of murals with the artists' stories.",
+  "categories": [
+   "art",
+   "outdoors",
+   "learn"
+  ],
+  "company": [
+   "solo",
+   "friends",
+   "family"
+  ],
+  "day_offset": 5,
+  "start_time": "14:00",
+  "hours": 2,
+  "venue": "Central Square meeting point",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 15,
+  "price_max": 15,
+  "url": ""
+ },
+ {
+  "id": "s11",
+  "title": "Watercolor for beginners",
+  "description": "Two-hour class, all materials included. Take home your painting.",
+  "categories": [
+   "art",
+   "learn",
+   "chill"
+  ],
+  "company": [
+   "solo",
+   "date",
+   "friends"
+  ],
+  "day_offset": 3,
+  "start_time": "18:30",
+  "hours": 2,
+  "venue": "Maple Art Studio",
+  "neighborhood": "jp_roxbury",
+  "price_min": 40,
+  "price_max": 40,
+  "url": ""
+ },
+ {
+  "id": "s12",
+  "title": "Holiday makers market",
+  "description": "60 local makers: jewelry, ceramics, prints, candles. Hot cider.",
+  "categories": [
+   "markets",
+   "food_drink"
+  ],
+  "company": [
+   "solo",
+   "friends",
+   "family",
+   "date"
+  ],
+  "day_offset": 4,
+  "start_time": "10:00",
+  "hours": 6,
+  "venue": "Union Hall",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s13",
+  "title": "Vintage flea market",
+  "description": "Vintage clothing, records and home goods from 40 vendors.",
+  "categories": [
+   "markets"
+  ],
+  "company": [
+   "solo",
+   "friends"
+  ],
+  "day_offset": 5,
+  "start_time": "09:00",
+  "hours": 5,
+  "venue": "Parking Lot Market",
+  "neighborhood": "allston_brighton",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s14",
+  "title": "Night market with food trucks",
+  "description": "Food trucks, small vendors and a DJ under string lights.",
+  "categories": [
+   "markets",
+   "food_drink",
+   "lights"
+  ],
+  "company": [
+   "friends",
+   "date",
+   "family"
+  ],
+  "day_offset": 4,
+  "start_time": "17:00",
+  "hours": 4,
+  "venue": "Seaport Green",
+  "neighborhood": "seaport_southie",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s15",
+  "title": "Craft beer tasting flight",
+  "description": "Five tasters from local breweries, guided by the brewer.",
+  "categories": [
+   "food_drink"
+  ],
+  "company": [
+   "friends",
+   "date"
+  ],
+  "day_offset": 1,
+  "start_time": "18:00",
+  "hours": 2,
+  "venue": "Hop & Barrel",
+  "neighborhood": "seaport_southie",
+  "price_min": 25,
+  "price_max": 25,
+  "url": ""
+ },
+ {
+  "id": "s16",
+  "title": "Dumpling-making class",
+  "description": "Learn to fold three kinds of dumplings, then eat them.",
+  "categories": [
+   "food_drink",
+   "learn"
+  ],
+  "company": [
+   "date",
+   "friends",
+   "solo"
+  ],
+  "day_offset": 3,
+  "start_time": "18:00",
+  "hours": 2,
+  "venue": "Golden Wok Kitchen",
+  "neighborhood": "downtown_backbay",
+  "price_min": 45,
+  "price_max": 45,
+  "url": ""
+ },
+ {
+  "id": "s17",
+  "title": "Natural wine tasting",
+  "description": "Six wines from small producers with cheese pairings.",
+  "categories": [
+   "food_drink"
+  ],
+  "company": [
+   "date",
+   "friends"
+  ],
+  "day_offset": 2,
+  "start_time": "19:00",
+  "hours": 2,
+  "venue": "Cellar 12",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 35,
+  "price_max": 35,
+  "url": ""
+ },
+ {
+  "id": "s18",
+  "title": "Stand-up comedy night",
+  "description": "Local comics and one headliner. Two-drink minimum.",
+  "categories": [
+   "shows"
+  ],
+  "company": [
+   "friends",
+   "date"
+  ],
+  "day_offset": 1,
+  "start_time": "20:00",
+  "hours": 2,
+  "venue": "Laugh Loft",
+  "neighborhood": "downtown_backbay",
+  "price_min": 20,
+  "price_max": 25,
+  "url": ""
+ },
+ {
+  "id": "s19",
+  "title": "Improv comedy show",
+  "description": "Audience-suggested scenes; family-friendly early show.",
+  "categories": [
+   "shows"
+  ],
+  "company": [
+   "friends",
+   "family",
+   "date"
+  ],
+  "day_offset": 5,
+  "start_time": "16:00",
+  "hours": 1.5,
+  "venue": "Corner Theater",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 12,
+  "price_max": 15,
+  "url": ""
+ },
+ {
+  "id": "s20",
+  "title": "Community theater: winter play",
+  "description": "A cozy holiday play by a neighborhood troupe.",
+  "categories": [
+   "shows"
+  ],
+  "company": [
+   "family",
+   "date",
+   "friends"
+  ],
+  "day_offset": 4,
+  "start_time": "19:00",
+  "hours": 2,
+  "venue": "Hillside Playhouse",
+  "neighborhood": "jp_roxbury",
+  "price_min": 15,
+  "price_max": 20,
+  "url": ""
+ },
+ {
+  "id": "s21",
+  "title": "Drag brunch",
+  "description": "Drag performances with brunch; reservations recommended.",
+  "categories": [
+   "shows",
+   "food_drink"
+  ],
+  "company": [
+   "friends"
+  ],
+  "day_offset": 5,
+  "start_time": "11:30",
+  "hours": 2,
+  "venue": "Velvet Room",
+  "neighborhood": "downtown_backbay",
+  "price_min": 45,
+  "price_max": 55,
+  "url": ""
+ },
+ {
+  "id": "s22",
+  "title": "Arboretum winter walk",
+  "description": "Guided walk among evergreens and winter berries.",
+  "categories": [
+   "outdoors",
+   "learn",
+   "chill"
+  ],
+  "company": [
+   "solo",
+   "family",
+   "friends"
+  ],
+  "day_offset": 4,
+  "start_time": "10:00",
+  "hours": 2,
+  "venue": "The Arboretum",
+  "neighborhood": "jp_roxbury",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s23",
+  "title": "Public ice skating",
+  "description": "Skating on the pond; skate rentals available.",
+  "categories": [
+   "outdoors"
+  ],
+  "company": [
+   "family",
+   "date",
+   "friends"
+  ],
+  "day_offset": 2,
+  "start_time": "16:00",
+  "hours": 3,
+  "venue": "Common Pond Rink",
+  "neighborhood": "downtown_backbay",
+  "price_min": 0,
+  "price_max": 15,
+  "url": ""
+ },
+ {
+  "id": "s24",
+  "title": "Sunset harbor walk",
+  "description": "Easy 3-mile walk along the harborwalk with a guide.",
+  "categories": [
+   "outdoors",
+   "chill"
+  ],
+  "company": [
+   "solo",
+   "friends"
+  ],
+  "day_offset": 1,
+  "start_time": "15:30",
+  "hours": 2,
+  "venue": "Harborwalk",
+  "neighborhood": "seaport_southie",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s25",
+  "title": "Group bike ride along the river",
+  "description": "Casual 10-mile social ride, all paces welcome.",
+  "categories": [
+   "outdoors"
+  ],
+  "company": [
+   "solo",
+   "friends"
+  ],
+  "day_offset": 5,
+  "start_time": "09:30",
+  "hours": 2,
+  "venue": "River Path",
+  "neighborhood": "allston_brighton",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s26",
+  "title": "Winter lights festival",
+  "description": "Light installations, lantern walk and warm drinks.",
+  "categories": [
+   "lights",
+   "outdoors"
+  ],
+  "company": [
+   "family",
+   "date",
+   "friends"
+  ],
+  "day_offset": 3,
+  "start_time": "17:00",
+  "hours": 4,
+  "venue": "Botanic Garden",
+  "neighborhood": "jp_roxbury",
+  "price_min": 15,
+  "price_max": 25,
+  "url": ""
+ },
+ {
+  "id": "s27",
+  "title": "Holiday lights trolley tour",
+  "description": "Ride past the best-lit streets with carols on board.",
+  "categories": [
+   "lights"
+  ],
+  "company": [
+   "family",
+   "date"
+  ],
+  "day_offset": 4,
+  "start_time": "18:00",
+  "hours": 1.5,
+  "venue": "Trolley stop, Copley",
+  "neighborhood": "downtown_backbay",
+  "price_min": 30,
+  "price_max": 30,
+  "url": ""
+ },
+ {
+  "id": "s28",
+  "title": "Lantern-making workshop",
+  "description": "Make a paper lantern, then join the evening lantern parade.",
+  "categories": [
+   "lights",
+   "learn",
+   "art"
+  ],
+  "company": [
+   "family",
+   "friends",
+   "solo"
+  ],
+  "day_offset": 2,
+  "start_time": "15:00",
+  "hours": 3,
+  "venue": "Community Center",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 0,
+  "price_max": 10,
+  "url": ""
+ },
+ {
+  "id": "s29",
+  "title": "Planetarium light and laser show",
+  "description": "Laser show set to classic albums.",
+  "categories": [
+   "lights",
+   "shows"
+  ],
+  "company": [
+   "friends",
+   "date"
+  ],
+  "day_offset": 1,
+  "start_time": "21:00",
+  "hours": 1,
+  "venue": "Science Center Dome",
+  "neighborhood": "downtown_backbay",
+  "price_min": 15,
+  "price_max": 18,
+  "url": ""
+ },
+ {
+  "id": "s30",
+  "title": "Data science meetup: recommender systems",
+  "description": "Two short talks and networking.",
+  "categories": [
+   "learn"
+  ],
+  "company": [
+   "solo",
+   "friends"
+  ],
+  "day_offset": 2,
+  "start_time": "18:00",
+  "hours": 2,
+  "venue": "Kendall Co-work",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s31",
+  "title": "Pottery wheel taster",
+  "description": "Try the wheel in a small group; pieces glazed and fired for you.",
+  "categories": [
+   "learn",
+   "art"
+  ],
+  "company": [
+   "date",
+   "friends",
+   "solo"
+  ],
+  "day_offset": 3,
+  "start_time": "19:00",
+  "hours": 2,
+  "venue": "Clay Barn",
+  "neighborhood": "allston_brighton",
+  "price_min": 55,
+  "price_max": 55,
+  "url": ""
+ },
+ {
+  "id": "s32",
+  "title": "History walking tour",
+  "description": "Revolution-era sites in 90 minutes.",
+  "categories": [
+   "learn",
+   "outdoors"
+  ],
+  "company": [
+   "solo",
+   "family",
+   "friends"
+  ],
+  "day_offset": 5,
+  "start_time": "13:00",
+  "hours": 1.5,
+  "venue": "Downtown meeting point",
+  "neighborhood": "downtown_backbay",
+  "price_min": 20,
+  "price_max": 20,
+  "url": ""
+ },
+ {
+  "id": "s33",
+  "title": "Bookstore author reading",
+  "description": "A novelist reads and signs; tea served.",
+  "categories": [
+   "learn",
+   "chill"
+  ],
+  "company": [
+   "solo",
+   "date"
+  ],
+  "day_offset": 1,
+  "start_time": "19:00",
+  "hours": 1.5,
+  "venue": "Corner Books",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s34",
+  "title": "Sound bath meditation",
+  "description": "Guided meditation with crystal bowls. Mats provided.",
+  "categories": [
+   "chill"
+  ],
+  "company": [
+   "solo",
+   "date"
+  ],
+  "day_offset": 0,
+  "start_time": "19:30",
+  "hours": 1,
+  "venue": "Quiet Studio",
+  "neighborhood": "jp_roxbury",
+  "price_min": 20,
+  "price_max": 20,
+  "url": ""
+ },
+ {
+  "id": "s35",
+  "title": "Board game cafe night",
+  "description": "Hundreds of games, a game guru to help you pick.",
+  "categories": [
+   "chill",
+   "food_drink"
+  ],
+  "company": [
+   "friends",
+   "date",
+   "family"
+  ],
+  "day_offset": 0,
+  "start_time": "18:00",
+  "hours": 4,
+  "venue": "Meeple Cafe",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 8,
+  "price_max": 10,
+  "url": ""
+ },
+ {
+  "id": "s36",
+  "title": "Knit and crochet circle",
+  "description": "Bring a project or learn the basics; yarn to borrow.",
+  "categories": [
+   "chill",
+   "learn"
+  ],
+  "company": [
+   "solo",
+   "friends"
+  ],
+  "day_offset": 3,
+  "start_time": "18:30",
+  "hours": 2,
+  "venue": "Library Branch",
+  "neighborhood": "allston_brighton",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s37",
+  "title": "Yoga in the conservatory",
+  "description": "Gentle flow among tropical plants.",
+  "categories": [
+   "chill",
+   "outdoors"
+  ],
+  "company": [
+   "solo",
+   "date"
+  ],
+  "day_offset": 4,
+  "start_time": "09:00",
+  "hours": 1,
+  "venue": "Glass Conservatory",
+  "neighborhood": "jp_roxbury",
+  "price_min": 25,
+  "price_max": 25,
+  "url": ""
+ },
+ {
+  "id": "s38",
+  "title": "Kids science morning",
+  "description": "Hands-on experiments for ages 4-10.",
+  "categories": [
+   "learn"
+  ],
+  "company": [
+   "family"
+  ],
+  "day_offset": 4,
+  "start_time": "10:00",
+  "hours": 2,
+  "venue": "Science Center",
+  "neighborhood": "downtown_backbay",
+  "price_min": 0,
+  "price_max": 12,
+  "url": ""
+ },
+ {
+  "id": "s39",
+  "title": "Trivia night",
+  "description": "Teams of up to six, prizes for the top three.",
+  "categories": [
+   "food_drink",
+   "chill"
+  ],
+  "company": [
+   "friends"
+  ],
+  "day_offset": 2,
+  "start_time": "20:00",
+  "hours": 2,
+  "venue": "The Local Pub",
+  "neighborhood": "allston_brighton",
+  "price_min": 0,
+  "price_max": 0,
+  "url": ""
+ },
+ {
+  "id": "s40",
+  "title": "Latin dance party",
+  "description": "DJ spinning salsa, bachata and reggaeton till late.",
+  "categories": [
+   "dancing"
+  ],
+  "company": [
+   "friends",
+   "solo"
+  ],
+  "day_offset": 4,
+  "start_time": "22:00",
+  "hours": 3,
+  "venue": "Club Sol",
+  "neighborhood": "downtown_backbay",
+  "price_min": 15,
+  "price_max": 20,
+  "url": ""
+ },
+ {
+  "id": "s41",
+  "title": "Contra dance with live fiddle",
+  "description": "Called dances, no experience needed, all ages.",
+  "categories": [
+   "dancing",
+   "live_music"
+  ],
+  "company": [
+   "solo",
+   "family",
+   "friends"
+  ],
+  "day_offset": 6,
+  "start_time": "19:00",
+  "hours": 3,
+  "venue": "Grange Hall",
+  "neighborhood": "cambridge_somerville",
+  "price_min": 10,
+  "price_max": 10,
+  "url": ""
+ },
+ {
+  "id": "s42",
+  "title": "Film screening under the stars (heated tent)",
+  "description": "Classic movie night with blankets and popcorn.",
+  "categories": [
+   "shows",
+   "chill"
+  ],
+  "company": [
+   "date",
+   "friends",
+   "family"
+  ],
+  "day_offset": 3,
+  "start_time": "19:00",
+  "hours": 2,
+  "venue": "Rooftop Tent",
+  "neighborhood": "seaport_southie",
+  "price_min": 12,
+  "price_max": 12,
+  "url": ""
+ }
+]

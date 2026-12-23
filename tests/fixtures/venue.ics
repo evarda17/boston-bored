@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Test Venue//EN
+BEGIN:VEVENT
+UID:1@test
+SUMMARY:Free salsa lesson and social
+DESCRIPTION:Beginner salsa lesson, then social dancing. Free entry.
+LOCATION:Test Hall
+DTSTART:20261223T200000
+DTEND:20261223T230000
+URL:https://example.org/salsa
+END:VEVENT
+BEGIN:VEVENT
+UID:2@test
+SUMMARY:Kids pottery workshop
+DESCRIPTION:Family workshop for all ages.
+LOCATION:Test Studio
+DTSTART;VALUE=DATE:20261224
+END:VEVENT
+END:VCALENDAR

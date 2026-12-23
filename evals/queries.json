@@ -1,0 +1,22 @@
+{
+  "_about": "Hand-labeled test set for the sample events. 'today' is a fixed Monday so the time windows are stable. 'relevant' lists the sample event ids a person with these answers would actually be happy to see. Labels were made by reading each event's description, not by looking at the recommender's output.",
+  "today": "2026-12-21",
+  "now": "2026-12-21T12:00:00",
+  "queries": [
+    {"id": "q01", "answers": {"mood": ["dancing"], "company": ["solo"], "when": ["week"], "budget": ["under_20"]}, "relevant": ["s01", "s02", "s03", "s40", "s41"]},
+    {"id": "q02", "answers": {"mood": ["art"], "budget": ["free"], "when": ["week"]}, "relevant": ["s08", "s09", "s28"]},
+    {"id": "q03", "answers": {"mood": ["lights"], "company": ["family"], "when": ["week"]}, "relevant": ["s26", "s27", "s28", "s14"]},
+    {"id": "q04", "answers": {"mood": ["food_drink"], "company": ["date"], "budget": ["under_50"], "when": ["week"]}, "relevant": ["s15", "s16", "s17", "s35", "s14"]},
+    {"id": "q05", "answers": {"mood": ["chill"], "company": ["solo"], "budget": ["free"], "when": ["week"]}, "relevant": ["s05", "s33", "s36", "s22", "s24"]},
+    {"id": "q06", "answers": {"mood": ["live_music"], "company": ["friends"], "when": ["tonight"]}, "relevant": ["s05"]},
+    {"id": "q07", "answers": {"mood": ["shows"], "company": ["family"], "when": ["week"]}, "relevant": ["s19", "s20", "s42"]},
+    {"id": "q08", "answers": {"mood": ["outdoors"], "company": ["friends"], "budget": ["free"], "when": ["week"]}, "relevant": ["s22", "s24", "s25", "s23", "s09"]},
+    {"id": "q09", "answers": {"mood": ["learn"], "company": ["solo"], "area": ["cambridge_somerville"], "when": ["week"]}, "relevant": ["s30", "s33", "s28", "s10"]},
+    {"id": "q10", "answers": {"mood": ["markets"], "when": ["weekend"]}, "relevant": ["s13"]},
+    {"id": "q11", "answers": {"mood": ["dancing", "live_music"], "company": ["date"], "when": ["week"]}, "relevant": ["s02", "s03", "s41", "s01"]},
+    {"id": "q12", "answers": {"text": "somewhere cozy and quiet inside, maybe with tea or books", "when": ["week"]}, "relevant": ["s33", "s35", "s34", "s36"]},
+    {"id": "q13", "answers": {"mood": ["art", "food_drink"], "company": ["friends"], "budget": ["under_50"], "when": ["week"]}, "relevant": ["s12", "s14", "s08", "s09", "s15", "s17"]},
+    {"id": "q14", "answers": {"mood": ["chill"], "company": ["date"], "when": ["week"]}, "relevant": ["s07", "s34", "s33", "s37", "s42"]},
+    {"id": "q15", "answers": {"mood": ["dancing"], "budget": ["free"], "when": ["week"]}, "relevant": ["s01"]}
+  ]
+}

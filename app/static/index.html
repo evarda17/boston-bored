@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bored in Boston?</title>
+<style>
+  :root {
+    --bg: #fbf7f2; --card: #ffffff; --ink: #1f1d1a; --muted: #6b655d;
+    --accent: #c2410c; --accent-soft: #fde8dc; --line: #ece5dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #171512; --card: #221f1b; --ink: #f3eee7; --muted: #a9a196;
+            --accent: #fb8a4f; --accent-soft: #3a2619; --line: #34302a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 28px 16px 48px; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .progress { height: 4px; background: var(--line); border-radius: 4px; margin-bottom: 24px; overflow: hidden; }
+  .progress > div { height: 100%; background: var(--accent); width: 0; transition: width .25s; }
+  h2 { font-size: 22px; margin: 0 0 4px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chip { border: 1.5px solid var(--line); background: var(--card); color: var(--ink);
+          padding: 10px 14px; border-radius: 999px; font-size: 15px; cursor: pointer; }
+  .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+  textarea { width: 100%; margin-top: 16px; padding: 12px; border-radius: 12px; border: 1.5px solid var(--line);
+             background: var(--card); color: var(--ink); font: inherit; resize: vertical; min-height: 64px; }
+  .nav { display: flex; justify-content: space-between; margin-top: 28px; gap: 12px; }
+  button.btn { border: 0; border-radius: 12px; padding: 12px 20px; font-size: 16px; font-weight: 600; cursor: pointer; }
+  .primary { background: var(--accent); color: #fff; flex: 1; }
+  .ghost { background: transparent; color: var(--muted); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin-bottom: 12px; }
+  .card h3 { margin: 0 0 4px; font-size: 18px; }
+  .why { color: var(--accent); font-size: 14px; font-weight: 600; margin: 0 0 6px; }
+  .desc { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+  .row { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+  .venue { font-size: 14px; }
+  .votes button { background: none; border: 1px solid var(--line); border-radius: 10px; padding: 4px 10px; cursor: pointer; font-size: 16px; }
+  .votes button.on { border-color: var(--accent); background: var(--accent-soft); }
+  .empty { color: var(--muted); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bored in Boston?</h1>
+  <p class="sub">Five quick questions, a short list of things to do.</p>
+  <div class="progress"><div id="bar"></div></div>
+
+  <section id="quiz"></section>
+  <section id="results" class="hidden"></section>
+</main>
+
+<script>
+const state = { step: 0, quiz: [], answers: { mood: [], company: [], when: [], budget: [], area: [], text: "" } };
+const $ = (id) => document.getElementById(id);
+
+async function load() {
+  state.quiz = await (await fetch("/api/quiz")).json();
+  render();
+}
+
+function render() {
+  const q = state.quiz[state.step];
+  const last = state.step === state.quiz.length - 1;
+  $("bar").style.width = `${(state.step / state.quiz.length) * 100}%`;
+  const chosen = state.answers[q.key];
+  $("quiz").innerHTML = `
+    <h2>${q.question}</h2>
+    <p class="hint">${q.hint}</p>
+    <div class="chips">
+      ${q.options.map(o => `<button class="chip" aria-pressed="${chosen.includes(o.value)}" data-v="${o.value}">${o.label}</button>`).join("")}
+    </div>
+    ${last ? `<textarea id="free" placeholder="Anything else? e.g. somewhere warm, with salsa">${state.answers.text}</textarea>` : ""}
+    <div class="nav">
+      ${state.step > 0 ? `<button class="btn ghost" id="back">Back</button>` : `<span></span>`}
+      <button class="btn primary" id="next">${last ? "Show me ideas" : "Next"}</button>
+    </div>`;
+  document.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+    const v = b.dataset.v, list = state.answers[q.key];
+    const i = list.indexOf(v);
+    i >= 0 ? list.splice(i, 1) : list.push(v);
+    b.setAttribute("aria-pressed", i < 0);
+  });
+  if ($("back")) $("back").onclick = () => { state.step--; render(); };
+  $("next").onclick = () => {
+    if ($("free")) state.answers.text = $("free").value;
+    if (last) return show();
+    state.step++; render();
+  };
+}
+
+async function show() {
+  $("bar").style.width = "100%";
+  $("quiz").classList.add("hidden");
+  const res = $("results");
+  res.classList.remove("hidden");
+  res.innerHTML = `<p class="empty">Finding things to do…</p>`;
+  const recs = await (await fetch("/api/recommend", {
+    method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ answers: state.answers, k: 5 })
+  })).json();
+  res.innerHTML = `<h2>Here's what I'd do</h2><p class="hint">Tap 👍 or 👎 so it learns what you like.</p>` +
+    (recs.length ? recs.map(card).join("") : `<p class="empty">Nothing matches all of that. Try widening the time or budget.</p>`) +
+    `<div class="nav"><button class="btn ghost" id="again">Start over</button></div>`;
+  document.querySelectorAll(".votes button").forEach(b => b.onclick = () => vote(b));
+  $("again").onclick = () => location.reload();
+}
+
+function card(r) {
+  const e = r.event;
+  const link = e.url ? `<a href="${e.url}" target="_blank" rel="noopener">Details</a>` : "";
+  return `<div class="card">
+    <h3>${e.title}</h3>
+    <p class="why">${r.why}</p>
+    <p class="desc">${e.description}</p>
+    <div class="row"><span class="venue">${e.venue} ${link}</span>
+      <span class="votes" data-id="${e.id}"><button data-v="1">👍</button> <button data-v="-1">👎</button></span></div>
+  </div>`;
+}
+
+async function vote(b) {
+  const box = b.parentElement;
+  box.querySelectorAll("button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  await fetch("/api/feedback", { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ event_id: box.dataset.id, vote: Number(b.dataset.v), answers: state.answers }) });
+}
+
+load();
+</script>
+</body>
+</html>
