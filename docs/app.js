@@ -90,7 +90,7 @@ const t = () => T[state.lang];
 const L = (obj) => (obj && (obj[state.lang] || obj.en)) || "";
 
 async function loadCity(id) {
-  if (!state.data[id]) state.data[id] = await (await fetch(`data/${id}.json`)).json();
+  if (!state.data[id]) state.data[id] = await (await fetch(`data/${id}.json`, { cache: "no-cache" })).json();
   return state.data[id];
 }
 
