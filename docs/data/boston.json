@@ -56,31 +56,6 @@
  ],
  "events": [
   {
-   "id": "btreeboston5",
-   "title": {
-    "en": "A Tree For Boston"
-   },
-   "description": {
-    "en": "Boston gets a Christmas tree every year from Nova Scotia. Do you know the story behind it? Why does Nova Scotia send Boston a Christmas tree? To find out the answer hear the story from one of Boston's Park Rangers…"
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-23T12:30:00-05:00",
-   "hours": 1,
-   "venue": "Boston Common Christmas Tree",
-   "area": "downtown_backbay",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/calendar/tree-boston-5",
-   "type": "city event"
-  },
-  {
    "id": "ddantes-sat1226",
    "title": {
     "en": "Dante's Salsa & Bachata"
@@ -208,6 +183,32 @@
    "price_min": 15,
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
+  },
+  {
+   "id": "dbarco-nye1231",
+   "title": {
+    "en": "New Year's Eve 2027 at El Barco"
+   },
+   "description": {
+    "en": "New Year's Eve party with music and dancing, 9pm–2am. Ticket prices are on the event page. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-31T21:00:00-05:00",
+   "hours": 5,
+   "venue": "El Barco, 50 Dalton St",
+   "area": "downtown_backbay",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-el-barco-tickets-2004929861186",
    "type": "dance social"
   },
   {
@@ -987,7 +988,7 @@
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-23T12:33-05:00"
+  "updated": "2026-12-23T14:48-05:00"
  },
  "sources": [
   {
