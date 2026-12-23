@@ -44,7 +44,7 @@ KEYWORDS = {
     "chill": ["meditation", "yoga", "reading", "book", "library"],
 }
 FAMILY = ["family", "families", "kids", "children", "all ages", "story time", "storytime"]
-BORING = ["office hours", "abutters", "meeting", "hearing", "info session", "clinic", "support group",
+BORING = ["office hours", "by phone", "consultation", "immigration", "tax prep", "abutters", "meeting", "hearing", "info session", "clinic", "support group",
           "public comment", "workshop for businesses", "certification", "zoning", "council"]
 AREA_WORDS = {
     "cambridge_somerville": ["cambridge", "somerville", "02139", "02138", "02142", "02140", "02143", "02144"],
