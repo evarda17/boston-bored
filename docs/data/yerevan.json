@@ -303,6 +303,31 @@
    "type": "for kids"
   },
   {
+   "id": "kaguhinnerkayacum12231500",
+   "title": {
+    "en": "THE SNOW QUEEN"
+   },
+   "description": {
+    "en": "Ըստ Հ.Ք. Անդերսենի Ամանորի երաժշտական ներկայացում Բեմականացման և բեմադրության հեղինակ՝ Քրիստինե Ասրյան Նկարիչ՝ Սուսաննա Հախվերդյան Կոմպոզիտոր՝ Էլլադա Սայադյան Կազմակերպիչ՝ Երևանի խամաճիկների պետական թատրոն ՊՈԱԿ Photo…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-23T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Երևանի խամաճիկների պետական թատրոն",
+   "area": "",
+   "price_min": 1500,
+   "price_max": 1500,
+   "url": "https://ticketon.am/en/event/dzyune-taguhin-nerkayacum",
+   "type": "for kids"
+  },
+  {
    "id": "t51939",
    "title": {
     "en": "Տաք ձմեռ․ Ամանորյա ներկայացում"
@@ -475,6 +500,55 @@
    "type": "for kids"
   },
   {
+   "id": "kosenpatriarkha12231900",
+   "title": {
+    "en": "Осень Патриарха"
+   },
+   "description": {
+    "en": "Добрый день! Мы — команда театра Артен, приглашаем вас на моноспектакль Ульяны Кирпиченко по мотивам одноимённого романа Г.-Г. Маркеса Кому принадлежит власть? Правительствам, корпорациям, интернету, обществу? Власть…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-23T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Arten theatre",
+   "area": "",
+   "price_min": 5000,
+   "price_max": 5000,
+   "url": "https://ticketon.am/en/event/osen-patriarkha",
+   "type": "theater"
+  },
+  {
+   "id": "kannasdream12231900",
+   "title": {
+    "en": "ANNA’S DREAM"
+   },
+   "description": {
+    "en": "A New Year’s spectacle for children inspired by the music of Aram Khachaturian. In Anna’s dream, the forest’s “musicians” have gathered in the glow of the Christmas tree. As the New Year approaches, this winter fairy…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-23T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Arno Babajanyan Concert Hall",
+   "area": "",
+   "price_min": 5000,
+   "price_max": 5000,
+   "url": "https://ticketon.am/en/event/annas-dream",
+   "type": "for kids"
+  },
+  {
    "id": "t1697",
    "title": {
     "en": "Ծննդյան տոները սինյոր Կուպելլոյի տանը"
@@ -548,6 +622,55 @@
    "type": "clubs"
   },
   {
+   "id": "kgevorkyanyerevan12232000",
+   "title": {
+    "en": "Lou Gevorkyan (Louna, Tracktor Bowling )"
+   },
+   "description": {
+    "en": "Атмосфера настоящей домашнего праздника с подарками каждому! 23 декабря 2026 club STOP Начало около 20:00 Камерный праздничный концерт разговор и живое общение Хиты Louna и Tracktor Bowling и музыкальные сюрпризы,…"
+   },
+   "categories": [
+    "dancing",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-23T20:00:00+04:00",
+   "hours": 2,
+   "venue": "Stop Club",
+   "area": "",
+   "price_min": 15999,
+   "price_max": 15999,
+   "url": "https://ticketon.am/en/event/lou-gevorkyan-yerevan",
+   "type": "clubs"
+  },
+  {
+   "id": "kperfectnation12232000",
+   "title": {
+    "en": "PERFECT NATION"
+   },
+   "description": {
+    "en": "December 23 | 20:00 Philharmonia | Ground Floor A loud, heavy and uncompromising end to the year. Two distinct musical worlds collide on one stage, driven by the untamed energy of rock and metal. Expect powerful…"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-23T20:00:00+04:00",
+   "hours": 2,
+   "venue": "Philharmonia | Ground Floor",
+   "area": "",
+   "price_min": 5000,
+   "price_max": 5000,
+   "url": "https://ticketon.am/en/event/perfect-nation",
+   "type": "concert"
+  },
+  {
    "id": "t50123",
    "title": {
     "en": "«Բևեռային ճեպընթաց»-ը"
@@ -618,6 +741,30 @@
    "price_min": 1500,
    "price_max": 5500,
    "url": "https://www.tomsarkgh.am/en/event/50230",
+   "type": "theater"
+  },
+  {
+   "id": "kmartutyanoracuyc12241500",
+   "title": {
+    "en": "Ճշմարտության օրացույցը"
+   },
+   "description": {
+    "en": "Տարեմուտի աշխույժ, երաժշտական ներկայացումը բնության և մարդու ներդաշնակության, սիրո և գեղեցիկի, ընկերության և հոգատարության անհրաժեշտության մասին է: Եկեք մեր փոքրիկ հերոսուհու հետ տեղափոխվենք անցյալ ու բացահայտենք, թե…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-24T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Republican Palace Of Culture And Sport Of The Deaf",
+   "area": "",
+   "price_min": 2000,
+   "price_max": 2000,
+   "url": "https://ticketon.am/en/event/chshmartutyan-oracuyc",
    "type": "theater"
   },
   {
@@ -1035,6 +1182,30 @@
    "type": "concert"
   },
   {
+   "id": "kwildiceskating12261000",
+   "title": {
+    "en": "Wild Ice Skating"
+   },
+   "description": {
+    "en": "Wild Ice Skating-ը կազմակերպվում է Հայաստանի ամենագեղեցիկ ձմեռային վայրերում՝ Ապարանում, Սևանում, Հրազդանում, Ազատի ջրամբարում, Մարմարիկ գետի մոտ և այլ գեղեցիկ վայրերում։ Մեկնումը Երևանից է՝ Կոմիտասի պետական…"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T10:00:00+04:00",
+   "hours": 2,
+   "venue": "Հայաստանի գեղատեսիլ վայրեր",
+   "area": "",
+   "price_min": 20000,
+   "price_max": 20000,
+   "url": "https://ticketon.am/en/event/wild-ice-skating",
+   "type": "concert"
+  },
+  {
    "id": "t51981",
    "title": {
     "en": "Հայկական Նոր Տարի և Սուրբ Ծնունդ"
@@ -1084,6 +1255,56 @@
    "type": "for kids"
   },
   {
+   "id": "ksantasfactory12261200",
+   "title": {
+    "en": "SANTA'S FACTORY"
+   },
+   "description": {
+    "en": "Interactive Puppet Show What happens when a new elf is born but doesn't want to follow the factory's old rule? Everything is ready for the New Year at Santa's magical factory, but a little mischievous elf is…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-26T12:00:00+04:00",
+   "hours": 2,
+   "venue": "Bebook շարժական թատրոն",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/santas-factory",
+   "type": "for kids"
+  },
+  {
+   "id": "kmultfilmeriditum12261200",
+   "title": {
+    "en": "«Ամանորյա ձնեգունդ» և «Շոկոլադ, ձյուն ու հրաշք» | Մուլտֆիլմերի դիտում"
+   },
+   "description": {
+    "en": "Այս Ամանորին երեխաներին սպասվում է մի փոքրիկ հրաշք Սիրով հրավիրում ենք փոքրիկներին մասնակցելու մեր ամանորյա հատուկ ծրագրին՝ երկու նոր մուլտֆիլմերի հերոսների ու պատմությունների աշխարհում։ Ծրագրում՝ - «Ամանորյա…"
+   },
+   "categories": [
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "family",
+    "friends"
+   ],
+   "start": "2026-12-26T12:00:00+04:00",
+   "hours": 2,
+   "venue": "ChatterBox",
+   "area": "",
+   "price_min": 4500,
+   "price_max": 4500,
+   "url": "https://ticketon.am/en/event/mankakan-multfilmeri-ditum",
+   "type": "concert"
+  },
+  {
    "id": "t51921",
    "title": {
     "en": "Շչելկունչիկ | Կախարդական իմերսիվ շոու"
@@ -1131,6 +1352,31 @@
    "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51965",
    "type": "for kids"
+  },
+  {
+   "id": "kraftvsbrawlstars12261300",
+   "title": {
+    "en": "Minecraft vs Brawl Stars (Show in Armenian)"
+   },
+   "description": {
+    "en": "Два игровых мира встречаются на одной сцене! Большое европейское шоу приезжает в Ереван, чтобы превратить предновогодний день в приключение для всей семьи. Любимые герои, красочные костюмы, музыка, танцы и яркие…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T13:00:00+04:00",
+   "hours": 2,
+   "venue": "Gabriel Sundukyan National Academic Theatre",
+   "area": "",
+   "price_min": 2000,
+   "price_max": 2000,
+   "url": "https://ticketon.am/en/event/minecraft-vs-brawl-stars",
+   "type": "theater"
   },
   {
    "id": "t52015",
@@ -1206,6 +1452,57 @@
    "type": "concert"
   },
   {
+   "id": "kvsbrawlstarsshow12261500",
+   "title": {
+    "en": "Minecraft vs Brawl Stars (Show in Russian)"
+   },
+   "description": {
+    "en": "Два игровых мира встречаются на одной сцене! Большое европейское шоу приезжает в Ереван, чтобы превратить предновогодний день в приключение для всей семьи. Любимые герои, красочные костюмы, музыка, танцы и яркие…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Gabriel Sundukyan National Academic Theatre",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/minecraft-vs-brawl-stars-show",
+   "type": "theater"
+  },
+  {
+   "id": "k1877112261500",
+   "title": {
+    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
+   },
+   "description": {
+    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
+   },
+   "categories": [
+    "shows",
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera Small Concert Hall",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/18771",
+   "type": "opera"
+  },
+  {
    "id": "t52050",
    "title": {
     "en": "Իմ սիրելի Սանտան (Վարդենիս)"
@@ -1253,6 +1550,32 @@
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/47390",
    "type": "classical"
+  },
+  {
+   "id": "k1877412261700",
+   "title": {
+    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
+   },
+   "description": {
+    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
+   },
+   "categories": [
+    "shows",
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T17:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera Small Concert Hall",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/18774",
+   "type": "opera"
   },
   {
    "id": "t50257",
@@ -1455,6 +1778,32 @@
    "type": "clubs & pubs"
   },
   {
+   "id": "k1878012271200",
+   "title": {
+    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
+   },
+   "description": {
+    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
+   },
+   "categories": [
+    "shows",
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-27T12:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera Small Concert Hall",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/18780",
+   "type": "opera"
+  },
+  {
    "id": "t52061",
    "title": {
     "en": "Գեղեցկուհին և հրեշը /  Արտաշատ"
@@ -1479,6 +1828,31 @@
    "type": "tale"
   },
   {
+   "id": "k1865712271300",
+   "title": {
+    "en": "P. Tchaikovsky \"THE NUTCRACKER\""
+   },
+   "description": {
+    "en": "Musical director and conductor: Karen Durgaryan /Honored Artist of RA / Stage balletmaster: Georgy Kovtun Set and costume designer: Vyacheslav Okunev Ballet in 2 acts, with 1 intermission Total duration : 1 hour 50…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-27T13:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 8000,
+   "price_max": 8000,
+   "url": "https://ticketon.am/en/event/18657",
+   "type": "ballet"
+  },
+  {
    "id": "t52017",
    "title": {
     "en": "Արհեստական բանականություն (AI)"
@@ -1501,6 +1875,57 @@
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/52017",
    "type": "for kids"
+  },
+  {
+   "id": "k1878312271500",
+   "title": {
+    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
+   },
+   "description": {
+    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
+   },
+   "categories": [
+    "shows",
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-27T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera Small Concert Hall",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/18783",
+   "type": "opera"
+  },
+  {
+   "id": "k1843112271600",
+   "title": {
+    "en": "«ՏԱՆԸ ՄԵՆԱԿ» | ՖԻԼՀԱՐՄՈՆԻԿ ՆՎԱԳԱԽՄԲԻ ԿԵՆԴԱՆԻ ԿԱՏԱՐՄԱՄԲ ԵՎ ՖԻԼՄԻՑ ՍԻՐՎԱԾ ԿԱԴՐԵՐԻ ՑՈՒՑԱԴՐՈՒԹՅԱՄԲ"
+   },
+   "description": {
+    "en": "«Արամ Խաչատրյան» համերգասրահ Հայաստանի ազգային ֆիլհարմոնիկ նվագախումբ Ամանորյա ամենասիրված ֆիլմի կախարդանքը կրկին վերադառնում է «Արամ Խաչատրյան» համերգասրահ՝ պարգևելու տոնական ջերմություն, անսահման ժպիտներ և…"
+   },
+   "categories": [
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-27T16:00:00+04:00",
+   "hours": 2,
+   "venue": "Արամ Խաչատրյան համերգասրահ",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/18431",
+   "type": "classical"
   },
   {
    "id": "t50162",
@@ -1528,6 +1953,32 @@
    "type": "for kids"
   },
   {
+   "id": "k1878612271700",
+   "title": {
+    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
+   },
+   "description": {
+    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
+   },
+   "categories": [
+    "shows",
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-27T17:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera Small Concert Hall",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/18786",
+   "type": "opera"
+  },
+  {
    "id": "t44568",
    "title": {
     "en": "Դիմակահանդես"
@@ -1551,6 +2002,30 @@
    "price_max": 28000,
    "url": "https://www.tomsarkgh.am/en/event/44568",
    "type": "ballet"
+  },
+  {
+   "id": "kkanimmersiveshow12271900",
+   "title": {
+    "en": "ՇՉԵԼԿՈՒՆՉԻԿ | ԿԱԽԱՐԴԱԿԱՆ ԻՄԵՐՍԻՎ ՇՈՈՒ"
+   },
+   "description": {
+    "en": "✨ Երբ հեքիաթն այնքան սիրված է, որ մեկ երեկոն այլևս բավարար չէ… Հանդիսատեսի մեծ հետաքրքրության շնորհիվ՝ «ՇՉԵԼԿՈՒՆՉԻԿԸ» վերադառնում է ևս մեկ կախարդական երեկոյով։ 🎄 Բոլորիս սիրելի հեքիաթը ներկայանում է նոր՝ իմերսիվ…"
+   },
+   "categories": [
+    "shows",
+    "learn"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-27T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Արամ Խաչատրյան համերգասրահ",
+   "area": "",
+   "price_min": 5000,
+   "price_max": 5000,
+   "url": "https://ticketon.am/en/event/shchelkunchik-kaxardakan-immersive-show",
+   "type": "for kids"
   },
   {
    "id": "t49786",
@@ -1827,6 +2302,31 @@
    "type": "theater"
   },
   {
+   "id": "k1863312281900",
+   "title": {
+    "en": "MASQUERADE BALL 2027"
+   },
+   "description": {
+    "en": "Imagine welcoming the New Year in the concert hall of the composer of the world-famous Masquerade Waltz and attending the most mysterious and glamorous ball of the year… Could there be anything more magical? On…"
+   },
+   "categories": [
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-28T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Արամ Խաչատրյանի տուն-թանգարան",
+   "area": "",
+   "price_min": 5000,
+   "price_max": 5000,
+   "url": "https://ticketon.am/en/event/18633",
+   "type": "concert"
+  },
+  {
    "id": "t51824",
    "title": {
     "en": "Տոնածախս"
@@ -1873,6 +2373,30 @@
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/44364",
    "type": "concert"
+  },
+  {
+   "id": "kgalasevenvisions12282030",
+   "title": {
+    "en": "VIENNA GALA in SEVEN VISIONS"
+   },
+   "description": {
+    "en": "VIENNA GALA at SEVEN VISIONS RESORT & PLACES, THE DVIN Հայաստանի ազգային ֆիլհարմոնիկ նվագախումբը և Tovmasyan Foundation-ը ներկայացնում են տոնական «VIENNA GALA» երեկոն՝ One & Only Theatre in Seven Visions Resort &…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-28T20:30:00+04:00",
+   "hours": 2,
+   "venue": "One & Only Theatre by Seven Visions The Dvin",
+   "area": "",
+   "price_min": 30000,
+   "price_max": 30000,
+   "url": "https://ticketon.am/en/event/vienna-gala-seven-visions",
+   "type": "theater"
   },
   {
    "id": "t51906",
@@ -1923,6 +2447,30 @@
    "type": "for kids"
   },
   {
+   "id": "k1461412291417",
+   "title": {
+    "en": "TEST"
+   },
+   "description": {
+    "en": "Photo and video Share"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-29T14:17:00+04:00",
+   "hours": 2,
+   "venue": "State Theatre Of Musical Comedy After Hakob Paronyan",
+   "area": "kentron",
+   "price_min": 115,
+   "price_max": 115,
+   "url": "https://ticketon.am/en/event/14614",
+   "type": "stand up"
+  },
+  {
    "id": "t50009",
    "title": {
     "en": "Անտեր Ground. It’s a joke"
@@ -1945,6 +2493,31 @@
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/50009",
    "type": "theater"
+  },
+  {
+   "id": "k1784512291900",
+   "title": {
+    "en": "P. Tchaikovsky \"THE NUTCRACKER\""
+   },
+   "description": {
+    "en": "Երաժշտական ղեկավար և դիրիժոր` Կարեն Դուրգարյան Բեմադրող բալետմայստեր` Գեորգի Կովտուն Բեմադրության և զգեստների նկարիչ՝ Վյաչեսլավ Օկունև Բալետ 2 գործողությամբ, 1 ընդմիջումով Ընդհանուր տևողությունը՝ 1ժամ 50 րոպե ⏱ I…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-29T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 7000,
+   "price_max": 7000,
+   "url": "https://ticketon.am/en/event/17845",
+   "type": "ballet"
   },
   {
    "id": "t52067",
@@ -1971,6 +2544,31 @@
    "type": "concert"
   },
   {
+   "id": "k1119712301800",
+   "title": {
+    "en": "test"
+   },
+   "description": {
+    "en": "Թեստային միջոցառում վայրը ՝ Համալիր Վայրը ՝ STOP CLUB Photo and video Share"
+   },
+   "categories": [
+    "dancing",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-30T18:00:00+04:00",
+   "hours": 2,
+   "venue": "Stop Club",
+   "area": "",
+   "price_min": 100,
+   "price_max": 100,
+   "url": "https://ticketon.am/en/event/11197",
+   "type": "clubs"
+  },
+  {
    "id": "t48483",
    "title": {
     "en": "Vienna Gala"
@@ -1994,6 +2592,79 @@
    "price_max": 5000,
    "url": "https://www.tomsarkgh.am/en/event/48483",
    "type": "dance"
+  },
+  {
+   "id": "kennagaladecember12301900",
+   "title": {
+    "en": "Վիեննա Գալա"
+   },
+   "description": {
+    "en": "Արամ Խաչատրյան համերգասրահ Երբ Երևանը մեկ երեկոյով վերածվում է վեհաշուք Վիեննայի, երբ բյուրեղյա ջահերի փայլը, երեկոյան շքեղ զգեստները, վալսերի անկրկնելի հմայքն ու պարահանդեսային մշակույթը միաձուլվում են՝ ստեղծելով…"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-30T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Արամ Խաչատրյան համերգասրահ",
+   "area": "",
+   "price_min": 5000,
+   "price_max": 5000,
+   "url": "https://ticketon.am/en/event/vienna-gala-december",
+   "type": "concert"
+  },
+  {
+   "id": "k1784812301900",
+   "title": {
+    "en": "P. Tchaikovsky \"THE NUTCRACKER\""
+   },
+   "description": {
+    "en": "Երաժշտական ղեկավար և դիրիժոր` Կարեն Դուրգարյան Բեմադրող բալետմայստեր` Գեորգի Կովտուն Բեմադրության և զգեստների նկարիչ՝ Վյաչեսլավ Օկունև Բալետ 2 գործողությամբ, 1 ընդմիջումով Ընդհանուր տևողությունը՝ 1ժամ 50 րոպե ⏱ I…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-30T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 8000,
+   "price_max": 8000,
+   "url": "https://ticketon.am/en/event/17848",
+   "type": "ballet"
+  },
+  {
+   "id": "kmeniayerevan202612301900",
+   "title": {
+    "en": "Tsarukyan vs Unknown - HYPE Armenia in Yerevan - December 30, 2026"
+   },
+   "description": {
+    "en": "HYPE Armenia returns to Yerevan on December 30, 2026. The tournament takes place at the Karen Demirchyan Sports and Concert Complex and starts at 19:00. The main event is a submission-only grappling match with Arman…"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-30T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Karen Demirtchian Sport/Concert Complex",
+   "area": "",
+   "price_min": 8000,
+   "price_max": 8000,
+   "url": "https://ticketon.am/en/event/tsarukyan-hype-armenia-yerevan-2026",
+   "type": "concert"
   },
   {
    "id": "t51522",
@@ -2092,6 +2763,55 @@
    "price_max": 23000,
    "url": "https://esora.app/en/events/reza-pishro-28fc3df9",
    "type": "concert"
+  },
+  {
+   "id": "kasyliveinyerevan12302030",
+   "title": {
+    "en": "Sasy Live in Yerevan"
+   },
+   "description": {
+    "en": "Կազմակերպիչ՝ Սանի Քոմփանի ՍՊԸ Photo and video Share"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-30T20:30:00+04:00",
+   "hours": 2,
+   "venue": "Prime Hall",
+   "area": "",
+   "price_min": 25500,
+   "price_max": 25500,
+   "url": "https://ticketon.am/en/event/sasy-live-in-yerevan",
+   "type": "concert"
+  },
+  {
+   "id": "k1819312311300",
+   "title": {
+    "en": "P. Tchaikovsky \"THE NUTCRACKER\""
+   },
+   "description": {
+    "en": "Musical director and conductor: Karen Durgaryan /Honored Artist of RA / Stage balletmaster: Georgy Kovtun Set and costume designer: Vyacheslav Okunev Ballet in 2 acts, with 1 intermission Total duration : 1 hour 50…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-31T13:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 7000,
+   "price_max": 7000,
+   "url": "https://ticketon.am/en/event/18193",
+   "type": "ballet"
   },
   {
    "id": "t46147",
@@ -2195,12 +2915,12 @@
    "type": "concert"
   },
   {
-   "id": "sf316ee9912312200",
+   "id": "ksevemashamnjoyan12312200",
    "title": {
-    "en": "New Year Night 2027"
+    "en": "The Grand Countdown 2027 | Livingston"
    },
    "description": {
-    "en": "New Year's Eve celebration featuring live performances and entertainment until morning: • Disco Show with Lilion • The Icon tribute show by Mark Alex • Folk Funk Show with Harut Arshakyan • Guest artists: Razmik…"
+    "en": "Minimum number of guests: 3 New Year’s Eve at Livingston promises an unforgettable celebration of music, elegance, and magical moments. With one of Yerevan’s most breathtaking views, enjoy a spectacular evening…"
    },
    "categories": [
     "live_music",
@@ -2212,12 +2932,12 @@
     "date"
    ],
    "start": "2026-12-31T22:00:00+04:00",
-   "hours": 3,
-   "venue": "Souly Music Hall",
-   "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://esora.app/en/events/new-years-eve-celebration-f316ee99",
+   "hours": 2,
+   "venue": "Livingston Restaurant",
+   "area": "",
+   "price_min": 95000,
+   "price_max": 95000,
+   "url": "https://ticketon.am/en/event/new-years-eve-masha-mnjoyan",
    "type": "concert"
   },
   {
@@ -2269,6 +2989,32 @@
    "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51841",
    "type": "concert"
+  },
+  {
+   "id": "kbak75newyear202701010100",
+   "title": {
+    "en": "2026 OUT. 2027 IN. | BAK75"
+   },
+   "description": {
+    "en": "2026 OUT. 2027 IN. Start the night at home on Dec 31. At 01:00 AM on Jan 1, we meet at Bak75 for a proper New Year ClubNight Late-night Christmas energy till morning DATE: 01.01.2027 (New Year Night) START: 01:00 AM…"
+   },
+   "categories": [
+    "dancing",
+    "food_drink",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-01T01:00:00+04:00",
+   "hours": 2,
+   "venue": "Bak 75",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/bak-75-new-year-2027",
+   "type": "clubs"
   },
   {
    "id": "t52068",
@@ -2343,6 +3089,31 @@
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/43263",
    "type": "theater"
+  },
+  {
+   "id": "k1829901031800",
+   "title": {
+    "en": "''Whitney Houston'' Show"
+   },
+   "description": {
+    "en": "''Whitney Houston'' Show Photo and video Share"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-03T18:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 6000,
+   "price_max": 6000,
+   "url": "https://ticketon.am/en/event/18299",
+   "type": "ballet"
   },
   {
    "id": "t46087",
@@ -2445,6 +3216,82 @@
    "type": "classical"
   },
   {
+   "id": "k1801301071900",
+   "title": {
+    "en": "P. Tchaikovsky \"THE NUTCRACKER\""
+   },
+   "description": {
+    "en": "Musical director and conductor: Karen Durgaryan /Honored Artist of RA / Stage balletmaster: Georgy Kovtun Set and costume designer: Vyacheslav Okunev Ballet in 2 acts, with 1 intermission Total duration : 1 hour 50…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-07T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 6000,
+   "price_max": 6000,
+   "url": "https://ticketon.am/en/event/18013",
+   "type": "ballet"
+  },
+  {
+   "id": "kanoryahnchyunner01071930",
+   "title": {
+    "en": "SOUND OF CHRISTMAS | \"BARBAR\""
+   },
+   "description": {
+    "en": "«Արամ Խաչատրյան» համերգասրահ Տոնական համերգ՝ Barbar Project-ի և «Aria» մանկական երգչախմբի մասնակցությամբ։ Ծրագիրը՝ ABBA: Happy New Year Artur Grigoryan: Im Nor Tari Frank Sinatra and Seal: Santa Clause is Comin’ to…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights",
+    "food_drink"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2027-01-07T19:30:00+04:00",
+   "hours": 2,
+   "venue": "Արամ Խաչատրյան համերգասրահ",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/amanorya-hnchyunner",
+   "type": "for kids"
+  },
+  {
+   "id": "kropeoplestopclub01081900",
+   "title": {
+    "en": "Zero People at Stop Club"
+   },
+   "description": {
+    "en": "Zero People — уникальное явление на современной альтернативной сцене. Откристаллизовавшись от стадионного формата группы Animal Jazz, Александр Красовицкий и Александр Заранкин доказали, что «пиано-рок» с…"
+   },
+   "categories": [
+    "dancing",
+    "food_drink"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-08T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Stop Club",
+   "area": "",
+   "price_min": 20000,
+   "price_max": 20000,
+   "url": "https://ticketon.am/en/event/zero-people-stop-club",
+   "type": "clubs"
+  },
+  {
    "id": "t48143",
    "title": {
     "en": "Բարկանու՞մ ես"
@@ -2467,6 +3314,56 @@
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/48143",
    "type": "theater"
+  },
+  {
+   "id": "karmonicorchestra01091600",
+   "title": {
+    "en": "«ՏԱՆԸ ՄԵՆԱԿ» | ՖԻԼՀԱՐՄՈՆԻԿ ՆՎԱԳԱԽՄԲԻ ԿԵՆԴԱՆԻ ԿԱՏԱՐՄԱՄԲ ԵՎ ՖԻԼՄԻՑ ՍԻՐՎԱԾ ԿԱԴՐԵՐԻ ՑՈՒՑԱԴՐՈՒԹՅԱՄԲ"
+   },
+   "description": {
+    "en": "«Արամ Խաչատրյան» համերգասրահ Հայաստանի ազգային ֆիլհարմոնիկ նվագախումբ Ամանորյա ամենասիրված ֆիլմի կախարդանքը կրկին վերադառնում է «Արամ Խաչատրյան» համերգասրահ՝ պարգևելու տոնական ջերմություն, անսահման ժպիտներ և…"
+   },
+   "categories": [
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-09T16:00:00+04:00",
+   "hours": 2,
+   "venue": "Արամ Խաչատրյանի անվան համերգասրահ",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/home-alone-music-live-concert-philharmonic-orchestra",
+   "type": "classical"
+  },
+  {
+   "id": "k1801601091800",
+   "title": {
+    "en": "P. Tchaikovsky \"SWAN LAKE\""
+   },
+   "description": {
+    "en": "Musical Director And Conductor: Karen Durgaryan(Honored Artist of RA) Conductor: Harutyun Arzumanyan Stage balletmasters: Marius Petipa and Lev Ivanov Balletmaster for Choreographic Revision: Alexey…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-09T18:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 6000,
+   "price_max": 6000,
+   "url": "https://ticketon.am/en/event/18016",
+   "type": "ballet"
   },
   {
    "id": "t52036",
@@ -2517,6 +3414,56 @@
    "type": "concert"
   },
   {
+   "id": "kMIXCULTURENIGHT01092100",
+   "title": {
+    "en": "MIX CULTURE NIGHT | 9 JANUARY"
+   },
+   "description": {
+    "en": "MIX CULTURE NIGHT | JANUARY 9 Get ready for an explosion of cultures, music, and energy in the heart of Yerevan. KAUFMAN × MIX CULTURE MEDIA HUB bring together some of the city’s best DJs for an unforgettable night.…"
+   },
+   "categories": [
+    "live_music",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-09T21:00:00+04:00",
+   "hours": 2,
+   "venue": "Ora",
+   "area": "",
+   "price_min": 4000,
+   "price_max": 4000,
+   "url": "https://ticketon.am/en/event/MIX-CULTURE-NIGHT",
+   "type": "concert"
+  },
+  {
+   "id": "knchristmasbranch01101400",
+   "title": {
+    "en": "SIROON CHRISTMAS BRUNCH"
+   },
+   "description": {
+    "en": "SIROON CHRISTMAS BRUNCH — это возможность ненадолго остановиться в предновогодней суете, отвлечься от повседневных забот, вдохновиться и почувствовать себя частью особенного женского сообщества. Вас ждёт день,…"
+   },
+   "categories": [
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-10T14:00:00+04:00",
+   "hours": 2,
+   "venue": "Extra Virgin",
+   "area": "",
+   "price_min": 15000,
+   "price_max": 15000,
+   "url": "https://ticketon.am/en/event/siroon-christmas-branch",
+   "type": "concert"
+  },
+  {
    "id": "t44954",
    "title": {
     "en": "«Կարմեն»"
@@ -2542,60 +3489,82 @@
    "type": "opera"
   },
   {
-   "id": "s0aabcffc02071900",
+   "id": "kmasandersyerevan01101900",
    "title": {
-    "en": "Magamet Dzybov"
+    "en": "THOMAS ANDERS SINGS MODERN TALKING"
    },
    "description": {
-    "en": "Magamet Dzybov performs in Yerevan for the first time, featuring a mix of lyrical ballads and Caucasian rhythms, including hits such as \"Queen of Spades\", \"Russian Roulette\", \"Lalebi\", and \"Ne moya\". Questions: +374…"
+    "en": "On January 10, 2027 , Yerevan will welcome a special concert featuring Thomas Anders , the iconic voice of the legendary duo Modern Talking! Get ready for an unforgettable evening celebrating the music that has…"
    },
    "categories": [
-    "live_music",
-    "food_drink"
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-10T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Karen Demirtchian Sport/Concert Complex",
+   "area": "",
+   "price_min": 30000,
+   "price_max": 30000,
+   "url": "https://ticketon.am/en/event/thomas-anders-yerevan",
+   "type": "concert"
+  },
+  {
+   "id": "kovsoulymusichall02071900",
+   "title": {
+    "en": "Magamet Dzybov at Souly Music Hall"
+   },
+   "description": {
+    "en": "Magamet Dzybov is performing in Yerevan for the first time , bringing his signature mix of emotional ballads and energetic Caucasian rhythms. The concert will feature popular hits like \"Queen of Spades\" and \"Russian…"
+   },
+   "categories": [
+    "live_music"
    ],
    "company": [
     "friends",
     "date"
    ],
    "start": "2027-02-07T19:00:00+04:00",
-   "hours": 3,
+   "hours": 2,
    "venue": "Souly Music Hall",
    "area": "kentron",
    "price_min": 15000,
    "price_max": 15000,
-   "url": "https://esora.app/en/events/magamet-dzibovy-souly-music-hall-um-0aabcffc",
+   "url": "https://ticketon.am/en/event/magamet-dzibov-souly-music-hall",
    "type": "concert"
   },
   {
-   "id": "s8b0bfd9002201900",
+   "id": "kovsoulymusichall02201900",
    "title": {
-    "en": "Eldar Dalgatov"
+    "en": "Eldar Dalgatov at Souly Music Hall"
    },
    "description": {
-    "en": "Eldar Dalgatov performs in Yerevan for the first time. The concert features his popular hits, including \"Milashka\", \"Razbila Serdtse\", \"Polyubil\", \"Slyozy\", \"Shokoladka\", and \"Ne svodi s uma\", alongside new tracks…"
+    "en": "Eldar Dalgatov is performing in Yerevan for the first time. The evening will feature his hit songs like \"Milashka\" and \"Razbila Serdtse,\" alongside new tracks and exclusive premieres. Կազմակերպիչ՝ Արֆեստ ՍՊԸ Photo…"
    },
    "categories": [
-    "live_music",
-    "food_drink"
+    "live_music"
    ],
    "company": [
     "friends",
     "date"
    ],
    "start": "2027-02-20T19:00:00+04:00",
-   "hours": 3,
+   "hours": 2,
    "venue": "Souly Music Hall",
    "area": "kentron",
    "price_min": 15000,
    "price_max": 15000,
-   "url": "https://esora.app/en/events/eldar-dalgatovn-arajin-angam-yerevanum-8b0bfd90",
+   "url": "https://ticketon.am/en/event/edgar-dalgatov-souly-music-hall",
    "type": "concert"
   }
  ],
  "source": {
   "name": "Tomsarkgh.am",
   "url": "https://www.tomsarkgh.am",
-  "updated": "2026-12-23T07:59+04:00"
+  "updated": "2026-12-23T08:10+04:00"
  },
  "tz": "Asia/Yerevan",
  "sources": [
@@ -2604,7 +3573,11 @@
    "url": "https://www.tomsarkgh.am"
   },
   {
-   "name": "esora.app (Souly Music Hall)",
+   "name": "TicketOn",
+   "url": "https://ticketon.am"
+  },
+  {
+   "name": "esora.app",
    "url": "https://esora.app/en/organizers/souly-music-hall"
   }
  ]
