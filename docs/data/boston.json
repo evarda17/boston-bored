@@ -56,207 +56,14 @@
  ],
  "events": [
   {
-   "id": "s01",
+   "id": "btreeboston5",
    "title": {
-    "en": "Beginner salsa social"
+    "en": "A Tree For Boston"
    },
    "description": {
-    "en": "Free 30-minute lesson, then open social dancing with a live DJ. No partner needed."
+    "en": "Boston gets a Christmas tree every year from Nova Scotia. Do you know the story behind it? Why does Nova Scotia send Boston a Christmas tree? To find out the answer hear the story from one of Boston's Park Rangers…"
    },
    "categories": [
-    "dancing"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "day_offset": 0,
-   "start_time": "20:00",
-   "hours": 3,
-   "venue": "Riverside Dance Hall",
-   "area": "cambridge_somerville",
-   "price_min": 0,
-   "price_max": 15
-  },
-  {
-   "id": "s02",
-   "title": {
-    "en": "Bachata night with live band"
-   },
-   "description": {
-    "en": "Bachata and salsa dancing with a live Latin band; casual crowd, all levels."
-   },
-   "categories": [
-    "dancing",
-    "live_music"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "day_offset": 1,
-   "start_time": "21:00",
-   "hours": 3,
-   "venue": "Harbor Room",
-   "area": "seaport_southie",
-   "price_min": 15,
-   "price_max": 20
-  },
-  {
-   "id": "s03",
-   "title": {
-    "en": "Swing dance Sunday"
-   },
-   "description": {
-    "en": "Lindy hop lesson and social dance to a jazz trio."
-   },
-   "categories": [
-    "dancing",
-    "live_music"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "day_offset": 5,
-   "start_time": "18:00",
-   "hours": 3,
-   "venue": "Elm Street Ballroom",
-   "area": "cambridge_somerville",
-   "price_min": 10,
-   "price_max": 12
-  },
-  {
-   "id": "s04",
-   "title": {
-    "en": "Silent disco on the waterfront"
-   },
-   "description": {
-    "en": "Three DJ channels on wireless headphones; dance by the harbor."
-   },
-   "categories": [
-    "dancing",
-    "outdoors"
-   ],
-   "company": [
-    "friends"
-   ],
-   "day_offset": 2,
-   "start_time": "19:30",
-   "hours": 2,
-   "venue": "Pier Lawn",
-   "area": "seaport_southie",
-   "price_min": 20,
-   "price_max": 25
-  },
-  {
-   "id": "s05",
-   "title": {
-    "en": "Open mic jazz jam"
-   },
-   "description": {
-    "en": "Bring an instrument or just listen. Relaxed, friendly room."
-   },
-   "categories": [
-    "live_music",
-    "chill"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "day_offset": 0,
-   "start_time": "19:00",
-   "hours": 3,
-   "venue": "Blue Lantern Cafe",
-   "area": "jp_roxbury",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s06",
-   "title": {
-    "en": "Indie rock showcase"
-   },
-   "description": {
-    "en": "Four local bands, standing room, cash bar."
-   },
-   "categories": [
-    "live_music"
-   ],
-   "company": [
-    "friends"
-   ],
-   "day_offset": 1,
-   "start_time": "20:30",
-   "hours": 3,
-   "venue": "Brick Basement",
-   "area": "allston_brighton",
-   "price_min": 18,
-   "price_max": 22
-  },
-  {
-   "id": "s07",
-   "title": {
-    "en": "Chamber orchestra by candlelight"
-   },
-   "description": {
-    "en": "Vivaldi and Bach by candlelight in a historic church."
-   },
-   "categories": [
-    "live_music",
-    "chill"
-   ],
-   "company": [
-    "date",
-    "solo"
-   ],
-   "day_offset": 3,
-   "start_time": "19:30",
-   "hours": 2,
-   "venue": "Old Stone Church",
-   "area": "downtown_backbay",
-   "price_min": 35,
-   "price_max": 55
-  },
-  {
-   "id": "s08",
-   "title": {
-    "en": "Free museum evening"
-   },
-   "description": {
-    "en": "Galleries open late with free admission and a pop-up talk on modern prints."
-   },
-   "categories": [
-    "art",
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "day_offset": 2,
-   "start_time": "17:00",
-   "hours": 4,
-   "venue": "City Art Museum",
-   "area": "downtown_backbay",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s09",
-   "title": {
-    "en": "Gallery walk: SoWa artists"
-   },
-   "description": {
-    "en": "Open studios and small galleries, self-guided walk."
-   },
-   "categories": [
-    "art",
     "outdoors"
    ],
    "company": [
@@ -264,812 +71,259 @@
     "friends",
     "date"
    ],
-   "day_offset": 4,
-   "start_time": "11:00",
-   "hours": 4,
-   "venue": "SoWa Studios",
+   "start": "2026-12-23T12:30:00-05:00",
+   "hours": 1,
+   "venue": "Boston Common Christmas Tree",
    "area": "downtown_backbay",
-   "price_min": 0,
-   "price_max": 0
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/calendar/tree-boston-5",
+   "type": "city event"
   },
   {
-   "id": "s10",
+   "id": "bbeginningboston",
    "title": {
-    "en": "Mural and street art tour"
+    "en": "Beginning Boston"
    },
    "description": {
-    "en": "Guided walking tour of murals with the artists' stories."
+    "en": "Boston is a city of firsts, and many of them can be found in parks. Did you know that the Boston Common is America's oldest public park? Come join the Boston Park Rangers on a guided tour through the Boston Common to…"
    },
    "categories": [
-    "art",
     "outdoors",
     "learn"
    ],
    "company": [
     "solo",
     "friends",
-    "family"
+    "date"
    ],
-   "day_offset": 5,
-   "start_time": "14:00",
-   "hours": 2,
-   "venue": "Central Square meeting point",
-   "area": "cambridge_somerville",
-   "price_min": 15,
-   "price_max": 15
+   "start": "2027-01-01T14:00:00-05:00",
+   "hours": 1,
+   "venue": "Boston Common Visitor's Center",
+   "area": "downtown_backbay",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/calendar/beginning-boston",
+   "type": "city event"
   },
   {
-   "id": "s11",
+   "id": "m54666417647588",
    "title": {
-    "en": "Watercolor for beginners"
+    "en": "Disagreeing Well"
    },
    "description": {
-    "en": "Two-hour class, all materials included. Take home your painting."
+    "en": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills…"
    },
    "categories": [
-    "art",
-    "learn",
-    "chill"
-   ],
-   "company": [
-    "solo",
-    "date",
-    "friends"
-   ],
-   "day_offset": 3,
-   "start_time": "18:30",
-   "hours": 2,
-   "venue": "Maple Art Studio",
-   "area": "jp_roxbury",
-   "price_min": 40,
-   "price_max": 40
-  },
-  {
-   "id": "s12",
-   "title": {
-    "en": "Holiday makers market"
-   },
-   "description": {
-    "en": "60 local makers: jewelry, ceramics, prints, candles. Hot cider."
-   },
-   "categories": [
-    "markets",
-    "food_drink"
+    "learn"
    ],
    "company": [
     "solo",
     "friends",
-    "family",
     "date"
    ],
-   "day_offset": 4,
-   "start_time": "10:00",
+   "start": "2027-01-06T11:00:00-05:00",
+   "hours": 2,
+   "venue": "Building W11 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/disagreeing-well-8296",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "bgrationconsultations",
+   "title": {
+    "en": "Free Immigration Consultations"
+   },
+   "description": {
+    "en": "Ask an immigration lawyer for advice. Do you need immigration advice from a lawyer? The Mayor’s Office for Immigrant Advancement offers free immigration consultations on the first and third Wednesday of every month…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T12:00:00-05:00",
    "hours": 6,
-   "venue": "Union Hall",
-   "area": "cambridge_somerville",
+   "venue": "By phone only",
+   "area": "",
    "price_min": 0,
-   "price_max": 0
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/free-immigration-consultations",
+   "type": "city event"
   },
   {
-   "id": "s13",
+   "id": "m54660720169512",
    "title": {
-    "en": "Vintage flea market"
+    "en": "MIT Japan Program Ikebana Workshop"
    },
    "description": {
-    "en": "Vintage clothing, records and home goods from 40 vendors."
-   },
-   "categories": [
-    "markets"
-   ],
-   "company": [
-    "solo",
-    "friends"
-   ],
-   "day_offset": 5,
-   "start_time": "09:00",
-   "hours": 5,
-   "venue": "Parking Lot Market",
-   "area": "allston_brighton",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s14",
-   "title": {
-    "en": "Night market with food trucks"
-   },
-   "description": {
-    "en": "Food trucks, small vendors and a DJ under string lights."
-   },
-   "categories": [
-    "markets",
-    "food_drink",
-    "lights"
-   ],
-   "company": [
-    "friends",
-    "date",
-    "family"
-   ],
-   "day_offset": 4,
-   "start_time": "17:00",
-   "hours": 4,
-   "venue": "Seaport Green",
-   "area": "seaport_southie",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s15",
-   "title": {
-    "en": "Craft beer tasting flight"
-   },
-   "description": {
-    "en": "Five tasters from local breweries, guided by the brewer."
-   },
-   "categories": [
-    "food_drink"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "day_offset": 1,
-   "start_time": "18:00",
-   "hours": 2,
-   "venue": "Hop & Barrel",
-   "area": "seaport_southie",
-   "price_min": 25,
-   "price_max": 25
-  },
-  {
-   "id": "s16",
-   "title": {
-    "en": "Dumpling-making class"
-   },
-   "description": {
-    "en": "Learn to fold three kinds of dumplings, then eat them."
-   },
-   "categories": [
-    "food_drink",
-    "learn"
-   ],
-   "company": [
-    "date",
-    "friends",
-    "solo"
-   ],
-   "day_offset": 3,
-   "start_time": "18:00",
-   "hours": 2,
-   "venue": "Golden Wok Kitchen",
-   "area": "downtown_backbay",
-   "price_min": 45,
-   "price_max": 45
-  },
-  {
-   "id": "s17",
-   "title": {
-    "en": "Natural wine tasting"
-   },
-   "description": {
-    "en": "Six wines from small producers with cheese pairings."
-   },
-   "categories": [
-    "food_drink"
-   ],
-   "company": [
-    "date",
-    "friends"
-   ],
-   "day_offset": 2,
-   "start_time": "19:00",
-   "hours": 2,
-   "venue": "Cellar 12",
-   "area": "cambridge_somerville",
-   "price_min": 35,
-   "price_max": 35
-  },
-  {
-   "id": "s18",
-   "title": {
-    "en": "Stand-up comedy night"
-   },
-   "description": {
-    "en": "Local comics and one headliner. Two-drink minimum."
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "day_offset": 1,
-   "start_time": "20:00",
-   "hours": 2,
-   "venue": "Laugh Loft",
-   "area": "downtown_backbay",
-   "price_min": 20,
-   "price_max": 25
-  },
-  {
-   "id": "s19",
-   "title": {
-    "en": "Improv comedy show"
-   },
-   "description": {
-    "en": "Audience-suggested scenes; family-friendly early show."
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "family",
-    "date"
-   ],
-   "day_offset": 5,
-   "start_time": "16:00",
-   "hours": 1.5,
-   "venue": "Corner Theater",
-   "area": "cambridge_somerville",
-   "price_min": 12,
-   "price_max": 15
-  },
-  {
-   "id": "s20",
-   "title": {
-    "en": "Community theater: winter play"
-   },
-   "description": {
-    "en": "A cozy holiday play by a neighborhood troupe."
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "family",
-    "date",
-    "friends"
-   ],
-   "day_offset": 4,
-   "start_time": "19:00",
-   "hours": 2,
-   "venue": "Hillside Playhouse",
-   "area": "jp_roxbury",
-   "price_min": 15,
-   "price_max": 20
-  },
-  {
-   "id": "s21",
-   "title": {
-    "en": "Drag brunch"
-   },
-   "description": {
-    "en": "Drag performances with brunch; reservations recommended."
-   },
-   "categories": [
-    "shows",
-    "food_drink"
-   ],
-   "company": [
-    "friends"
-   ],
-   "day_offset": 5,
-   "start_time": "11:30",
-   "hours": 2,
-   "venue": "Velvet Room",
-   "area": "downtown_backbay",
-   "price_min": 45,
-   "price_max": 55
-  },
-  {
-   "id": "s22",
-   "title": {
-    "en": "Arboretum winter walk"
-   },
-   "description": {
-    "en": "Guided walk among evergreens and winter berries."
-   },
-   "categories": [
-    "outdoors",
-    "learn",
-    "chill"
-   ],
-   "company": [
-    "solo",
-    "family",
-    "friends"
-   ],
-   "day_offset": 4,
-   "start_time": "10:00",
-   "hours": 2,
-   "venue": "The Arboretum",
-   "area": "jp_roxbury",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s23",
-   "title": {
-    "en": "Public ice skating"
-   },
-   "description": {
-    "en": "Skating on the pond; skate rentals available."
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "family",
-    "date",
-    "friends"
-   ],
-   "day_offset": 2,
-   "start_time": "16:00",
-   "hours": 3,
-   "venue": "Common Pond Rink",
-   "area": "downtown_backbay",
-   "price_min": 0,
-   "price_max": 15
-  },
-  {
-   "id": "s24",
-   "title": {
-    "en": "Sunset harbor walk"
-   },
-   "description": {
-    "en": "Easy 3-mile walk along the harborwalk with a guide."
-   },
-   "categories": [
-    "outdoors",
-    "chill"
-   ],
-   "company": [
-    "solo",
-    "friends"
-   ],
-   "day_offset": 1,
-   "start_time": "15:30",
-   "hours": 2,
-   "venue": "Harborwalk",
-   "area": "seaport_southie",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s25",
-   "title": {
-    "en": "Group bike ride along the river"
-   },
-   "description": {
-    "en": "Casual 10-mile social ride, all paces welcome."
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "solo",
-    "friends"
-   ],
-   "day_offset": 5,
-   "start_time": "09:30",
-   "hours": 2,
-   "venue": "River Path",
-   "area": "allston_brighton",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s26",
-   "title": {
-    "en": "Winter lights festival"
-   },
-   "description": {
-    "en": "Light installations, lantern walk and warm drinks."
-   },
-   "categories": [
-    "lights",
-    "outdoors"
-   ],
-   "company": [
-    "family",
-    "date",
-    "friends"
-   ],
-   "day_offset": 3,
-   "start_time": "17:00",
-   "hours": 4,
-   "venue": "Botanic Garden",
-   "area": "jp_roxbury",
-   "price_min": 15,
-   "price_max": 25
-  },
-  {
-   "id": "s27",
-   "title": {
-    "en": "Holiday lights trolley tour"
-   },
-   "description": {
-    "en": "Ride past the best-lit streets with carols on board."
-   },
-   "categories": [
-    "lights"
-   ],
-   "company": [
-    "family",
-    "date"
-   ],
-   "day_offset": 4,
-   "start_time": "18:00",
-   "hours": 1.5,
-   "venue": "Trolley stop, Copley",
-   "area": "downtown_backbay",
-   "price_min": 30,
-   "price_max": 30
-  },
-  {
-   "id": "s28",
-   "title": {
-    "en": "Lantern-making workshop"
-   },
-   "description": {
-    "en": "Make a paper lantern, then join the evening lantern parade."
-   },
-   "categories": [
-    "lights",
-    "learn",
-    "art"
-   ],
-   "company": [
-    "family",
-    "friends",
-    "solo"
-   ],
-   "day_offset": 2,
-   "start_time": "15:00",
-   "hours": 3,
-   "venue": "Community Center",
-   "area": "cambridge_somerville",
-   "price_min": 0,
-   "price_max": 10
-  },
-  {
-   "id": "s29",
-   "title": {
-    "en": "Planetarium light and laser show"
-   },
-   "description": {
-    "en": "Laser show set to classic albums."
-   },
-   "categories": [
-    "lights",
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "day_offset": 1,
-   "start_time": "21:00",
-   "hours": 1,
-   "venue": "Science Center Dome",
-   "area": "downtown_backbay",
-   "price_min": 15,
-   "price_max": 18
-  },
-  {
-   "id": "s30",
-   "title": {
-    "en": "Data science meetup: recommender systems"
-   },
-   "description": {
-    "en": "Two short talks and networking."
-   },
-   "categories": [
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends"
-   ],
-   "day_offset": 2,
-   "start_time": "18:00",
-   "hours": 2,
-   "venue": "Kendall Co-work",
-   "area": "cambridge_somerville",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s31",
-   "title": {
-    "en": "Pottery wheel taster"
-   },
-   "description": {
-    "en": "Try the wheel in a small group; pieces glazed and fired for you."
+    "en": "WAITING LIST ONLY. Ping Wong and Hiroko Matsuyama, instructors of the Ohara school of Ikebana, will show you the basics of this ancient art as you create your own flower arrangement. We will conduct the ikebana…"
    },
    "categories": [
     "learn",
     "art"
    ],
    "company": [
-    "date",
+    "solo",
     "friends",
-    "solo"
+    "date"
    ],
-   "day_offset": 3,
-   "start_time": "19:00",
+   "start": "2027-01-06T15:00:00-05:00",
    "hours": 2,
-   "venue": "Clay Barn",
-   "area": "allston_brighton",
-   "price_min": 55,
-   "price_max": 55
+   "venue": "MIT (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/mit-japan-program-ikebana-workshop",
+   "type": "iap (independent activities period)"
   },
   {
-   "id": "s32",
+   "id": "m54781419815704",
    "title": {
-    "en": "History walking tour"
+    "en": "Touch as a medium: From tactile graphics to haptic art"
    },
    "description": {
-    "en": "Revolution-era sites in 90 minutes."
+    "en": "Tactile graphics encompass a wide range of touch-based experiences, from raised-line drawings and 3-D clay models to textured materials and digitally rendered haptic experiences. While tactile graphics have…"
    },
    "categories": [
     "learn",
-    "outdoors"
+    "art"
    ],
    "company": [
     "solo",
-    "family",
-    "friends"
-   ],
-   "day_offset": 5,
-   "start_time": "13:00",
-   "hours": 1.5,
-   "venue": "Downtown meeting point",
-   "area": "downtown_backbay",
-   "price_min": 20,
-   "price_max": 20
-  },
-  {
-   "id": "s33",
-   "title": {
-    "en": "Bookstore author reading"
-   },
-   "description": {
-    "en": "A novelist reads and signs; tea served."
-   },
-   "categories": [
-    "learn",
-    "chill"
-   ],
-   "company": [
-    "solo",
-    "date"
-   ],
-   "day_offset": 1,
-   "start_time": "19:00",
-   "hours": 1.5,
-   "venue": "Corner Books",
-   "area": "cambridge_somerville",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s34",
-   "title": {
-    "en": "Sound bath meditation"
-   },
-   "description": {
-    "en": "Guided meditation with crystal bowls. Mats provided."
-   },
-   "categories": [
-    "chill"
-   ],
-   "company": [
-    "solo",
-    "date"
-   ],
-   "day_offset": 0,
-   "start_time": "19:30",
-   "hours": 1,
-   "venue": "Quiet Studio",
-   "area": "jp_roxbury",
-   "price_min": 20,
-   "price_max": 20
-  },
-  {
-   "id": "s35",
-   "title": {
-    "en": "Board game cafe night"
-   },
-   "description": {
-    "en": "Hundreds of games, a game guru to help you pick."
-   },
-   "categories": [
-    "chill",
-    "food_drink"
-   ],
-   "company": [
     "friends",
-    "date",
-    "family"
-   ],
-   "day_offset": 0,
-   "start_time": "18:00",
-   "hours": 4,
-   "venue": "Meeple Cafe",
-   "area": "cambridge_somerville",
-   "price_min": 8,
-   "price_max": 10
-  },
-  {
-   "id": "s36",
-   "title": {
-    "en": "Knit and crochet circle"
-   },
-   "description": {
-    "en": "Bring a project or learn the basics; yarn to borrow."
-   },
-   "categories": [
-    "chill",
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends"
-   ],
-   "day_offset": 3,
-   "start_time": "18:30",
-   "hours": 2,
-   "venue": "Library Branch",
-   "area": "allston_brighton",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s37",
-   "title": {
-    "en": "Yoga in the conservatory"
-   },
-   "description": {
-    "en": "Gentle flow among tropical plants."
-   },
-   "categories": [
-    "chill",
-    "outdoors"
-   ],
-   "company": [
-    "solo",
     "date"
    ],
-   "day_offset": 4,
-   "start_time": "09:00",
-   "hours": 1,
-   "venue": "Glass Conservatory",
-   "area": "jp_roxbury",
-   "price_min": 25,
-   "price_max": 25
+   "start": "2027-01-07T14:00:00-05:00",
+   "hours": 3,
+   "venue": "Building W41 (MET Warehouse) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/touch-as-a-medium-from-tactile-graphics-to-haptic-art",
+   "type": "iap (independent activities period)"
   },
   {
-   "id": "s38",
+   "id": "m54789524950734",
    "title": {
-    "en": "Kids science morning"
+    "en": "IAP Workshop: Brazilian Culture Through Rhythm"
    },
    "description": {
-    "en": "Hands-on experiments for ages 4-10."
+    "en": "This hands-on class will use percussion and movement to explore some of Brazil’s influential Native Brazilian and Afro-Brazilian cultural traditions with contemporary percussionist and educator Marcus Santos.…"
    },
    "categories": [
     "learn"
    ],
    "company": [
-    "family"
+    "solo",
+    "friends",
+    "date"
    ],
-   "day_offset": 4,
-   "start_time": "10:00",
+   "start": "2027-01-07T17:00:00-05:00",
    "hours": 2,
-   "venue": "Science Center",
-   "area": "downtown_backbay",
-   "price_min": 0,
-   "price_max": 12
+   "venue": "Building 4 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/iap-workshop-brazilian-culture-through-rhythm",
+   "type": "iap (independent activities period)"
   },
   {
-   "id": "s39",
+   "id": "m54036631812629",
    "title": {
-    "en": "Trivia night"
+    "en": "Drop-In Chess"
    },
    "description": {
-    "en": "Teams of up to six, prizes for the top three."
+    "en": "Join us for a free, drop-in chess experience open to players of all ages and skill levels, from curious beginners to seasoned strategists. Led by MIT student mentors from NYC Chess Connections, this informal,…"
    },
    "categories": [
-    "food_drink",
-    "chill"
+    "chill",
+    "shows"
    ],
    "company": [
-    "friends"
-   ],
-   "day_offset": 2,
-   "start_time": "20:00",
-   "hours": 2,
-   "venue": "The Local Pub",
-   "area": "allston_brighton",
-   "price_min": 0,
-   "price_max": 0
-  },
-  {
-   "id": "s40",
-   "title": {
-    "en": "Latin dance party"
-   },
-   "description": {
-    "en": "DJ spinning salsa, bachata and reggaeton till late."
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
+    "family",
     "friends",
     "solo"
    ],
-   "day_offset": 4,
-   "start_time": "22:00",
-   "hours": 3,
-   "venue": "Club Sol",
-   "area": "downtown_backbay",
-   "price_min": 15,
-   "price_max": 20
+   "start": "2027-01-09T11:00:00-05:00",
+   "hours": 2,
+   "venue": "MIT Museum (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/mit-museum-drop-in-chess",
+   "type": "meetings/gatherings"
   },
   {
-   "id": "s41",
+   "id": "m54527775264201",
    "title": {
-    "en": "Contra dance with live fiddle"
+    "en": "Adventures in Scanning Electron Microscopy"
    },
    "description": {
-    "en": "Called dances, no experience needed, all ages."
+    "en": "Get acquainted with operating principles and/or training for prospective users"
    },
    "categories": [
-    "dancing",
-    "live_music"
+    "learn"
    ],
    "company": [
     "solo",
-    "family",
-    "friends"
+    "friends",
+    "date"
    ],
-   "day_offset": 6,
-   "start_time": "19:00",
-   "hours": 3,
-   "venue": "Grange Hall",
+   "start": "2027-01-11T09:00:00-05:00",
+   "hours": 6,
+   "venue": "Building 4 (MIT)",
    "area": "cambridge_somerville",
-   "price_min": 10,
-   "price_max": 10
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/adventures-in-scanning-electron-microscopy-5267",
+   "type": "iap (independent activities period)"
   },
   {
-   "id": "s42",
+   "id": "m54527775264201",
    "title": {
-    "en": "Film screening under the stars (heated tent)"
+    "en": "Adventures in Scanning Electron Microscopy"
    },
    "description": {
-    "en": "Classic movie night with blankets and popcorn."
+    "en": "Get acquainted with operating principles and/or training for prospective users"
    },
    "categories": [
-    "shows",
-    "chill"
+    "learn"
    ],
    "company": [
-    "date",
+    "solo",
     "friends",
-    "family"
+    "date"
    ],
-   "day_offset": 3,
-   "start_time": "19:00",
-   "hours": 2,
-   "venue": "Rooftop Tent",
-   "area": "seaport_southie",
-   "price_min": 12,
-   "price_max": 12
+   "start": "2027-01-12T09:00:00-05:00",
+   "hours": 6,
+   "venue": "Building 4 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/adventures-in-scanning-electron-microscopy-5267",
+   "type": "iap (independent activities period)"
   }
  ],
- "tz": "America/New_York"
+ "tz": "America/New_York",
+ "source": {
+  "name": "MIT Events, City of Boston",
+  "url": "https://calendar.mit.edu",
+  "updated": "2026-12-23T00:17-05:00"
+ },
+ "sources": [
+  {
+   "name": "MIT Events",
+   "url": "https://calendar.mit.edu"
+  },
+  {
+   "name": "City of Boston",
+   "url": "https://www.boston.gov/events"
+  }
+ ]
 }
