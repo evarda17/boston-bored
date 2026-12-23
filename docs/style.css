@@ -37,6 +37,8 @@
   --spark: #FFC53D;      /* marquee yellow: the spark, never for text */
   --city: #13807F;       /* set per city below */
   --city-soft: #DDF1EF;
+  --on-violet: #FFFFFF;  /* text on violet fills */
+  --on-city: #FFFFFF;    /* text on city fills */
   --display: "Bored Display", ui-sans-serif, system-ui, sans-serif;
   --text: "Bored Text", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -45,7 +47,7 @@ body[data-city="yerevan"] { --city: #B8534B; --city-soft: #FBE7E3; }   /* tuff r
 
 @media (prefers-color-scheme: dark) {
   :root { --paper: #15122B; --card: #1F1B3B; --ink: #F1EEFB; --muted: #ABA5CB; --line: #322D55;
-          --violet: #8F7BFF; --violet-soft: #2A2452; }
+          --violet: #8F7BFF; --violet-soft: #2A2452; --on-violet: #15122B; --on-city: #15122B; }
   body[data-city="boston"]  { --city: #5CC9C4; --city-soft: #15363A; }
   body[data-city="yerevan"] { --city: #F0A196; --city-soft: #3D2328; }
 }
@@ -65,7 +67,7 @@ a { color: var(--violet); }
 .switches { display: flex; gap: 8px; flex-wrap: wrap; }
 .seg { display: inline-flex; border: 1.5px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--card); }
 .seg button { border: 0; background: none; color: var(--muted); padding: 6px 12px; font: 600 13px/1.2 var(--text); cursor: pointer; }
-#cities button.on { background: var(--city); color: #fff; }
+#cities button.on { background: var(--city); color: var(--on-city); }
 #langs button.on { background: var(--ink); color: var(--paper); }
 
 /* Headline: the one loud thing */
@@ -82,12 +84,12 @@ h2 { font: 700 21px/1.25 var(--display); letter-spacing: -0.015em; margin: 0 0 6
 .chip { border: 1.5px solid var(--line); background: var(--card); color: var(--ink);
         padding: 10px 15px; border-radius: 999px; font: 400 15px/1.2 var(--text); cursor: pointer; }
 .chip:hover { border-color: var(--violet); }
-.chip[aria-pressed="true"] { border-color: var(--violet); background: var(--violet); color: #fff; font-weight: 600; }
+.chip[aria-pressed="true"] { border-color: var(--violet); background: var(--violet); color: var(--on-violet); font-weight: 600; }
 textarea { width: 100%; margin-top: 16px; padding: 12px 14px; border-radius: 14px; border: 1.5px solid var(--line);
            background: var(--card); color: var(--ink); font: inherit; resize: vertical; min-height: 64px; }
 .nav { display: flex; justify-content: space-between; margin-top: 30px; gap: 12px; }
 .btn { border: 0; border-radius: 14px; padding: 14px 20px; font: 600 16px/1 var(--text); cursor: pointer; }
-.primary { background: var(--violet); color: #fff; flex: 1; }
+.primary { background: var(--violet); color: var(--on-violet); flex: 1; }
 .primary:hover { filter: brightness(1.08); }
 .ghost { background: transparent; color: var(--muted); }
 
