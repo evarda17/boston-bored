@@ -213,7 +213,7 @@ function recommend(city, a, k = 5) {
   return chosen.map(({ e }) => ({ e, start: eventTimes(e, today).start }));
 }
 
-function surprise(city, k = 5) {
+function surprise(city, k = 3) {
   const now = new Date(), today = new Date(); today.setHours(0, 0, 0, 0);
   let x = state.seed * 9301 + 49297;                       // small seeded shuffle, new each tap
   const rnd = () => ((x = (x * 9301 + 49297) % 233280) / 233280);
