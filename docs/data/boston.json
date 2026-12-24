@@ -982,13 +982,140 @@
    "price_max": 70,
    "url": "https://www.rumbaytimbal.com/",
    "type": "dance class"
+  },
+  {
+   "id": "m54657664587557",
+   "title": {
+    "en": "MIT VMS Boot Camp: Enterprise B2B Sales for Startups IAP 2027"
+   },
+   "description": {
+    "en": "MIT Venture Mentoring Service IAP BOOT CAMP: Enterprise B2B Sales for Startups Where: Hybrid In Person @ MIT iHQ (E38, 292 Main Street), 7th Floor and Zoom When: Wednesday, January 13, and Thursday, January 14, from…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T09:30:00-05:00",
+   "hours": 5,
+   "venue": "MIT Building E38 + Zoom (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterprise-b2b-sales-for-startups",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "m51251276953629",
+   "title": {
+    "en": "Build for Ukraine 2027 (EC.S01/EC.S11)"
+   },
+   "description": {
+    "en": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T10:00:00-05:00",
+   "hours": 4,
+   "venue": "Building E38 (MIT Welcome Center) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11",
+   "type": "workshops/fairs"
+  },
+  {
+   "id": "bespondingeffectively",
+   "title": {
+    "en": "De-escalation: Understanding the Brain, Recognizing Escalation, and Responding Effectively"
+   },
+   "description": {
+    "en": "Free professional development opportunity for youth serving professionals in Boston offered by OYEA in partnership with Indigo Consulting. When conflict escalates, what's happening beneath the surface? Understanding…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T10:00:00-05:00",
+   "hours": 2,
+   "venue": "Bruce C. Bolling Municipal Building",
+   "area": "jp_roxbury",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/de-escalation-understanding-brain-recognizing-escalation-and-responding-effectively",
+   "type": "city event"
+  },
+  {
+   "id": "dsaborcito-barco0114",
+   "title": {
+    "en": "Saborcito @ El Barco: Salsa/Bachata Night"
+   },
+   "description": {
+    "en": "Every other Thursday: salsa class by Salsa y Control 8–8:45pm, then social dancing until 11pm. Hosted by Sabor Latino Boston; tickets about $12.51. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T20:00:00-05:00",
+   "hours": 3,
+   "venue": "El Barco, 50 Dalton St",
+   "area": "downtown_backbay",
+   "price_min": 13,
+   "price_max": 13,
+   "url": "https://www.eventbrite.com/o/sabor-latino-boston-63775846633",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-thu0114",
+   "title": {
+    "en": "Bachata Thursdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 8:45–9:45pm, dance party until 12:30. 21+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "live_music"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T20:45:00-05:00",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-23T14:48-05:00"
+  "updated": "2026-12-24T12:26-05:00"
  },
  "sources": [
   {
