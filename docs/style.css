@@ -93,22 +93,47 @@ textarea { width: 100%; margin-top: 16px; padding: 12px 14px; border-radius: 14p
 .primary:hover { filter: brightness(1.08); }
 .ghost { background: transparent; color: var(--muted); }
 
-/* Results: event cards that end in a ticket stub */
-.card { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; margin-bottom: 14px; overflow: hidden; }
-.card .body { padding: 16px 18px 14px; }
-.card h3 { margin: 0 0 6px; font: 600 18px/1.3 var(--text); }
-.why { color: var(--city); font-size: 14px; font-weight: 600; margin: 0 0 8px; }
-.desc { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
-.venue { font-size: 14px; margin: 0; }
-.stub { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 12px;
-        padding: 12px 18px; background: var(--city-soft); border-top: 2px dashed var(--line); font-size: 14px; }
-.stub::before, .stub::after { content: ""; position: absolute; top: -10px; width: 18px; height: 18px; border-radius: 50%;
-        background: var(--paper); border: 1.5px solid var(--line); }
-.stub::before { left: -10px; } .stub::after { right: -10px; }
+/* Start: two ways in */
+.paths { display: grid; gap: 12px; margin-top: 6px; }
+.path { display: grid; gap: 4px; text-align: left; padding: 18px 20px; border-radius: 18px; cursor: pointer;
+        border: 1.5px solid var(--line); background: var(--card); color: var(--ink); font: inherit; }
+.path:hover { border-color: var(--violet); }
+.path-title { font: 700 19px/1.2 var(--display); letter-spacing: -0.01em; }
+.path-hint { color: var(--muted); font-size: 14px; }
+.path-bold { background: var(--violet); border-color: var(--violet); color: var(--on-violet); }
+.path-bold .path-hint { color: inherit; opacity: .85; }
+
+/* Results: each idea is a ticket. Notched corners, a thin inner frame,
+   the date and time printed sideways on the two stubs. */
+.tickets { display: grid; gap: 16px; }
+.ticket { --tk-bg: var(--city-soft); --tk-ink: var(--ink); --tk-line: var(--city); --tk-sub: var(--city);
+  background: var(--tk-bg); color: var(--tk-ink); padding: 9px;
+  -webkit-mask: radial-gradient(circle 14px at 0 0, #0000 98%, #000) top left / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 0, #0000 98%, #000) top right / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, #0000 98%, #000) bottom left / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, #0000 98%, #000) bottom right / 51% 51% no-repeat;
+          mask: radial-gradient(circle 14px at 0 0, #0000 98%, #000) top left / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 0, #0000 98%, #000) top right / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, #0000 98%, #000) bottom left / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, #0000 98%, #000) bottom right / 51% 51% no-repeat; }
+.ticket-bold { --tk-bg: var(--violet); --tk-ink: var(--on-violet); --tk-line: color-mix(in srgb, var(--on-violet) 45%, transparent);
+  --tk-sub: var(--on-violet); }
+.ticket-frame { display: grid; grid-template-columns: 34px 1fr 34px; border: 1.5px solid var(--tk-line); border-radius: 10px; min-height: 150px; }
+.ticket-side { display: flex; align-items: center; justify-content: center; border-right: 1.5px dashed var(--tk-line); }
+.ticket-side:last-child { border-right: 0; border-left: 1.5px dashed var(--tk-line); }
+.ticket-side span { writing-mode: vertical-rl; transform: rotate(180deg); font: 600 12px/1 var(--text); letter-spacing: .04em; white-space: nowrap; opacity: .9; }
+.ticket-side:last-child span { transform: none; }
+.ticket-main { padding: 16px 14px 14px; text-align: center; display: flex; flex-direction: column; gap: 6px; }
+.ticket h3 { margin: 0; font: 700 19px/1.2 var(--display); letter-spacing: -0.015em; text-wrap: balance; }
+.ticket .why { margin: 0; color: var(--tk-sub); font-size: 13px; font-weight: 600; }
+.ticket .desc { margin: 0; font-size: 13.5px; line-height: 1.4; opacity: .82;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.ticket .venue { margin: 0; font-size: 13.5px; font-weight: 600; }
+.ticket-foot { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 6px; flex-wrap: wrap; }
 .price { font-weight: 600; }
-.tix { font-weight: 600; color: var(--ink); text-decoration: none; background: var(--card); border: 1.5px solid var(--ink);
-       padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
-.tix:hover { background: var(--ink); color: var(--paper); }
+.tix { font-weight: 600; text-decoration: none; padding: 7px 14px; border-radius: 999px; white-space: nowrap;
+       color: var(--tk-ink); border: 1.5px solid currentColor; }
+.tix:hover { background: var(--tk-ink); color: var(--tk-bg); }
 .empty { color: var(--muted); }
 .note { color: var(--muted); font-size: 12px; margin-top: 36px; text-align: center; }
 .note a { color: inherit; }

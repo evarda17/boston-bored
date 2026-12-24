@@ -3,6 +3,10 @@
 
 const T = {
   en: {
+    start: ["How do you want to pick?", "Answer a few questions, or let us choose."],
+    pickMood: "Tell it my mood", pickMoodHint: "Five quick questions, ideas that fit.",
+    surprise: "Surprise me", surpriseHint: "No questions. A few good ideas for the next few days.",
+    surpriseTitle: "A few ideas for you", again2: "Surprise me again",
     title: (c) => `Bored in ${c}?`,
     subtitle: "Five quick questions, a short list of things to do.",
     q: {
@@ -27,6 +31,10 @@ const T = {
     real: "Real upcoming events from", tickets: "Tickets",
   },
   ru: {
+    start: ["Как выбираем?", "Ответьте на пару вопросов или доверьтесь нам."],
+    pickMood: "По настроению", pickMoodHint: "Пять быстрых вопросов и идеи под вас.",
+    surprise: "Удивите меня", surpriseHint: "Без вопросов. Несколько хороших идей на ближайшие дни.",
+    surpriseTitle: "Несколько идей для вас", again2: "Ещё варианты",
     title: (c) => `Скучно в ${c === "Бостон" ? "Бостоне" : "Ереване"}?`,
     subtitle: "Пять быстрых вопросов и короткий список, чем заняться.",
     q: {
@@ -51,6 +59,10 @@ const T = {
     real: "Реальные события с сайта", tickets: "Билеты",
   },
   hy: {
+    start: ["Ինչպե՞ս ընտրենք", "Պատասխանիր մի քանի հարցի կամ թող մենք ընտրենք։"],
+    pickMood: "Ըստ տրամադրության", pickMoodHint: "Հինգ արագ հարց և քեզ հարմար գաղափարներ։",
+    surprise: "Զարմացրու ինձ", surpriseHint: "Առանց հարցերի։ Մի քանի լավ գաղափար մոտակա օրերի համար։",
+    surpriseTitle: "Մի քանի գաղափար քեզ համար", again2: "Այլ տարբերակներ",
     title: (c) => `Ձանձրանո՞ւմ ես ${c === "Բոստոն" ? "Բոստոնում" : "Երևանում"}`,
     subtitle: "Հինգ արագ հարց և կարճ ցուցակ, թե ինչով զբաղվել։",
     q: {
@@ -82,7 +94,7 @@ const params = new URLSearchParams(location.search);
 const state = {
   city: params.get("city") === "yerevan" ? "yerevan" : (params.get("city") || "boston"),
   lang: params.get("lang") || ((navigator.language || "en").slice(0, 2) in T ? navigator.language.slice(0, 2) : "en"),
-  data: {}, step: 0,
+  data: {}, step: -1, surprise: false, seed: 1,
   answers: { mood: [], company: [], when: [], budget: [], area: [], text: "" },
 };
 const $ = (id) => document.getElementById(id);
@@ -165,6 +177,15 @@ function textScore(e, query) {
   return hit / q.size;
 }
 
+// A weekly night (same title) shows up once: its best-ranked date.
+function onePerSeries(list) {
+  const seen = new Set();
+  for (let i = 0; i < list.length; i++) {
+    const key = (list[i].e.title.en || "").toLowerCase();
+    if (seen.has(key)) list.splice(i--, 1); else seen.add(key);
+  }
+}
+
 function recommend(city, a, k = 5) {
   const now = new Date(), today = new Date(); today.setHours(0, 0, 0, 0);
   const tt = t();
@@ -174,6 +195,7 @@ function recommend(city, a, k = 5) {
     const comp = a.company.length ? (a.company.some((c) => e.company.includes(c)) ? 1 : 0) : 0.5;
     return { e, s: W.mood * mood + W.text * textScore(e, query) + W.company * comp };
   }).sort((x, y) => y.s - x.s);
+  onePerSeries(scored);
   const chosen = [];
   while (scored.length && chosen.length < k) {
     let best = 0, bestVal = -Infinity;
@@ -191,9 +213,37 @@ function recommend(city, a, k = 5) {
   return chosen.map(({ e }) => ({ e, start: eventTimes(e, today).start }));
 }
 
+function surprise(city, k = 5) {
+  const now = new Date(), today = new Date(); today.setHours(0, 0, 0, 0);
+  let x = state.seed * 9301 + 49297;                       // small seeded shuffle, new each tap
+  const rnd = () => ((x = (x * 9301 + 49297) % 233280) / 233280);
+  const all = city.events.map((e) => ({ e, start: eventTimes(e, today).start })).filter(({ start }) => start >= now - 3600e3);
+  // look 4 days ahead; if that's thin (holidays), widen to a week, then two
+  const days = [4, 7, 14].find((d) => all.filter(({ start }) => start <= now.getTime() + d * 864e5).length >= 2 * k) || 21;
+  const pool = all.filter(({ start }) => start <= now.getTime() + days * 864e5)
+    .map((c) => ({ ...c, s: 0.75 * Math.exp(-(c.start - now) / (96 * 3600e3)) + 0.25 * rnd() }))
+    .sort((a, b) => b.s - a.s);
+  onePerSeries(pool);
+  const chosen = [];
+  while (pool.length && chosen.length < k) {
+    let best = 0, bestVal = -Infinity;
+    pool.forEach((c, i) => {
+      const overlap = chosen.length ? Math.max(...chosen.map((d) => {
+        const A = new Set(c.e.categories), B = new Set(d.e.categories);
+        return [...A].filter((v) => B.has(v)).length / new Set([...A, ...B]).size;
+      })) : 0;
+      const val = 0.6 * c.s - 0.4 * overlap;               // stronger variety than the quiz
+      if (val > bestVal) { bestVal = val; best = i; }
+    });
+    chosen.push(pool.splice(best, 1)[0]);
+  }
+  return chosen.sort((a, b) => a.start - b.start).map(({ e, start }) => ({ e, start }));
+}
+
 function why(e, start, city) {
   const tt = t();
-  const bits = e.categories.filter((c) => state.answers.mood.includes(c)).slice(0, 2).map((c) => tt.mood[c]);
+  const picked = state.answers.mood.length ? e.categories.filter((c) => state.answers.mood.includes(c)) : e.categories.filter((c) => tt.mood[c]);
+  const bits = picked.slice(0, 2).map((c) => tt.mood[c]);
   const area = city.areas.find((x) => x.value === e.area);
   if (area) bits.push(L(area.label));
   bits.push(start.toLocaleString(LOCALE[state.lang], { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: city.tz || undefined }));
@@ -226,22 +276,38 @@ function header(city) {
   document.title = t().title(L(city.name));
 }
 
+const EMPTY = () => ({ mood: [], company: [], when: [], budget: [], area: [], text: "" });
+
 async function switchTo(change) {
   if (change.city && change.city !== state.city) {
-    state.city = change.city; state.step = 0;
-    state.answers = { mood: [], company: [], when: [], budget: [], area: [], text: "" };
+    state.city = change.city; state.step = -1; state.surprise = false; state.answers = EMPTY();
   }
   if (change.lang) state.lang = change.lang;
   const p = new URLSearchParams({ city: state.city, lang: state.lang });
   history.replaceState(null, "", `?${p}`);
+  if (state.surprise && !$("results").classList.contains("hidden")) return render().then(() => show(state.data[state.city]));
   $("results").classList.add("hidden"); $("quiz").classList.remove("hidden");
   render();
+}
+
+function intro(tt) {
+  $("bar").style.width = "0%";
+  $("quiz").innerHTML = `
+    <h2>${tt.start[0]}</h2><p class="hint">${tt.start[1]}</p>
+    <div class="paths">
+      <button class="path" id="pickMood"><span class="path-title">${tt.pickMood}</span><span class="path-hint">${tt.pickMoodHint}</span></button>
+      <button class="path path-bold" id="surprise"><span class="path-title">${tt.surprise}</span><span class="path-hint">${tt.surpriseHint}</span></button>
+    </div>`;
+  $("pickMood").onclick = () => { state.surprise = false; state.step = 0; render(); };
+  $("surprise").onclick = () => { state.surprise = true; state.seed = Date.now() % 100000; show(state.data[state.city]); };
 }
 
 async function render() {
   const city = await loadCity(state.city);
   header(city);
-  const qs = questions(city), q = qs[state.step], last = state.step === qs.length - 1, tt = t();
+  const tt = t();
+  if (state.step < 0) return intro(tt);
+  const qs = questions(city), q = qs[state.step], last = state.step === qs.length - 1;
   $("bar").style.width = `${(state.step / qs.length) * 100}%`;
   const chosen = state.answers[q.key];
   $("quiz").innerHTML = `
@@ -250,7 +316,7 @@ async function render() {
       `<button class="chip" aria-pressed="${chosen.includes(o.value)}" data-v="${o.value}">${o.label}</button>`).join("")}</div>
     ${last ? `<textarea id="free" placeholder="${tt.placeholder}">${state.answers.text}</textarea>` : ""}
     <div class="nav">
-      ${state.step > 0 ? `<button class="btn ghost" id="back">${tt.back}</button>` : "<span></span>"}
+      <button class="btn ghost" id="back">${tt.back}</button>
       <button class="btn primary" id="next">${last ? tt.show : tt.next}</button>
     </div>`;
   document.querySelectorAll(".chip").forEach((b) => b.onclick = () => {
@@ -258,7 +324,7 @@ async function render() {
     i >= 0 ? list.splice(i, 1) : list.push(b.dataset.v);
     b.setAttribute("aria-pressed", i < 0);
   });
-  if ($("back")) $("back").onclick = () => { state.step--; render(); };
+  $("back").onclick = () => { state.step--; render(); };
   $("next").onclick = () => {
     if ($("free")) state.answers.text = $("free").value;
     if (last) return show(city);
@@ -266,20 +332,41 @@ async function render() {
   };
 }
 
+function ticket(e, start, city, i) {
+  const tt = t(), loc = LOCALE[state.lang], tz = city.tz || undefined;
+  const day = start.toLocaleDateString(loc, { weekday: "short", day: "numeric", month: "short", timeZone: tz });
+  const time = start.toLocaleTimeString(loc, { hour: "numeric", minute: "2-digit", timeZone: tz });
+  const price = priceText(e, city);
+  return `
+    <article class="ticket ${i % 2 ? "ticket-bold" : "ticket-soft"}">
+      <div class="ticket-frame">
+        <div class="ticket-side" aria-hidden="true"><span>${day}</span></div>
+        <div class="ticket-main">
+          <h3>${L(e.title)}</h3>
+          <p class="why">${why(e, start, city)}</p>
+          ${L(e.description) ? `<p class="desc">${L(e.description)}</p>` : ""}
+          <p class="venue">${e.venue}</p>
+          ${(price || e.url) ? `<div class="ticket-foot"><span class="price">${price}</span>${e.url ? `<a class="tix" href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}</div>` : ""}
+        </div>
+        <div class="ticket-side" aria-hidden="true"><span>${time}</span></div>
+      </div>
+    </article>`;
+}
+
 function show(city) {
   const tt = t();
   $("bar").style.width = "100%";
   $("quiz").classList.add("hidden");
   const res = $("results"); res.classList.remove("hidden");
-  const recs = recommend(city, state.answers);
-  res.innerHTML = `<h2>${tt.results}</h2>` + (recs.length ? recs.map(({ e, start }) => `
-    <article class="card"><div class="body"><h3>${L(e.title)}</h3><p class="why">${why(e, start, city)}</p>
-    <p class="desc">${L(e.description)}</p><p class="venue">${e.venue}</p></div>
-    ${(e.url || priceText(e, city)) ? `<div class="stub"><span class="price">${priceText(e, city)}</span>${e.url ? `<a class="tix" href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}</div>` : ""}</article>`).join("")
-    : `<p class="empty">${tt.none}</p>`) +
-    `<div class="nav"><button class="btn ghost" id="again">${tt.again}</button></div>`;
-  $("again").onclick = () => { state.step = 0; state.answers = { mood: [], company: [], when: [], budget: [], area: [], text: "" };
+  const recs = state.surprise ? surprise(city) : recommend(city, state.answers);
+  res.innerHTML = `<h2>${state.surprise ? tt.surpriseTitle : tt.results}</h2>` +
+    (recs.length ? `<div class="tickets">${recs.map(({ e, start }, i) => ticket(e, start, city, i)).join("")}</div>`
+      : `<p class="empty">${tt.none}</p>`) +
+    `<div class="nav"><button class="btn ghost" id="again">${tt.again}</button>
+      ${state.surprise ? `<button class="btn primary" id="reshuffle">${tt.again2}</button>` : ""}</div>`;
+  $("again").onclick = () => { state.step = -1; state.surprise = false; state.answers = EMPTY();
     res.classList.add("hidden"); $("quiz").classList.remove("hidden"); render(); };
+  if ($("reshuffle")) $("reshuffle").onclick = () => { state.seed += 7; show(city); window.scrollTo({ top: 0 }); };
 }
 
 if (!(state.lang in T)) state.lang = "en";
