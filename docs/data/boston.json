@@ -214,8 +214,7 @@
     "en": "Boston is a city of firsts, and many of them can be found in parks. Did you know that the Boston Common is America's oldest public park? Come join the Boston Park Rangers on a guided tour through the Boston Common to…"
    },
    "categories": [
-    "outdoors",
-    "learn"
+    "outdoors"
    ],
    "company": [
     "solo",
@@ -415,8 +414,7 @@
     "en": "WAITING LIST ONLY. Ping Wong and Hiroko Matsuyama, instructors of the Ohara school of Ikebana, will show you the basics of this ancient art as you create your own flower arrangement. We will conduct the ikebana…"
    },
    "categories": [
-    "learn",
-    "art"
+    "learn"
    ],
    "company": [
     "solo",
@@ -441,8 +439,7 @@
     "en": "Tactile graphics encompass a wide range of touch-based experiences, from raised-line drawings and 3-D clay models to textured materials and digitally rendered haptic experiences. While tactile graphics have…"
    },
    "categories": [
-    "learn",
-    "art"
+    "learn"
    ],
    "company": [
     "solo",
@@ -567,7 +564,6 @@
     "en": "Join us for a free, drop-in chess experience open to players of all ages and skill levels, from curious beginners to seasoned strategists. Led by MIT student mentors from NYC Chess Connections, this informal,…"
    },
    "categories": [
-    "chill",
     "shows"
    ],
    "company": [
@@ -668,6 +664,7 @@
     "en": "Get acquainted with operating principles and/or training for prospective users"
    },
    "categories": [
+    "shows",
     "learn"
    ],
    "company": [
@@ -770,6 +767,7 @@
     "en": "Get acquainted with operating principles and/or training for prospective users"
    },
    "categories": [
+    "shows",
     "learn"
    ],
    "company": [
@@ -997,8 +995,8 @@
     "en": "Come watch some good movies with Compass! Our selected films are science fiction explorations of what it means to be human. Each film screening will be followed by a discussion motivated by core Compass topics and…"
    },
    "categories": [
-    "learn",
-    "shows"
+    "chill",
+    "learn"
    ],
    "company": [
     "solo",
@@ -1023,8 +1021,7 @@
     "en": "Tactile graphics encompass a wide range of touch-based experiences, from raised-line drawings and 3-D clay models to textured materials and digitally rendered haptic experiences. While tactile graphics have…"
    },
    "categories": [
-    "learn",
-    "art"
+    "learn"
    ],
    "company": [
     "solo",
@@ -1124,6 +1121,7 @@
     "en": "Get acquainted with operating principles and/or training for prospective users"
    },
    "categories": [
+    "shows",
     "learn"
    ],
    "company": [
@@ -1195,7 +1193,7 @@
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-25T15:02-05:00"
+  "updated": "2026-12-25T16:12-05:00"
  },
  "sources": [
   {
