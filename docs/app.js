@@ -137,7 +137,7 @@ function eventTimes(e, today) {
 }
 
 function windows(choices, now) {
-  const list = choices.length ? choices : ["week"];
+  const list = choices.length ? choices : ["upcoming"];
   const dayEnd = new Date(now); dayEnd.setHours(23, 59, 0, 0);
   return list.map((c) => {
     if (c === "now") return [new Date(now - 3600e3), new Date(+now + 4 * 3600e3)];
@@ -149,7 +149,8 @@ function windows(choices, now) {
       const end = new Date(sat); end.setDate(end.getDate() + 2); end.setMinutes(-1);
       return [new Date(Math.max(now, sat)), end];
     }
-    return [now, new Date(+now + 7 * 864e5)];
+    if (c === "week") return [now, new Date(+now + 7 * 864e5)];
+    return [now, new Date(+now + 21 * 864e5)];          // no time picked: the next three weeks
   });
 }
 
@@ -200,7 +201,8 @@ function recommend(city, a, k = 5) {
     .map((e) => {
     const mood = a.mood.length ? a.mood.filter((m) => e.categories.includes(m)).length / a.mood.length : 0.5;
     const comp = a.company.length ? (a.company.some((c) => e.company.includes(c)) ? 1 : 0) : 0.5;
-    return { e, s: W.mood * mood + W.text * textScore(e, query) + W.company * comp };
+    const soon = Math.exp(-(eventTimes(e, today).start - now) / (7 * 864e5));   // sooner ranks a bit higher
+    return { e, s: W.mood * mood + W.text * textScore(e, query) + W.company * comp + 0.15 * soon };
   }).sort((x, y) => y.s - x.s);
   onePerSeries(scored);
   const chosen = [], danceCap = a.mood.includes("dancing") ? k : 2;
@@ -228,7 +230,8 @@ function surprise(city, k = 3) {
   const rnd = () => ((x = (x * 9301 + 49297) % 233280) / 233280);
   const all = city.events.map((e) => ({ e, start: eventTimes(e, today).start })).filter(({ start }) => start >= now - 3600e3);
   // look 4 days ahead; if that's thin (holidays), widen to a week, then two
-  const days = [4, 7, 14].find((d) => all.filter(({ start }) => start <= now.getTime() + d * 864e5).length >= 2 * k) || 21;
+  const within = (d) => all.filter(({ start }) => start <= now.getTime() + d * 864e5);
+  const days = [4, 7, 14].find((d) => within(d).length >= 2 * k && within(d).filter(({ e }) => !isDance(e)).length >= k) || 21;
   const pool = all.filter(({ start }) => start <= now.getTime() + days * 864e5)
     .map((c) => ({ ...c, s: 0.75 * Math.exp(-(c.start - now) / (96 * 3600e3)) + 0.25 * rnd() }))
     .sort((a, b) => b.s - a.s);
