@@ -26,34 +26,45 @@
 @font-face { font-family: "Bored Text"; font-weight: 600; font-display: swap;
   src: url(fonts/noto-sans-armenian-armenian-600-normal.woff2) format("woff2"); unicode-range: U+0530-058F, U+FB13-FB17; }
 
+/* Antique-ticket type: Bitter slab for titles, IBM Plex Mono for stamped numbers. */
+@font-face { font-family: "Ticket Display"; font-weight: 800; font-display: swap;
+  src: url(fonts/bitter-latin-800-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2116, U+2212; }
+@font-face { font-family: "Ticket Display"; font-weight: 800; font-display: swap;
+  src: url(fonts/bitter-cyrillic-800-normal.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1; }
+@font-face { font-family: "Ticket Display"; font-weight: 800; font-display: swap;
+  src: url(fonts/noto-serif-armenian-armenian-800-normal.woff2) format("woff2"); unicode-range: U+0530-058F, U+FB13-FB17; }
+@font-face { font-family: "Ticket Stamp"; font-weight: 500; font-display: swap;
+  src: url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+2116; }
+@font-face { font-family: "Ticket Stamp"; font-weight: 500; font-display: swap;
+  src: url(fonts/ibm-plex-mono-cyrillic-500-normal.woff2) format("woff2"); unicode-range: U+0400-045F; }
+
 :root {
-  --paper: #F5F3FC;      /* cool lilac paper */
-  --card: #FFFFFF;
-  --ink: #1E1A3A;        /* deep indigo ink */
-  --muted: #5F5A7D;
-  --line: #E2DDF2;
-  --violet: #4B32C3;     /* dusk violet: brand + actions */
-  --violet-soft: #ECE7FD;
-  --spark: #FFC53D;      /* marquee yellow: the spark, never for text */
-  --city: #13807F;       /* set per city below */
-  --city-soft: #DDF1EF;
-  --on-violet: #FFFFFF;  /* text on violet fills */
-  --on-city: #FFFFFF;    /* text on city fills */
-  --display: "Bored Display", ui-sans-serif, system-ui, sans-serif;
+  color-scheme: light;
+  --paper: #F1E8D5;      /* aged ticket stock */
+  --card: #FBF6EA;       /* a fresh ticket */
+  --ink: #2B2420;        /* brown-black printing ink */
+  --muted: #6A5C50;
+  --line: #DCCDB2;
+  --violet: #A3362E;     /* "Admit one" red: brand + actions (name kept for compatibility) */
+  --violet-soft: #F3DED6;
+  --spark: #E2A93B;      /* mustard: the spark in the logo */
+  --city: #2E6A4C;       /* set per city below */
+  --city-soft: #E3E8D8;
+  --city-2: #A3362E;     /* second ticket tone */
+  --on-violet: #FBF6EA;
+  --on-city: #FBF6EA;
+  --display: "Ticket Display", Georgia, serif;
+  --stamp: "Ticket Stamp", ui-monospace, Menlo, monospace;
   --text: "Bored Text", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-body[data-city="boston"]  { --city: #13807F; --city-soft: #DDF1EF; }   /* harbor teal */
-body[data-city="yerevan"] { --city: #B8534B; --city-soft: #FBE7E3; }   /* tuff rose (text-safe shade) */
+body[data-city="boston"]  { --city: #2E6A4C; --city-soft: #E3E8D8; --city-2: #A3362E; }   /* Green Line green + ticket red */
+body[data-city="yerevan"] { --city: #A9561F; --city-soft: #F6E3CC; --city-2: #8C2E3B; }   /* apricot + pomegranate */
 
-@media (prefers-color-scheme: dark) {
-  :root { --paper: #15122B; --card: #1F1B3B; --ink: #F1EEFB; --muted: #ABA5CB; --line: #322D55;
-          --violet: #8F7BFF; --violet-soft: #2A2452; --on-violet: #15122B; --on-city: #15122B; }
-  body[data-city="boston"]  { --city: #5CC9C4; --city-soft: #15363A; }
-  body[data-city="yerevan"] { --city: #F0A196; --city-soft: #3D2328; }
-}
 
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink);
+body { margin: 0; background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .18 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); color: var(--ink);
        font: 16px/1.5 var(--text); -webkit-font-smoothing: antialiased; }
 main { max-width: 560px; margin: 0 auto; padding: 14px 18px 56px; }
 a { color: var(--violet); }
@@ -62,7 +73,7 @@ a { color: var(--violet); }
 /* Brand bar */
 .brandbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 26px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: var(--ink);
-         font: 700 19px/1 var(--display); letter-spacing: -0.01em; }
+         font: 800 20px/1 var(--display); }
 .brand img { width: 34px; height: 34px; border-radius: 9px; display: block; }
 .switches { display: flex; gap: 8px; flex-wrap: wrap; }
 .seg { display: inline-flex; border: 1.5px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--card); }
@@ -71,14 +82,14 @@ a { color: var(--violet); }
 #langs button.on { background: var(--ink); color: var(--paper); }
 
 /* Headline: the one loud thing */
-h1 { font: 700 clamp(30px, 8.6vw, 44px)/1.08 var(--display); letter-spacing: -0.025em; margin: 0 0 10px; }
+h1 { font: 800 clamp(30px, 8.6vw, 44px)/1.08 var(--display); letter-spacing: -0.01em; margin: 0 0 10px; }
 h1 .q { color: var(--violet); }
 .sub { color: var(--muted); margin: 0 0 22px; max-width: 34em; }
 
 .progress { height: 6px; background: var(--line); border-radius: 6px; margin-bottom: 28px; overflow: hidden; }
 .progress > div { height: 100%; background: var(--city); width: 0; transition: width .3s ease; border-radius: 6px; }
 
-h2 { font: 700 21px/1.25 var(--display); letter-spacing: -0.015em; margin: 0 0 6px; }
+h2 { font: 800 21px/1.25 var(--display); letter-spacing: 0; margin: 0 0 6px; }
 .hint { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip { border: 1.5px solid var(--line); background: var(--card); color: var(--ink);
@@ -98,42 +109,39 @@ textarea { width: 100%; margin-top: 16px; padding: 12px 14px; border-radius: 14p
 .path { display: grid; gap: 4px; text-align: left; padding: 18px 20px; border-radius: 18px; cursor: pointer;
         border: 1.5px solid var(--line); background: var(--card); color: var(--ink); font: inherit; }
 .path:hover { border-color: var(--violet); }
-.path-title { font: 700 19px/1.2 var(--display); letter-spacing: -0.01em; }
+.path-title { font: 800 19px/1.2 var(--display); }
 .path-hint { color: var(--muted); font-size: 14px; }
 .path-bold { background: var(--violet); border-color: var(--violet); color: var(--on-violet); }
 .path-bold .path-hint { color: inherit; opacity: .85; }
 
-/* Results: each idea is a ticket. Notched corners, a thin inner frame,
-   the date and time printed sideways on the two stubs. */
-.tickets { display: grid; gap: 16px; }
-.ticket { --tk-bg: var(--city-soft); --tk-ink: var(--ink); --tk-line: var(--city); --tk-sub: var(--city);
-  background: var(--tk-bg); color: var(--tk-ink); padding: 9px;
-  -webkit-mask: radial-gradient(circle 14px at 0 0, #0000 98%, #000) top left / 51% 51% no-repeat,
-                radial-gradient(circle 14px at 100% 0, #0000 98%, #000) top right / 51% 51% no-repeat,
-                radial-gradient(circle 14px at 0 100%, #0000 98%, #000) bottom left / 51% 51% no-repeat,
-                radial-gradient(circle 14px at 100% 100%, #0000 98%, #000) bottom right / 51% 51% no-repeat;
-          mask: radial-gradient(circle 14px at 0 0, #0000 98%, #000) top left / 51% 51% no-repeat,
-                radial-gradient(circle 14px at 100% 0, #0000 98%, #000) top right / 51% 51% no-repeat,
-                radial-gradient(circle 14px at 0 100%, #0000 98%, #000) bottom left / 51% 51% no-repeat,
-                radial-gradient(circle 14px at 100% 100%, #0000 98%, #000) bottom right / 51% 51% no-repeat; }
-.ticket-bold { --tk-bg: var(--violet); --tk-ink: var(--on-violet); --tk-line: color-mix(in srgb, var(--on-violet) 45%, transparent);
-  --tk-sub: var(--on-violet); }
-.ticket-frame { display: grid; grid-template-columns: 34px 1fr 34px; border: 1.5px solid var(--tk-line); border-radius: 10px; min-height: 150px; }
-.ticket-side { display: flex; align-items: center; justify-content: center; border-right: 1.5px dashed var(--tk-line); }
-.ticket-side:last-child { border-right: 0; border-left: 1.5px dashed var(--tk-line); }
-.ticket-side span { writing-mode: vertical-rl; transform: rotate(180deg); font: 600 12px/1 var(--text); letter-spacing: .04em; white-space: nowrap; opacity: .9; }
-.ticket-side:last-child span { transform: none; }
-.ticket-main { padding: 16px 14px 14px; text-align: center; display: flex; flex-direction: column; gap: 6px; }
-.ticket h3 { margin: 0; font: 700 19px/1.2 var(--display); letter-spacing: -0.015em; text-wrap: balance; }
-.ticket .why { margin: 0; color: var(--tk-sub); font-size: 13px; font-weight: 600; }
-.ticket .desc { margin: 0; font-size: 13.5px; line-height: 1.4; opacity: .82;
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.ticket .venue { margin: 0; font-size: 13.5px; font-weight: 600; }
-.ticket-foot { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 6px; flex-wrap: wrap; }
-.price { font-weight: 600; }
-.tix { font-weight: 600; text-decoration: none; padding: 7px 14px; border-radius: 999px; white-space: nowrap;
-       color: var(--tk-ink); border: 1.5px solid currentColor; }
-.tix:hover { background: var(--tk-ink); color: var(--tk-bg); }
+/* Results: compact antique tickets, laid out like the real thing: details on the left,
+   a tear-off stub on the right (price, stamped date and time, the Tickets button),
+   serrated top and bottom edges, a printed band with the ticket type and number. */
+.tickets { display: grid; gap: 14px; }
+.ticket { --band: var(--city); display: grid; grid-template-columns: 1fr 104px; background: var(--card); color: var(--ink);
+  -webkit-mask: radial-gradient(circle 4px at 50% 0, #0000 96%, #000) top / 12px 51% repeat-x,
+                radial-gradient(circle 4px at 50% 100%, #0000 96%, #000) bottom / 12px 51% repeat-x;
+          mask: radial-gradient(circle 4px at 50% 0, #0000 96%, #000) top / 12px 51% repeat-x,
+                radial-gradient(circle 4px at 50% 100%, #0000 96%, #000) bottom / 12px 51% repeat-x; }
+.ticket.alt { --band: var(--city-2); }
+.tk-main { padding: 10px 12px 10px 14px; min-width: 0; display: grid; gap: 3px; align-content: start; }
+.tk-band { display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
+  border-bottom: 1.5px solid var(--band); padding-bottom: 4px; margin-bottom: 3px; color: var(--band); }
+.tk-type { font: 800 13px/1.1 var(--display); }
+.tk-no { font: 500 11px/1 var(--stamp); opacity: .85; white-space: nowrap; }
+.ticket h3 { margin: 0; font: 800 17px/1.2 var(--display); }
+.ticket .why { margin: 0; color: var(--band); font-size: 12px; font-weight: 600; }
+.ticket .desc { margin: 0; font-size: 12.5px; line-height: 1.35; color: var(--muted);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ticket .venue { margin: 0; font-size: 12.5px; font-weight: 600; }
+.tk-stub { background: var(--band); color: var(--on-city); border-left: 2px dashed var(--card);
+  padding: 12px 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; }
+.tk-stub .price { font: 800 17px/1.1 var(--display); }
+.tk-stub .price.unknown { font: 600 11px/1.2 var(--text); opacity: .85; }
+.tk-when { font: 500 11px/1.35 var(--stamp); opacity: .95; }
+.tix { font-weight: 600; font-size: 13px; text-decoration: none; padding: 6px 10px; border-radius: 4px; white-space: nowrap;
+       color: var(--band); background: var(--card); }
+.tix:hover { filter: brightness(.95); }
 .empty { color: var(--muted); }
 .note { color: var(--muted); font-size: 12px; margin-top: 36px; text-align: center; }
 .note a { color: inherit; }

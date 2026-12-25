@@ -4,7 +4,7 @@
 const T = {
   en: {
     start: ["How do you want to pick?", "Answer a few questions, or let us choose."],
-    pickMood: "Tell it my mood", pickMoodHint: "Five quick questions, ideas that fit.",
+    seePrice: "Price on site", pickMood: "Tell it my mood", pickMoodHint: "Five quick questions, ideas that fit.",
     surprise: "Surprise me", surpriseHint: "No questions. A few good ideas for the next few days.",
     surpriseTitle: "A few ideas for you", again2: "Surprise me again",
     title: (c) => `Bored in ${c}?`,
@@ -32,7 +32,7 @@ const T = {
   },
   ru: {
     start: ["Как выбираем?", "Ответьте на пару вопросов или доверьтесь нам."],
-    pickMood: "По настроению", pickMoodHint: "Пять быстрых вопросов и идеи под вас.",
+    seePrice: "Цена на сайте", pickMood: "По настроению", pickMoodHint: "Пять быстрых вопросов и идеи под вас.",
     surprise: "Удивите меня", surpriseHint: "Без вопросов. Несколько хороших идей на ближайшие дни.",
     surpriseTitle: "Несколько идей для вас", again2: "Ещё варианты",
     title: (c) => `Скучно в ${c === "Бостон" ? "Бостоне" : "Ереване"}?`,
@@ -60,7 +60,7 @@ const T = {
   },
   hy: {
     start: ["Ինչպե՞ս ընտրենք", "Պատասխանիր մի քանի հարցի կամ թող մենք ընտրենք։"],
-    pickMood: "Ըստ տրամադրության", pickMoodHint: "Հինգ արագ հարց և քեզ հարմար գաղափարներ։",
+    seePrice: "Գինը կայքում", pickMood: "Ըստ տրամադրության", pickMoodHint: "Հինգ արագ հարց և քեզ հարմար գաղափարներ։",
     surprise: "Զարմացրու ինձ", surpriseHint: "Առանց հարցերի։ Մի քանի լավ գաղափար մոտակա օրերի համար։",
     surpriseTitle: "Մի քանի գաղափար քեզ համար", again2: "Այլ տարբերակներ",
     title: (c) => `Ձանձրանո՞ւմ ես ${c === "Բոստոն" ? "Բոստոնում" : "Երևանում"}`,
@@ -272,13 +272,13 @@ function surprise(city, k = 3) {
   return chosen.sort((a, b) => a.start - b.start).map(({ e, start }) => ({ e, start }));
 }
 
-function why(e, start, city) {
+function why(e, start, city, compact = false) {
   const tt = t();
   const picked = state.answers.mood.length ? e.categories.filter((c) => state.answers.mood.includes(c)) : e.categories.filter((c) => tt.mood[c]);
-  const bits = picked.slice(0, 2).map((c) => tt.mood[c]);
+  const bits = picked.slice(compact ? 1 : 0, 2).map((c) => tt.mood[c]);   // on a ticket the band already names the first
   const area = city.areas.find((x) => x.value === e.area);
   if (area) bits.push(L(area.label));
-  bits.push(start.toLocaleString(LOCALE[state.lang], { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: city.tz || undefined }));
+  if (!compact) bits.push(start.toLocaleString(LOCALE[state.lang], { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: city.tz || undefined }));
   return bits.join(" · ");
 }
 
@@ -367,23 +367,31 @@ async function render() {
   };
 }
 
+function serial(id) {                       // a stable 6-digit "ticket number" from the event id
+  let h = 7; for (const ch of String(id)) h = (h * 31 + ch.charCodeAt(0)) % 1000000;
+  return String(h).padStart(6, "0");
+}
+
 function ticket(e, start, city, i) {
   const tt = t(), loc = LOCALE[state.lang], tz = city.tz || undefined;
   const day = start.toLocaleDateString(loc, { weekday: "short", day: "numeric", month: "short", timeZone: tz });
   const time = start.toLocaleTimeString(loc, { hour: "numeric", minute: "2-digit", timeZone: tz });
+  const kind = tt.mood[(state.answers.mood.find((m) => e.categories.includes(m))) || e.categories.find((c) => tt.mood[c])] || "";
   const price = priceText(e, city);
+  const free = e.price_max === 0;
   return `
-    <article class="ticket ${i % 2 ? "ticket-bold" : "ticket-soft"}">
-      <div class="ticket-frame">
-        <div class="ticket-side" aria-hidden="true"><span>${day}</span></div>
-        <div class="ticket-main">
-          <h3>${L(e.title)}</h3>
-          <p class="why">${why(e, start, city)}</p>
-          ${L(e.description) ? `<p class="desc">${L(e.description)}</p>` : ""}
-          <p class="venue">${e.venue}</p>
-          ${(price || e.url) ? `<div class="ticket-foot"><span class="price">${price}</span>${e.url ? `<a class="tix" href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}</div>` : ""}
-        </div>
-        <div class="ticket-side" aria-hidden="true"><span>${time}</span></div>
+    <article class="ticket${i % 2 ? " alt" : ""}">
+      <div class="tk-main">
+        <div class="tk-band"><span class="tk-type">${kind}</span><span class="tk-no">№ ${serial(e.id)}</span></div>
+        <h3>${L(e.title)}</h3>
+        <p class="why">${why(e, start, city, true)}</p>
+        ${L(e.description) ? `<p class="desc">${L(e.description)}</p>` : ""}
+        <p class="venue">${e.venue}</p>
+      </div>
+      <div class="tk-stub">
+        <span class="price${price || free ? "" : " unknown"}">${price || tt.seePrice}</span>
+        <span class="tk-when">${day}<br>${time}</span>
+        ${e.url ? `<a class="tix" href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}
       </div>
     </article>`;
 }
