@@ -20,7 +20,7 @@ const T = {
             food_drink: "Food & drinks", shows: "Shows & comedy", outdoors: "Outdoors",
             lights: "Light shows & seasonal", learn: "Learn something", chill: "Something chill" },
     company: { solo: "Just me", date: "A date", friends: "Friends", family: "Family / kids" },
-    when: { now: "Right now", tonight: "Tonight", weekend: "This weekend", week: "Anytime this week" },
+    when: { now: "Right now", tonight: "Tonight", weekend: "This weekend", week: "Anytime this week", upcoming: "Next few weeks" },
     budget: { free: "Free", low: "Under", mid: "Under", any: "Doesn't matter" },
     anywhere: "Anywhere", free: "Free",
     next: "Next", back: "Back", show: "Show me ideas", again: "Start over",
@@ -48,7 +48,7 @@ const T = {
             food_drink: "Еда и напитки", shows: "Шоу и комедия", outdoors: "На свежем воздухе",
             lights: "Огни и праздники", learn: "Узнать новое", chill: "Что-то спокойное" },
     company: { solo: "Один / одна", date: "Свидание", friends: "С друзьями", family: "С семьёй / детьми" },
-    when: { now: "Прямо сейчас", tonight: "Сегодня вечером", weekend: "В выходные", week: "На этой неделе" },
+    when: { now: "Прямо сейчас", tonight: "Сегодня вечером", weekend: "В выходные", week: "На этой неделе", upcoming: "В ближайшие недели" },
     budget: { free: "Бесплатно", low: "До", mid: "До", any: "Неважно" },
     anywhere: "Где угодно", free: "Бесплатно",
     next: "Дальше", back: "Назад", show: "Показать идеи", again: "Начать заново",
@@ -76,7 +76,7 @@ const T = {
             food_drink: "Ուտելիք և խմիչք", shows: "Ներկայացումներ և հումոր", outdoors: "Բացօթյա",
             lights: "Լույսեր և տոներ", learn: "Նոր բան սովորել", chill: "Ինչ-որ հանգիստ բան" },
     company: { solo: "Մենակ", date: "Ժամադրություն", friends: "Ընկերներով", family: "Ընտանիքով / երեխաներով" },
-    when: { now: "Հենց հիմա", tonight: "Այսօր երեկոյան", weekend: "Հանգստյան օրերին", week: "Այս շաբաթ" },
+    when: { now: "Հենց հիմա", tonight: "Այսօր երեկոյան", weekend: "Հանգստյան օրերին", week: "Այս շաբաթ", upcoming: "Մոտակա շաբաթներին" },
     budget: { free: "Անվճար", low: "Մինչև", mid: "Մինչև", any: "Միևնույն է" },
     anywhere: "Ցանկացած տեղ", free: "Անվճար",
     next: "Առաջ", back: "Հետ", show: "Ցույց տուր գաղափարներ", again: "Սկսել նորից",
@@ -94,7 +94,7 @@ const params = new URLSearchParams(location.search);
 const state = {
   city: params.get("city") === "yerevan" ? "yerevan" : (params.get("city") || "boston"),
   lang: params.get("lang") || ((navigator.language || "en").slice(0, 2) in T ? navigator.language.slice(0, 2) : "en"),
-  data: {}, step: -1, surprise: false, seed: 1,
+  data: {}, step: -1, surprise: false, seed: 1, seen: new Set(),
   answers: { mood: [], company: [], when: [], budget: [], area: [], text: "" },
 };
 const $ = (id) => document.getElementById(id);
@@ -168,6 +168,23 @@ function passes(e, a, city, now, today) {
   return true;
 }
 
+// Every answered question is a hard filter, so the questions can hide choices that lead nowhere.
+function matches(e, a, city, now, today) {
+  if (!passes(e, a, city, now, today)) return false;
+  if (a.mood.length && !a.mood.some((m) => e.categories.includes(m))) return false;
+  if (a.company.length && !a.company.some((c) => e.company.includes(c))) return false;
+  return true;
+}
+
+// For one question, keep only the choices that still leave at least one event,
+// given the answers to the questions before it.
+function liveOptions(city, q, qs, step) {
+  const now = new Date(), today = new Date(); today.setHours(0, 0, 0, 0);
+  const before = EMPTY();
+  qs.slice(0, step).forEach((p) => { before[p.key] = state.answers[p.key]; });
+  return q.options.filter((o) => city.events.some((e) => matches(e, { ...before, [q.key]: [o.value] }, city, now, today)));
+}
+
 const words = (s) => (s || "").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || [];
 
 function textScore(e, query) {
@@ -196,9 +213,7 @@ function recommend(city, a, k = 5) {
   const now = new Date(), today = new Date(); today.setHours(0, 0, 0, 0);
   const tt = t();
   const query = [...a.mood.map((m) => tt.mood[m]), ...a.company.map((c) => tt.company[c]), a.text].join(" ");
-  const scored = city.events.filter((e) => passes(e, a, city, now, today))
-    .filter((e) => !a.mood.length || a.mood.some((m) => e.categories.includes(m)))   // picked a mood? only matching ideas
-    .map((e) => {
+  const scored = city.events.filter((e) => matches(e, a, city, now, today)).map((e) => {
     const mood = a.mood.length ? a.mood.filter((m) => e.categories.includes(m)).length / a.mood.length : 0.5;
     const comp = a.company.length ? (a.company.some((c) => e.company.includes(c)) ? 1 : 0) : 0.5;
     const soon = Math.exp(-(eventTimes(e, today).start - now) / (7 * 864e5));   // sooner ranks a bit higher
@@ -232,7 +247,9 @@ function surprise(city, k = 3) {
   // look 4 days ahead; if that's thin (holidays), widen to a week, then two
   const within = (d) => all.filter(({ start }) => start <= now.getTime() + d * 864e5);
   const days = [4, 7, 14].find((d) => within(d).length >= 2 * k && within(d).filter(({ e }) => !isDance(e)).length >= k) || 21;
-  const pool = all.filter(({ start }) => start <= now.getTime() + days * 864e5)
+  let pool0 = all.filter(({ start }) => start <= now.getTime() + days * 864e5);
+  if (pool0.filter(({ e }) => !state.seen.has(e.id)).length < k) state.seen.clear();   // seen them all: start a new round
+  const pool = pool0.filter(({ e }) => !state.seen.has(e.id))
     .map((c) => ({ ...c, s: 0.75 * Math.exp(-(c.start - now) / (96 * 3600e3)) + 0.25 * rnd() }))
     .sort((a, b) => b.s - a.s);
   onePerSeries(pool);
@@ -251,6 +268,7 @@ function surprise(city, k = 3) {
     if (best < 0) break;
     chosen.push(pool.splice(best, 1)[0]);
   }
+  chosen.forEach(({ e }) => state.seen.add(e.id));
   return chosen.sort((a, b) => a.start - b.start).map(({ e, start }) => ({ e, start }));
 }
 
@@ -294,7 +312,7 @@ const EMPTY = () => ({ mood: [], company: [], when: [], budget: [], area: [], te
 
 async function switchTo(change) {
   if (change.city && change.city !== state.city) {
-    state.city = change.city; state.step = -1; state.surprise = false; state.answers = EMPTY();
+    state.city = change.city; state.step = -1; state.surprise = false; state.answers = EMPTY(); state.seen.clear();
   }
   if (change.lang) state.lang = change.lang;
   const p = new URLSearchParams({ city: state.city, lang: state.lang });
@@ -321,7 +339,10 @@ async function render() {
   header(city);
   const tt = t();
   if (state.step < 0) return intro(tt);
-  const qs = questions(city), q = qs[state.step], last = state.step === qs.length - 1;
+  const qs = questions(city), last = state.step === qs.length - 1;
+  const q = { ...qs[state.step] };
+  q.options = liveOptions(city, q, qs, state.step);
+  state.answers[q.key] = state.answers[q.key].filter((v) => q.options.some((o) => o.value === v));
   $("bar").style.width = `${(state.step / qs.length) * 100}%`;
   const chosen = state.answers[q.key];
   $("quiz").innerHTML = `
