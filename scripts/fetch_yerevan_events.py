@@ -24,6 +24,7 @@ from bs4 import BeautifulSoup
 
 from scripts import souly_events, ticketon_events
 from scripts.translate_titles import add_translations
+from scripts.event_tags import classify
 
 BASE = "https://www.tomsarkgh.am"
 CATEGORIES = ["Concert", "Theater", "Opera-Ballet", "Clubs-pubs", "For-kids", "Other"]
@@ -234,6 +235,9 @@ def main() -> None:
         raise SystemExit(f"Only {len(events)} events parsed; keeping the old file.")
     city["events"] = events
     sent = add_translations(events)
+    for e in events:   # tag by what the title and description say, the site category only as a hint
+        text = " ".join([*e["title"].values(), *e.get("description", {}).values()])
+        e["categories"] = classify(text, e.get("type"))
     print(f"Translated {sent} new title(s); the rest came from the cache or the title itself")
     city["source"] = {"name": "Tomsarkgh.am", "url": BASE, "updated": now.isoformat(timespec="minutes")}
     city["sources"] = [{"name": "Tomsarkgh.am", "url": BASE},

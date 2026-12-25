@@ -21,6 +21,7 @@ from zoneinfo import ZoneInfo
 import httpx
 
 from scripts.dance_schedule import dance_events
+from scripts.event_tags import classify
 
 OUT = Path(__file__).resolve().parents[1] / "docs" / "data" / "boston.json"
 TZ = ZoneInfo("America/New_York")
@@ -215,6 +216,9 @@ def main() -> None:
                 print(f"{name} failed ({err}); kept {len(got)} upcoming events from the last refresh")
             print(f"{len(got)} events from {name}")
             events += got
+    for e in events:   # tag by what the title and description say
+        text = " ".join([*e["title"].values(), *e.get("description", {}).values()])
+        e["categories"] = classify(text, e.get("type"))
     dance = dance_events(now, horizon)
     print(f"{len(dance)} dance nights from the hand-checked studio schedule")
     events += dance

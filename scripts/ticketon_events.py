@@ -40,7 +40,7 @@ def guess_label(text: str) -> str:
     for label, words in LABEL_RULES:
         if any(w in low for w in words):
             return label
-    return "concert"
+    return "other"   # no clear type in the text: let the tagger decide from the description
 
 
 def event_urls(xml: str) -> list[str]:
