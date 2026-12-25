@@ -56,605 +56,6 @@
  ],
  "events": [
   {
-   "id": "t51858",
-   "title": {
-    "en": "Santa 911",
-    "hy": "Սանտա 911",
-    "ru": "Санта 911"
-   },
-   "description": {
-    "en": "Ամանորի ինտերակիտվ երաժշտական ներկայացում թե ինչպես են էլֆերը և Ձմեռ պապը պայքարում չար գայլերի դեմ որպեսզի կարողանան փրկել Ամանորը : Ռեժիսոր ` Սամսոն Մովսեսյան Նկարիչ` Կարինե Բաբայան Ներկայացման ընթացքում առաջին…"
-   },
-   "categories": [
-    "shows",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-24T15:00:00+04:00",
-   "hours": 2,
-   "venue": "Yerevan National Puppet Theatre named after Hovhannes Tumanyan",
-   "area": "kentron",
-   "price_min": 1500,
-   "price_max": 4000,
-   "url": "https://www.tomsarkgh.am/en/event/51858",
-   "type": "puppetry"
-  },
-  {
-   "id": "t51834",
-   "title": {
-    "en": "My dear Santa,",
-    "hy": "Իմ սիրելի Սանտան",
-    "ru": "Мой любимый Санта"
-   },
-   "description": {
-    "en": "«Շունչ» թատրոնը ներկայացնում է․ Իսկ ի՞նչ կլինի, եթե այս տարի Ամանորը չգա… Եթե կախարդական ժամացույցը կանգ առնի՞։ Եթե Սանտան չկարողանա՞ հասնել երեխաներին։ Իսկ եթե չար Մորգանան ու նրա գոբլինները կարողանա՞ն խափանել…"
-   },
-   "categories": [
-    "lights"
-   ],
-   "company": [
-    "family",
-    "friends"
-   ],
-   "start": "2026-12-24T15:00:00+04:00",
-   "hours": 2,
-   "venue": "State theatre of musical comedy after Hakob Paronyan",
-   "area": "kentron",
-   "price_min": 1500,
-   "price_max": 5000,
-   "url": "https://www.tomsarkgh.am/en/event/51834",
-   "type": "tale"
-  },
-  {
-   "id": "t51894",
-   "title": {
-    "en": "The Secret of New Year's Eve",
-    "hy": "Ամանորի գաղտնիքը",
-    "ru": "Новогодняя тайна"
-   },
-   "description": {
-    "en": "«Ամանորի գաղտնիքը» Ամանորյա ինտերակտիվ հեքիաթ-ներկայացում երեխաների համար Ներկայացման մասին Ի՞նչ կլինի, եթե մի օր սովորական Ձնեմարդուկը կենդանանա, իսկ Նոր տարվա ամենասպասված հրաշքը՝ կախարդական ձյունը, այդպես էլ չգա։…"
-   },
-   "categories": [
-    "shows",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-24T15:00:00+04:00",
-   "hours": 2,
-   "venue": "Yerevan National Puppet Theatre named after Hovhannes Tumanyan",
-   "area": "kentron",
-   "price_min": 2000,
-   "price_max": 2000,
-   "url": "https://www.tomsarkgh.am/en/event/51894",
-   "type": "puppetry"
-  },
-  {
-   "id": "t51783",
-   "title": {
-    "en": "12 Months | New Year's Musical",
-    "hy": "12 ամիսներ | Ամանորյա մյուզիքլ / 12 месяцев | Новогодний мюзикл",
-    "ru": "12 месяцев"
-   },
-   "description": {
-    "en": "Պատանի Թագուհին սովոր է, որ իր ամեն ցանկություն անմիջապես կատարվում է, և հրաման է արձակում՝ Ամանորին պալատ բերել մի զամբյուղ ձնծաղիկ։ Ձմռան բքի միջով Խորթ աղջիկը ճանապարհ է բռնում դեպի անտառ՝ ձնծաղիկներ գտնելու…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-24T15:00:00+04:00",
-   "hours": 2,
-   "venue": "Russian drama theatre named after K. Stanislavsky",
-   "area": "kentron",
-   "price_min": 1000,
-   "price_max": 3000,
-   "url": "https://www.tomsarkgh.am/en/event/51783",
-   "type": "for kids"
-  },
-  {
-   "id": "kmartutyanoracuyc12241500",
-   "title": {
-    "en": "The Calendar of Truth",
-    "hy": "Ճշմարտության օրացույցը",
-    "ru": "Календарь истины"
-   },
-   "description": {
-    "en": "Տարեմուտի աշխույժ, երաժշտական ներկայացումը բնության և մարդու ներդաշնակության, սիրո և գեղեցիկի, ընկերության և հոգատարության անհրաժեշտության մասին է: Եկեք մեր փոքրիկ հերոսուհու հետ տեղափոխվենք անցյալ ու բացահայտենք, թե…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T15:00:00+04:00",
-   "hours": 2,
-   "venue": "Republican Palace Of Culture And Sport Of The Deaf",
-   "area": "",
-   "price_min": 2000,
-   "price_max": 2000,
-   "url": "https://ticketon.am/en/event/chshmartutyan-oracuyc",
-   "type": "theater"
-  },
-  {
-   "id": "kaguhinnerkayacum12241500",
-   "title": {
-    "en": "THE SNOW QUEEN"
-   },
-   "description": {
-    "en": "Ըստ Հ.Ք. Անդերսենի Ամանորի երաժշտական ներկայացում Բեմականացման և բեմադրության հեղինակ՝ Քրիստինե Ասրյան Նկարիչ՝ Սուսաննա Հախվերդյան Կոմպոզիտոր՝ Էլլադա Սայադյան Կազմակերպիչ՝ Երևանի խամաճիկների պետական թատրոն ՊՈԱԿ Photo…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-24T15:00:00+04:00",
-   "hours": 2,
-   "venue": "Երևանի խամաճիկների պետական թատրոն",
-   "area": "",
-   "price_min": 1500,
-   "price_max": 1500,
-   "url": "https://ticketon.am/en/event/dzyune-taguhin-nerkayacum",
-   "type": "for kids"
-  },
-  {
-   "id": "t51901",
-   "title": {
-    "en": "Grandpa Meshok's New Year's Fairy Tale",
-    "hy": "Մեշոկ պապիկի ամանորյա հեքիաթը",
-    "ru": "Новогодняя сказка дедушки Мешока"
-   },
-   "description": {
-    "en": "«ՄԵՇՈԿ ՊԱՊԻԿԻ ԱՄԱՆՈՐՅԱ ՀԵՔԻԱԹԸ» Մինչև 2 տարեկան երեխայի մուտքն անվճար է։ Ամանորյա դետեկտիվ Երաժշտական, ինտերակտիվ ու հումորային հեքիաթ՝ լի անսպասելի շրջադարձերով, երգերով, պարերով, խաղերով ու իսկական հրաշքներով։…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "dancing",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-24T16:00:00+04:00",
-   "hours": 2,
-   "venue": "Երգի պետական թատրոն",
-   "area": "",
-   "price_min": 0,
-   "price_max": 0,
-   "url": "https://www.tomsarkgh.am/en/event/51901",
-   "type": "for kids"
-  },
-  {
-   "id": "t50168",
-   "title": {
-    "en": "Christmas at Hogwarts  Express 2"
-   },
-   "description": {
-    "en": "CHRISTMAS AT HOGWARTS EXPRESS 2 24 декабря 14։00 - сеанс на армянском 24 декабря 16:30 - сеанс на армянском 26 декабря 14:00 - сеанс на русском и армянском (два вагона) 26 декабря 16:30 - сеанс на армянском 27…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-24T16:30:00+04:00",
-   "hours": 2,
-   "venue": "Sasuntsi David station",
-   "area": "",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/50168",
-   "type": "for kids"
-  },
-  {
-   "id": "t50230",
-   "title": {
-    "en": "The Little Prince",
-    "hy": "Փոքրիկ իշխանը",
-    "ru": "Маленький принц"
-   },
-   "description": {
-    "en": "Ա. դը Սենտ - Էքզյուպերի Հեքիաթ փոքրերի և մեծերի համար 5+ Տոմսերի արժեքը՝ 1,500 - 5,500 դրամ: Տեղեկացնում ենք, որ ներկայացման մեկնարկից հետո դահլիճի դռները փակվում են և մուտքը դահլիճ խստիվ արգելևում է։ Ցավոք ուշանալու…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T17:00:00+04:00",
-   "hours": 2,
-   "venue": "Drama Theatre named after Hrachya Ghaplanyan",
-   "area": "kentron",
-   "price_min": 1500,
-   "price_max": 5500,
-   "url": "https://www.tomsarkgh.am/en/event/50230",
-   "type": "theater"
-  },
-  {
-   "id": "t51902",
-   "title": {
-    "en": "Anna's Dream",
-    "hy": "Աննայի երազը",
-    "ru": "Мечта Анны"
-   },
-   "description": {
-    "en": "«ԱՆՆԱՅԻ ԵՐԱԶԸ» Դեկտեմբերի 23-30 | 19:00 Ֆիլհարմոնիա | Բաբաջանյան համերգասրահ Ամանորյա մանկական ներկայացում՝ ոգեշնչված Արամ Խաչատրյանի երաժշտությամբ։ Տոնածառի լույսերի ներքո Աննայի երազում հավաքվել են անտառի…"
-   },
-   "categories": [
-    "live_music",
-    "lights"
-   ],
-   "company": [
-    "family",
-    "friends"
-   ],
-   "start": "2026-12-24T19:00:00+04:00",
-   "hours": 2,
-   "venue": "The State Philharmonia of Armenia",
-   "area": "kentron",
-   "price_min": 5000,
-   "price_max": 10000,
-   "url": "https://www.tomsarkgh.am/en/event/51902",
-   "type": "classical"
-  },
-  {
-   "id": "t50123",
-   "title": {
-    "en": "\"Polar Express\"",
-    "hy": "«Բևեռային ճեպընթաց»-ը",
-    "ru": "«Полярный экспресс»"
-   },
-   "description": {
-    "en": "«ԲԵՎԵՌԱՅԻՆ ՃԵՊԸՆԹԱՑ» Իսկ դուք հավատո՞ւմ եք հրաշքներին։ Իսկ եթե մի օր հնարավորություն ունենայիք նստելու կախարդական գնացք և ուղևորվելու դեպի Հյուսիսային բևեռ… «Բևեռային ճեպընթացը» ամանորյա հեքիաթային ներկայացում է, որը…"
-   },
-   "categories": [
-    "lights"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T19:00:00+04:00",
-   "hours": 2,
-   "venue": "State theatre of musical comedy after Hakob Paronyan",
-   "area": "kentron",
-   "price_min": 1500,
-   "price_max": 5000,
-   "url": "https://www.tomsarkgh.am/en/event/50123",
-   "type": "tale"
-  },
-  {
-   "id": "t47038",
-   "title": {
-    "en": "P. Tchaikovsky \"SWAN LAKE\"",
-    "hy": "Պ.Չայկովսկի «ԿԱՐԱՊԻ ԼԻՃԸ»",
-    "ru": "П. Чайковский «ЛЕБЕДИНОЕ ОЗЕРО»"
-   },
-   "description": {
-    "en": "Երաժշտական ղեկավար և դիրիժոր՝ Կարեն Դուրգարյան/ՀՀ վաստակավոր արտիստ/ Դիրիժոր՝ Հարություն Արզումանյան Բեմադրող բալետմայստերներ՝ Մարիուս Պետիպա և Լև Իվանով Խմբագրող բալետմայստեր՝ Ալեքսեյ Ֆադեեչև/ՌԴ ժողովրդական արտիստ/…"
-   },
-   "categories": [
-    "shows",
-    "dancing"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T19:00:00+04:00",
-   "hours": 2,
-   "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
-   "area": "kentron",
-   "price_min": 5000,
-   "price_max": 28000,
-   "url": "https://www.tomsarkgh.am/en/event/47038",
-   "type": "ballet"
-  },
-  {
-   "id": "t51914",
-   "title": {
-    "en": "Christmas Nutcracker: Swinging Classics"
-   },
-   "description": {
-    "en": "Հայաստանի պետական ջազ նվագախումբը ներկայացնում է ամանորյա համերգային նոր ծրագիր՝ դասական երաժշտության և ջազի յուրօրինակ համադրությամբ։ Համերգային ծրագրի առանցքում Պյոտր Չայկովսկու «Շչելկունչիկ» բալետից հանրահայտ…"
-   },
-   "categories": [
-    "live_music",
-    "lights"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T19:30:00+04:00",
-   "hours": 2,
-   "venue": "Ճարտարապետների միության դահլիճ",
-   "area": "",
-   "price_min": 4000,
-   "price_max": 6000,
-   "url": "https://www.tomsarkgh.am/en/event/51914",
-   "type": "concert"
-  },
-  {
-   "id": "t1697",
-   "title": {
-    "en": "Birthday Parties at Signor Cupello's House",
-    "hy": "Ծննդյան տոները սինյոր Կուպելլոյի տանը",
-    "ru": "Дни рождения в доме синьора Купелло"
-   },
-   "description": {
-    "en": "Համազգային թատրոնի 35-ամյակին և Ծննդյան տոներին ընդառաջ՝ Սոս Սարգսյանի պատմական բեմադրությունը վերադառնում է։ «Ծննդյան տոները սինյոր Կուպելլոյի տանը» Էդուարդո դե Ֆիլիպպո Տրագիկոմեդիա՝ երկու գործողությամբ Սուրբ…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T19:30:00+04:00",
-   "hours": 2,
-   "venue": "Hamazgayin State Theater named after Sos Sargsyan",
-   "area": "",
-   "price_min": 4000,
-   "price_max": 7000,
-   "url": "https://www.tomsarkgh.am/en/event/1697",
-   "type": "theater"
-  },
-  {
-   "id": "t52070",
-   "title": {
-    "en": "One More Dance | Livingston"
-   },
-   "description": {
-    "en": "Դեկտեմբերի 24-ին Լիվինգսթոնում ձեզ սպասվում է պարային ռիթմերով, վառ զգացողություններով և անկրկնելի էներգիայով լի երաժշտական երեկո։ Երեկոյի ընթացքում կհնչեն՝ Hey Mambo, Uptown Funk, I Feel Good, Hit the Road Jack,…"
-   },
-   "categories": [
-    "live_music",
-    "dancing"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T20:00:00+04:00",
-   "hours": 2,
-   "venue": "«Livingston» Restaurant",
-   "area": "",
-   "price_min": 10000,
-   "price_max": 10000,
-   "url": "https://www.tomsarkgh.am/en/event/52070",
-   "type": "concert"
-  },
-  {
-   "id": "t46835",
-   "title": {
-    "en": "Dear Santa, No Rules"
-   },
-   "description": {
-    "en": "ARM 18 + Ամրագրման նվազագույն քանակը 4 անձ (4 անձից պակասի դեպքում նստում եք բառի մոտ) Մուտքավճար՝ 10.000 դր Վայրը՝ Պարոնյան 40 Մուտքը սպորտային համազգեստով, շորտերով ու հողաթափերով արգելվում է։ Տղաների մուտքը միայն…"
-   },
-   "categories": [
-    "live_music"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T20:00:00+04:00",
-   "hours": 2,
-   "venue": "Stage by Seven Visions",
-   "area": "kentron",
-   "price_min": 10000,
-   "price_max": 10000,
-   "url": "https://www.tomsarkgh.am/en/event/46835",
-   "type": "concert"
-  },
-  {
-   "id": "t51189",
-   "title": {
-    "en": "Vardan Urumyan",
-    "hy": "Վարդան Ուռումյան",
-    "ru": "Вардан Урумян"
-   },
-   "description": {
-    "en": "Հին Անի Մյուզիք Հոլլ-ի բեմում Վարդան Ուռումյանն է… Այս երեկոն խոստանում է լինել հիշարժան։ Սիրված երգեր, բարձր տրամադրություն և անմոռանալի մթնոլորտ… Սայաթ-Նովա 19(Անի Պլազա հյուրանոցի հարևանությամբ) ՈՒՇԱԴՐՈՒԹՅՈՒՆ…"
-   },
-   "categories": [
-    "dancing",
-    "food_drink"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T20:00:00+04:00",
-   "hours": 2,
-   "venue": "Hin Ani Music Hall",
-   "area": "kentron",
-   "price_min": 6000,
-   "price_max": 7000,
-   "url": "https://www.tomsarkgh.am/en/event/51189",
-   "type": "clubs"
-  },
-  {
-   "id": "t51573",
-   "title": {
-    "en": "Souly Show"
-   },
-   "description": {
-    "en": "Սկիզբ՝ 20:30 Ծրագրում՝ * Warm-up — 4 վոկալիստ * Mark Alex — So Jazzy Show * Lilion — Disco Show * Հիմնական ծրագրից հետո՝ DJ Beatman Afterparty Նոր շոուներ` Harut Arshakyan - The Folk Machine Monika Manucharova - The…"
-   },
-   "categories": [
-    "dancing",
-    "food_drink",
-    "live_music"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-24T20:30:00+04:00",
-   "hours": 2,
-   "venue": "Souly Music Hall",
-   "area": "kentron",
-   "price_min": 7000,
-   "price_max": 7000,
-   "url": "https://www.tomsarkgh.am/en/event/51573",
-   "type": "clubs & pubs"
-  },
-  {
-   "id": "t51899",
-   "title": {
-    "en": "Moomin's New Year",
-    "hy": "Մումիների Ամանորը",
-    "ru": "Новый год у муми-троллей"
-   },
-   "description": {
-    "en": "«ՄՈւՄԻՆԵՐԻ ԱՄԱՆՈՐԸ» Երաժշտական հեքիաթ մեկ գործողությամբ Բեմադրությունը` Մերի Մարգարյանի Դեկտեմբերի 15-30 Ժամը` 12:00, 14:00, 16:00 Իսկ դուք գիտե՞ք, թե ինչ է ամանորը։ Պատկերացնու՞մ եք մեկին, ով չգիտի, թե ինչ է ամանորը…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-25T12:00:00+04:00",
-   "hours": 2,
-   "venue": "Պատանի հանդիսատեսի թատրոն",
-   "area": "",
-   "price_min": 1500,
-   "price_max": 3000,
-   "url": "https://www.tomsarkgh.am/en/event/51899",
-   "type": "for kids"
-  },
-  {
-   "id": "t41683",
-   "title": {
-    "en": "Santa Claus at Your Home",
-    "hy": "Ձմեռ Պապը Ձեր Տանը",
-    "ru": "Дед Мороз у вас дома"
-   },
-   "description": {
-    "en": "Եթե Դուք ցանկանում եք, որ Ձեր երեխայի Ամանորը եւ Սուրբ Ծնունդն անցնեն հետաքրքիր եւ անմոռանալի, ապա նախօրոք գրանցվեք եւ Ձմեռ պապն ու Ձյունանուշը նվերներով * կայցելեն Ձեր բնակարան: * երկու երեխայի համար նախատեսված…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-25T12:00:00+04:00",
-   "hours": 2,
-   "venue": "Yerevan",
-   "area": "",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/41683",
-   "type": "for kids"
-  },
-  {
-   "id": "t50825",
-   "title": {
-    "en": "Yerevan Park"
-   },
-   "description": {
-    "en": "-ը տարածաշրջանի ամենասիրված ժամանցի վայրն է, նախատեսված ամբողջ ընտանիքի համար։ Ավելի քան 27 ատրակցիոն, մանկական խաղահրապարակ, արկադային խաղեր և հեքիաթային միջավայր, որոնք կապահովեն անմոռանալի հիշողություններ…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "family",
-    "friends"
-   ],
-   "start": "2026-12-25T12:00:00+04:00",
-   "hours": 2,
-   "venue": "Yerevan Park",
-   "area": "",
-   "price_min": 7000,
-   "price_max": 12000,
-   "url": "https://www.tomsarkgh.am/en/event/50825",
-   "type": "other"
-  },
-  {
-   "id": "t47045",
-   "title": {
-    "en": "Vardanyan brothers",
-    "hy": "Վարդանյան եղբայրներ / Vardanyan brothers / ք․ Երևան",
-    "ru": "Братья Варданян / Vardanyan brothers / г. Ереван"
-   },
-   "description": {
-    "en": "VARDANYAN BROTHERS CIRCUS-ը ներկայացնում է ամանորյա մեծամասշտաբ «Magic Crystal» կրկեսային շոուն։ Քաղաք Երևան, Աթենքի 10 (Երևանը Հրազդան մարզադաշտի հարևանությամբ) Դեկտեմբերի 25 — 13:00 - 17:00 Դեկտեմբերի 26 — 13:00 -…"
-   },
-   "categories": [
-    "shows",
-    "lights"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-25T13:00:00+04:00",
-   "hours": 2,
-   "venue": "Shapito (Vardanyan brothers’ circus)",
-   "area": "",
-   "price_min": 3000,
-   "price_max": 9000,
-   "url": "https://www.tomsarkgh.am/en/event/47045",
-   "type": "theater"
-  },
-  {
-   "id": "t47299",
-   "title": {
-    "en": "Peppi",
-    "hy": "Պեպպին",
-    "ru": "Пеппи"
-   },
-   "description": {
-    "en": "Երկարագուլպա Պեպպին Տարիքային սահմանը՝ 6+ Մանկական հեքիաթ ներկայացում Տոմսերի արժեքը՝ 1,500 - 5,500 դրամ: Մինչև 3 տարեկան երեխաների մուտքն անվճար է։ Տեղեկացնում ենք, որ ներկայացման մեկնարկից հետո դահլիճի դռները…"
-   },
-   "categories": [
-    "shows",
-    "learn"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-25T14:00:00+04:00",
-   "hours": 2,
-   "venue": "Drama Theatre named after Hrachya Ghaplanyan",
-   "area": "kentron",
-   "price_min": 1500,
-   "price_max": 5500,
-   "url": "https://www.tomsarkgh.am/en/event/47299",
-   "type": "for kids"
-  },
-  {
    "id": "t51282",
    "title": {
     "en": "Ice Show \"The Story of the Snow Queen\" | Ледовое шоу «История Снежной королевы»",
@@ -679,6 +80,58 @@
    "price_max": 0,
    "url": "https://www.tomsarkgh.am/en/event/51282",
    "type": "concert"
+  },
+  {
+   "id": "t51858",
+   "title": {
+    "en": "Santa 911",
+    "hy": "Սանտա 911",
+    "ru": "Санта 911"
+   },
+   "description": {
+    "en": "Ամանորի ինտերակիտվ երաժշտական ներկայացում թե ինչպես են էլֆերը և Ձմեռ պապը պայքարում չար գայլերի դեմ որպեսզի կարողանան փրկել Ամանորը : Ռեժիսոր ` Սամսոն Մովսեսյան Նկարիչ` Կարինե Բաբայան Ներկայացման ընթացքում առաջին…"
+   },
+   "categories": [
+    "shows",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-25T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Yerevan National Puppet Theatre named after Hovhannes Tumanyan",
+   "area": "kentron",
+   "price_min": 1500,
+   "price_max": 4000,
+   "url": "https://www.tomsarkgh.am/en/event/51858",
+   "type": "puppetry"
+  },
+  {
+   "id": "t51894",
+   "title": {
+    "en": "The Secret of New Year's Eve",
+    "hy": "Ամանորի գաղտնիքը",
+    "ru": "Новогодняя тайна"
+   },
+   "description": {
+    "en": "«Ամանորի գաղտնիքը» Ամանորյա ինտերակտիվ հեքիաթ-ներկայացում երեխաների համար Ներկայացման մասին Ի՞նչ կլինի, եթե մի օր սովորական Ձնեմարդուկը կենդանանա, իսկ Նոր տարվա ամենասպասված հրաշքը՝ կախարդական ձյունը, այդպես էլ չգա։…"
+   },
+   "categories": [
+    "shows",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-25T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Yerevan National Puppet Theatre named after Hovhannes Tumanyan",
+   "area": "kentron",
+   "price_min": 2000,
+   "price_max": 2000,
+   "url": "https://www.tomsarkgh.am/en/event/51894",
+   "type": "puppetry"
   },
   {
    "id": "t51938",
@@ -708,6 +161,58 @@
    "type": "for kids"
   },
   {
+   "id": "kaguhinnerkayacum12251500",
+   "title": {
+    "en": "THE SNOW QUEEN"
+   },
+   "description": {
+    "en": "Ըստ Հ.Ք. Անդերսենի Ամանորի երաժշտական ներկայացում Բեմականացման և բեմադրության հեղինակ՝ Քրիստինե Ասրյան Նկարիչ՝ Սուսաննա Հախվերդյան Կոմպոզիտոր՝ Էլլադա Սայադյան Կազմակերպիչ՝ Երևանի խամաճիկների պետական թատրոն ՊՈԱԿ Photo…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-25T15:00:00+04:00",
+   "hours": 2,
+   "venue": "Երևանի խամաճիկների պետական թատրոն",
+   "area": "",
+   "price_min": 1500,
+   "price_max": 1500,
+   "url": "https://ticketon.am/en/event/dzyune-taguhin-nerkayacum",
+   "type": "for kids"
+  },
+  {
+   "id": "t51899",
+   "title": {
+    "en": "Moomin's New Year",
+    "hy": "Մումիների Ամանորը",
+    "ru": "Новый год у муми-троллей"
+   },
+   "description": {
+    "en": "«ՄՈւՄԻՆԵՐԻ ԱՄԱՆՈՐԸ» Երաժշտական հեքիաթ մեկ գործողությամբ Բեմադրությունը` Մերի Մարգարյանի Դեկտեմբերի 15-30 Ժամը` 12:00, 14:00, 16:00 Իսկ դուք գիտե՞ք, թե ինչ է ամանորը։ Պատկերացնու՞մ եք մեկին, ով չգիտի, թե ինչ է ամանորը…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-25T16:00:00+04:00",
+   "hours": 2,
+   "venue": "Պատանի հանդիսատեսի թատրոն",
+   "area": "",
+   "price_min": 1500,
+   "price_max": 3000,
+   "url": "https://www.tomsarkgh.am/en/event/51899",
+   "type": "for kids"
+  },
+  {
    "id": "t51939",
    "title": {
     "en": "Warm Winter: New Year's Performance",
@@ -732,6 +237,88 @@
    "price_min": 2000,
    "price_max": 2000,
    "url": "https://www.tomsarkgh.am/en/event/51939",
+   "type": "for kids"
+  },
+  {
+   "id": "t47045",
+   "title": {
+    "en": "Vardanyan brothers",
+    "hy": "Վարդանյան եղբայրներ / Vardanyan brothers / ք․ Երևան",
+    "ru": "Братья Варданян / Vardanyan brothers / г. Ереван"
+   },
+   "description": {
+    "en": "VARDANYAN BROTHERS CIRCUS-ը ներկայացնում է ամանորյա մեծամասշտաբ «Magic Crystal» կրկեսային շոուն։ Քաղաք Երևան, Աթենքի 10 (Երևանը Հրազդան մարզադաշտի հարևանությամբ) Դեկտեմբերի 25 — 17:00 Դեկտեմբերի 26 — 13:00 - 19:00…"
+   },
+   "categories": [
+    "shows",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-25T17:00:00+04:00",
+   "hours": 2,
+   "venue": "Shapito (Vardanyan brothers’ circus)",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 9000,
+   "url": "https://www.tomsarkgh.am/en/event/47045",
+   "type": "theater"
+  },
+  {
+   "id": "t51901",
+   "title": {
+    "en": "Grandpa Meshok's New Year's Fairy Tale",
+    "hy": "Մեշոկ պապիկի ամանորյա հեքիաթը",
+    "ru": "Новогодняя сказка дедушки Мешока"
+   },
+   "description": {
+    "en": "«ՄԵՇՈԿ ՊԱՊԻԿԻ ԱՄԱՆՈՐՅԱ ՀԵՔԻԱԹԸ» Մինչև 2 տարեկան երեխայի մուտքն անվճար է։ Ամանորյա դետեկտիվ Երաժշտական, ինտերակտիվ ու հումորային հեքիաթ՝ լի անսպասելի շրջադարձերով, երգերով, պարերով, խաղերով ու իսկական հրաշքներով։…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "dancing",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-25T17:00:00+04:00",
+   "hours": 2,
+   "venue": "Երգի պետական թատրոն",
+   "area": "",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.tomsarkgh.am/en/event/51901",
+   "type": "for kids"
+  },
+  {
+   "id": "t51783",
+   "title": {
+    "en": "12 Months | New Year's Musical",
+    "hy": "12 ամիսներ | Ամանորյա մյուզիքլ / 12 месяцев | Новогодний мюзикл",
+    "ru": "12 месяцев"
+   },
+   "description": {
+    "en": "Պատանի Թագուհին սովոր է, որ իր ամեն ցանկություն անմիջապես կատարվում է, և հրաման է արձակում՝ Ամանորին պալատ բերել մի զամբյուղ ձնծաղիկ։ Ձմռան բքի միջով Խորթ աղջիկը ճանապարհ է բռնում դեպի անտառ՝ ձնծաղիկներ գտնելու…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-25T17:00:00+04:00",
+   "hours": 2,
+   "venue": "Russian drama theatre named after K. Stanislavsky",
+   "area": "kentron",
+   "price_min": 1000,
+   "price_max": 3000,
+   "url": "https://www.tomsarkgh.am/en/event/51783",
    "type": "for kids"
   },
   {
@@ -840,12 +427,14 @@
    "type": "circus"
   },
   {
-   "id": "t51187",
+   "id": "t1697",
    "title": {
-    "en": "ТУМАЧ Романтик"
+    "en": "Birthday Parties at Signor Cupello's House",
+    "hy": "Ծննդյան տոները սինյոր Կուպելլոյի տանը",
+    "ru": "Дни рождения в доме синьора Купелло"
    },
    "description": {
-    "en": "Т У М А Ч Р О М А Н Т И К Спектакль на Малой сцене 18+ По мотивам пьесы Н. Саймона Режиссер Сурен Шахвердян Сценография Ашот Татевосян Костюмы Юлия Финк В ролях: Барни - Заслуженный артист РА Арман Казарян Элейн -…"
+    "en": "Համազգային թատրոնի 35-ամյակին և Ծննդյան տոներին ընդառաջ՝ Սոս Սարգսյանի պատմական բեմադրությունը վերադառնում է։ «Ծննդյան տոները սինյոր Կուպելլոյի տանը» Էդուարդո դե Ֆիլիպպո Տրագիկոմեդիա՝ երկու գործողությամբ Սուրբ…"
    },
    "categories": [
     "shows"
@@ -854,14 +443,14 @@
     "friends",
     "date"
    ],
-   "start": "2026-12-25T19:00:00+04:00",
+   "start": "2026-12-25T19:30:00+04:00",
    "hours": 2,
-   "venue": "Russian drama theatre named after K. Stanislavsky",
-   "area": "kentron",
-   "price_min": 5000,
+   "venue": "Hamazgayin State Theater named after Sos Sargsyan",
+   "area": "",
+   "price_min": 4000,
    "price_max": 7000,
-   "url": "https://www.tomsarkgh.am/en/event/51187",
-   "type": "comedy"
+   "url": "https://www.tomsarkgh.am/en/event/1697",
+   "type": "theater"
   },
   {
    "id": "t52065",
@@ -872,8 +461,6 @@
     "en": "Դեկտեմբերի 25-ին Լիվինգսթոնում կթևածի փարիզյան ռոմանտիկան՝ ֆրանսիական երաժշտության անկրկնելի հմայքով և նրբագեղությամբ։ Երեկոյի ընթացքում կհնչեն՝ Paris Mon Amour, Champs-Élysées, Padam Padam, La Bohème, She և այլ…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -887,7 +474,7 @@
    "price_min": 10000,
    "price_max": 10000,
    "url": "https://www.tomsarkgh.am/en/event/52065",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "t45397",
@@ -900,8 +487,6 @@
     "en": "Հին Անի Մյուզիք Հոլլ-ում ամենասիրելի և տարբերվող երգչուհի ԼԻԱՆԱ-ն է… Երեկո՝ լի ջերմությամբ և գեղեցիկ կատարումներով Սայաթ-Նովա 19(Անի Պլազա հյուրանոցի հարևանությամբ) ՈՒՇԱԴՐՈՒԹՅՈՒՆ Սեղանները միացնելու համար պարտադիր է…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -915,7 +500,7 @@
    "price_min": 7000,
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/45397",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "t52040",
@@ -926,8 +511,6 @@
     "en": "| Դեկտեմբերի ակուստիկ երեկոներ Ad Libitum Art Club-ում Դեկտեմբերի 25-ին Ad Libitum Art Club-ի բեմում կվառեն Յոհան Վոստանի և Դավիթ Մուշեղյանի հետ։ «Ոստան Հայոց» խմբի հիման վրա ձևավորված VH Project դուետը կկատարի խմբի…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -941,19 +524,19 @@
    "price_min": -1,
    "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/52040",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
-   "id": "ksoulyshow12252030",
+   "id": "t51573",
    "title": {
     "en": "Souly Show"
    },
    "description": {
-    "en": "Ծրագրում՝ * Warm-up — 4 վոկալիստ * ⁠Harut Arshakyan — The Folk Machine * ⁠Monika Manucharova — The Diva * Mark Alex — So Jazzy Show * Lilion — Disco Show * Urish Shusho Show * Հիմնական ծրագրից հետո՝ DJ Adamia…"
+    "en": "Սկիզբ՝ 20:30 Ծրագրում՝ * Warm-up — 4 վոկալիստ * Mark Alex — So Jazzy Show * Lilion — Disco Show * Հիմնական ծրագրից հետո՝ DJ Beatman Afterparty Նոր շոուներ` Harut Arshakyan - The Folk Machine Monika Manucharova - The…"
    },
    "categories": [
-    "dancing",
-    "food_drink"
+    "live_music",
+    "dancing"
    ],
    "company": [
     "friends",
@@ -965,8 +548,8 @@
    "area": "kentron",
    "price_min": 7000,
    "price_max": 7000,
-   "url": "https://ticketon.am/en/event/souly-show",
-   "type": "clubs"
+   "url": "https://www.tomsarkgh.am/en/event/51573",
+   "type": "concert"
   },
   {
    "id": "kwildiceskating12261000",
@@ -1047,6 +630,82 @@
    "type": "concert"
   },
   {
+   "id": "t51900",
+   "title": {
+    "en": "A Christmas memory",
+    "hy": "Սուրբծննդյան մի հուշ",
+    "ru": "Рождественское воспоминание"
+   },
+   "description": {
+    "en": "«Սուրբծննդյան մի հուշ» Ըստ Թրուման Կապոտեի համանուն պատմվածքի Տասը տարեկան Բադին և նրա վաթսունամյա լավագույն ընկերը որոշում են Սուրբծննդյան թխվածքաբլիթներ պատրաստել՝ իրենց փոքրիկ ուրախությունը կիսելով աշխարհի հետ։…"
+   },
+   "categories": [
+    "shows",
+    "learn"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-26T12:00:00+04:00",
+   "hours": 2,
+   "venue": "Youth Experimental Theatre (Pap Tagavor street 26 (Amiryan))",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://www.tomsarkgh.am/en/event/51900",
+   "type": "for kids"
+  },
+  {
+   "id": "t41683",
+   "title": {
+    "en": "Santa Claus at Your Home",
+    "hy": "Ձմեռ Պապը Ձեր Տանը",
+    "ru": "Дед Мороз у вас дома"
+   },
+   "description": {
+    "en": "Եթե Դուք ցանկանում եք, որ Ձեր երեխայի Ամանորը եւ Սուրբ Ծնունդն անցնեն հետաքրքիր եւ անմոռանալի, ապա նախօրոք գրանցվեք եւ Ձմեռ պապն ու Ձյունանուշը նվերներով * կայցելեն Ձեր բնակարան: * երկու երեխայի համար նախատեսված…"
+   },
+   "categories": [
+    "lights"
+   ],
+   "company": [
+    "family",
+    "friends"
+   ],
+   "start": "2026-12-26T12:00:00+04:00",
+   "hours": 2,
+   "venue": "Yerevan",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.tomsarkgh.am/en/event/41683",
+   "type": "tale"
+  },
+  {
+   "id": "t50825",
+   "title": {
+    "en": "Yerevan Park"
+   },
+   "description": {
+    "en": "-ը տարածաշրջանի ամենասիրված ժամանցի վայրն է, նախատեսված ամբողջ ընտանիքի համար։ Ավելի քան 27 ատրակցիոն, մանկական խաղահրապարակ, արկադային խաղեր և հեքիաթային միջավայր, որոնք կապահովեն անմոռանալի հիշողություններ…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "family",
+    "friends"
+   ],
+   "start": "2026-12-26T12:00:00+04:00",
+   "hours": 2,
+   "venue": "Yerevan Park",
+   "area": "",
+   "price_min": 7000,
+   "price_max": 12000,
+   "url": "https://www.tomsarkgh.am/en/event/50825",
+   "type": "other"
+  },
+  {
    "id": "t51840",
    "title": {
     "en": "Klaus and Krampus",
@@ -1072,32 +731,6 @@
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/51840",
    "type": "theater"
-  },
-  {
-   "id": "t51900",
-   "title": {
-    "en": "A Christmas memory",
-    "hy": "Սուրբծննդյան մի հուշ",
-    "ru": "Рождественское воспоминание"
-   },
-   "description": {
-    "en": "«Սուրբծննդյան մի հուշ» Ըստ Թրուման Կապոտեի համանուն պատմվածքի Տասը տարեկան Բադին և նրա վաթսունամյա լավագույն ընկերը որոշում են Սուրբծննդյան թխվածքաբլիթներ պատրաստել՝ իրենց փոքրիկ ուրախությունը կիսելով աշխարհի հետ։…"
-   },
-   "categories": [
-    "shows",
-    "learn"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-26T12:00:00+04:00",
-   "hours": 2,
-   "venue": "Youth Experimental Theatre (Pap Tagavor street 26 (Amiryan))",
-   "area": "",
-   "price_min": 3000,
-   "price_max": 3000,
-   "url": "https://www.tomsarkgh.am/en/event/51900",
-   "type": "for kids"
   },
   {
    "id": "ksantasfactory12261200",
@@ -1230,6 +863,57 @@
    "type": "for kids"
   },
   {
+   "id": "t50168",
+   "title": {
+    "en": "Christmas at Hogwarts  Express 2"
+   },
+   "description": {
+    "en": "CHRISTMAS AT HOGWARTS EXPRESS 2 24 декабря 14։00 - сеанс на армянском 24 декабря 16:30 - сеанс на армянском 26 декабря 14:00 - сеанс на русском и армянском (два вагона) 26 декабря 16:30 - сеанс на армянском 27…"
+   },
+   "categories": [
+    "shows",
+    "learn",
+    "lights"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2026-12-26T14:00:00+04:00",
+   "hours": 2,
+   "venue": "Sasuntsi David station",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.tomsarkgh.am/en/event/50168",
+   "type": "for kids"
+  },
+  {
+   "id": "t50230",
+   "title": {
+    "en": "The Little Prince",
+    "hy": "Փոքրիկ իշխանը",
+    "ru": "Маленький принц"
+   },
+   "description": {
+    "en": "Ա. դը Սենտ - Էքզյուպերի Հեքիաթ փոքրերի և մեծերի համար 5+ Տոմսերի արժեքը՝ 1,500 - 5,500 դրամ: Տեղեկացնում ենք, որ ներկայացման մեկնարկից հետո դահլիճի դռները փակվում են և մուտքը դահլիճ խստիվ արգելևում է։ Ցավոք ուշանալու…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-26T14:00:00+04:00",
+   "hours": 2,
+   "venue": "Drama Theatre named after Hrachya Ghaplanyan",
+   "area": "kentron",
+   "price_min": 1500,
+   "price_max": 5500,
+   "url": "https://www.tomsarkgh.am/en/event/50230",
+   "type": "theater"
+  },
+  {
    "id": "t51547",
    "title": {
     "en": "Ice Show / Alen's Magical Fairy Tale | Ледовое шоу / «Волшебная сказка Алена»",
@@ -1275,63 +959,10 @@
    "hours": 2,
    "venue": "Gabriel Sundukyan National Academic Theatre",
    "area": "",
-   "price_min": 2000,
-   "price_max": 2000,
-   "url": "https://ticketon.am/en/event/minecraft-vs-brawl-stars-show",
-   "type": "theater"
-  },
-  {
-   "id": "k1877112261500",
-   "title": {
-    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
-   },
-   "description": {
-    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
-   },
-   "categories": [
-    "shows",
-    "live_music",
-    "lights"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-26T15:00:00+04:00",
-   "hours": 2,
-   "venue": "Opera Small Concert Hall",
-   "area": "",
    "price_min": 3000,
    "price_max": 3000,
-   "url": "https://ticketon.am/en/event/18771",
-   "type": "opera"
-  },
-  {
-   "id": "t52050",
-   "title": {
-    "en": "My Beloved Santa (Vardenis)",
-    "hy": "Իմ սիրելի Սանտան (Վարդենիս)",
-    "ru": "Мой любимый Санта (Варденис)"
-   },
-   "description": {
-    "en": "«Շունչ» թատրոնը գալիս է Վարդենիս Իմ սիրելի Սանտան Իսկ ի՞նչ կլինի, եթե այս տարի Ամանորը չգա… Եթե կախարդական ժամացույցը կանգ առնի՞։ Եթե Սանտան չկարողանա՞ հասնել երեխաներին։ Իսկ եթե չար Մորգանան ու նրա գոբլինները…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-26T16:00:00+04:00",
-   "hours": 2,
-   "venue": "Վարդենիսի մշակույթի պալատ",
-   "area": "",
-   "price_min": 1500,
-   "price_max": 1500,
-   "url": "https://www.tomsarkgh.am/en/event/52050",
-   "type": "for kids"
+   "url": "https://ticketon.am/en/event/minecraft-vs-brawl-stars-show",
+   "type": "theater"
   },
   {
    "id": "t47390",
@@ -1359,33 +990,6 @@
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/47390",
    "type": "classical"
-  },
-  {
-   "id": "t51896",
-   "title": {
-    "en": "We're going to Santa's workshop",
-    "hy": "Գնում ենք Սանտայի գործարան",
-    "ru": "Идем на фабрику Санты"
-   },
-   "description": {
-    "en": "Theater Location-ը և «Դպրոցական Թատրոնը» Ներկայացնում են ԳՆՈՒՄ ԵՆՔ ՍԱՆՏԱՅԻ ԳՈՐԾԱՐԱՆ Պատկերացրեք մի վայր, որտեղ ամանորյա հրաշքները ծնվում են հենց ձեր աչքի առաջ։ Theatre Location-ը ներկայացնում է մանկական ինտերակտիվ…"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-26T17:00:00+04:00",
-   "hours": 2,
-   "venue": "Artist's Union of Armenia",
-   "area": "kentron",
-   "price_min": 3000,
-   "price_max": 3000,
-   "url": "https://www.tomsarkgh.am/en/event/51896",
-   "type": "for kids"
   },
   {
    "id": "k1877412261700",
@@ -1676,32 +1280,6 @@
    "type": "clubs & pubs"
   },
   {
-   "id": "k1878012271200",
-   "title": {
-    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
-   },
-   "description": {
-    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
-   },
-   "categories": [
-    "shows",
-    "live_music",
-    "lights"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-27T12:00:00+04:00",
-   "hours": 2,
-   "venue": "Opera Small Concert Hall",
-   "area": "",
-   "price_min": 3000,
-   "price_max": 3000,
-   "url": "https://ticketon.am/en/event/18780",
-   "type": "opera"
-  },
-  {
    "id": "t52061",
    "title": {
     "en": "Beauty and the Beast / Artashat",
@@ -1712,12 +1290,11 @@
     "en": "«Գեղեցկուհին և հրեշը» Ամանորի երաժշտական ներկայացում Դեկտեմբերի 27-ին ժամը 12:30 Դեկտեմբերի 28-ին ժամը 12:00 Այս Ամանորին հրավիրում ենք ձեզ հեքիաթային ու կախարդական աշխարհ, որտեղ սերը, բարությունը և հրաշքների հանդեպ…"
    },
    "categories": [
-    "shows",
-    "learn",
     "lights"
    ],
    "company": [
-    "family"
+    "friends",
+    "date"
    ],
    "start": "2026-12-27T12:30:00+04:00",
    "hours": 2,
@@ -1726,7 +1303,33 @@
    "price_min": 2000,
    "price_max": 2000,
    "url": "https://www.tomsarkgh.am/en/event/52061",
-   "type": "for kids"
+   "type": "tale"
+  },
+  {
+   "id": "t51834",
+   "title": {
+    "en": "My dear Santa,",
+    "hy": "Իմ սիրելի Սանտան",
+    "ru": "Мой любимый Санта"
+   },
+   "description": {
+    "en": "«Շունչ» թատրոնը ներկայացնում է․ Իսկ ի՞նչ կլինի, եթե այս տարի Ամանորը չգա… Եթե կախարդական ժամացույցը կանգ առնի՞։ Եթե Սանտան չկարողանա՞ հասնել երեխաներին։ Իսկ եթե չար Մորգանան ու նրա գոբլինները կարողանա՞ն խափանել…"
+   },
+   "categories": [
+    "lights"
+   ],
+   "company": [
+    "family",
+    "friends"
+   ],
+   "start": "2026-12-27T13:00:00+04:00",
+   "hours": 2,
+   "venue": "State theatre of musical comedy after Hakob Paronyan",
+   "area": "kentron",
+   "price_min": 1500,
+   "price_max": 5000,
+   "url": "https://www.tomsarkgh.am/en/event/51834",
+   "type": "tale"
   },
   {
    "id": "k1865712271300",
@@ -1754,30 +1357,30 @@
    "type": "ballet"
   },
   {
-   "id": "k1878312271500",
+   "id": "t47299",
    "title": {
-    "en": "“ARMENIAN NEW YEAR AND CHRISTMAS”"
+    "en": "Peppi",
+    "hy": "Պեպպին",
+    "ru": "Пеппи"
    },
    "description": {
-    "en": "\"ARMENIAN NEW YEAR AND CHRISTMAS\" CONCERT-PERFORMANCE The performance \"Armenian New Year and Christmas\" brings back to life, through art, the Armenian people's traditional New Year and Christmas celebrations, with…"
+    "en": "Երկարագուլպա Պեպպին Տարիքային սահմանը՝ 6+ Մանկական հեքիաթ ներկայացում Տոմսերի արժեքը՝ 1,500 - 5,500 դրամ: Մինչև 3 տարեկան երեխաների մուտքն անվճար է։ Տեղեկացնում ենք, որ ներկայացման մեկնարկից հետո դահլիճի դռները…"
    },
    "categories": [
-    "shows",
-    "live_music",
-    "lights"
+    "shows"
    ],
    "company": [
-    "friends",
-    "date"
+    "family",
+    "friends"
    ],
-   "start": "2026-12-27T15:00:00+04:00",
+   "start": "2026-12-27T14:00:00+04:00",
    "hours": 2,
-   "venue": "Opera Small Concert Hall",
-   "area": "",
-   "price_min": 3000,
-   "price_max": 3000,
-   "url": "https://ticketon.am/en/event/18783",
-   "type": "opera"
+   "venue": "Drama Theatre named after Hrachya Ghaplanyan",
+   "area": "kentron",
+   "price_min": 1500,
+   "price_max": 5500,
+   "url": "https://www.tomsarkgh.am/en/event/47299",
+   "type": "theater"
   },
   {
    "id": "k1843112271600",
@@ -1921,9 +1524,8 @@
     "en": "@susiehunna singing jazz standards at Pulpulak on December 27 Come enjoy mesmerising vocals and amazing instrumental jazz! December 27, guests gather from 20:00 Entrance: AMD 5000 Pulpulak, 2 Arami street…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
-    "live_music"
+    "live_music",
+    "chill"
    ],
    "company": [
     "friends",
@@ -1936,7 +1538,7 @@
    "price_min": -1,
    "price_max": -1,
    "url": "https://www.tomsarkgh.am/en/event/51014",
-   "type": "clubs & pubs"
+   "type": "jazz"
   },
   {
    "id": "t52066",
@@ -1947,8 +1549,6 @@
     "en": "YEREVAN, MY LOVE | Livingston Դեկտեմբերի 27-ին Լիվինգսթոնում կկայանա երաժշտական յուրահատուկ երեկո՝ նվիրված մեր սիրելի Երևանին, նրա անկրկնելի հմայքին և հոգեհարազատ մեղեդիներին։ Երեկոյի ընթացքում կհնչեն՝ «Yerevan, My…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -1962,7 +1562,31 @@
    "price_min": 10000,
    "price_max": 10000,
    "url": "https://www.tomsarkgh.am/en/event/52066",
-   "type": "clubs & pubs"
+   "type": "concert"
+  },
+  {
+   "id": "t46835",
+   "title": {
+    "en": "Dear Santa, No Rules"
+   },
+   "description": {
+    "en": "ARM 18 + Ամրագրման նվազագույն քանակը 4 անձ (4 անձից պակասի դեպքում նստում եք բառի մոտ) Մուտքավճար՝ 10.000 դր Վայրը՝ Պարոնյան 40 Մուտքը սպորտային համազգեստով, շորտերով ու հողաթափերով արգելվում է։ Տղաների մուտքը միայն…"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-27T20:00:00+04:00",
+   "hours": 2,
+   "venue": "Stage by Seven Visions",
+   "area": "kentron",
+   "price_min": 10000,
+   "price_max": 10000,
+   "url": "https://www.tomsarkgh.am/en/event/46835",
+   "type": "concert"
   },
   {
    "id": "t46906",
@@ -2044,6 +1668,32 @@
    "type": "opera"
   },
   {
+   "id": "t50123",
+   "title": {
+    "en": "\"Polar Express\"",
+    "hy": "«Բևեռային ճեպընթաց»-ը",
+    "ru": "«Полярный экспресс»"
+   },
+   "description": {
+    "en": "«ԲԵՎԵՌԱՅԻՆ ՃԵՊԸՆԹԱՑ» Իսկ դուք հավատո՞ւմ եք հրաշքներին։ Իսկ եթե մի օր հնարավորություն ունենայիք նստելու կախարդական գնացք և ուղևորվելու դեպի Հյուսիսային բևեռ… «Բևեռային ճեպընթացը» ամանորյա հեքիաթային ներկայացում է, որը…"
+   },
+   "categories": [
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-28T11:00:00+04:00",
+   "hours": 2,
+   "venue": "State theatre of musical comedy after Hakob Paronyan",
+   "area": "kentron",
+   "price_min": 1500,
+   "price_max": 5000,
+   "url": "https://www.tomsarkgh.am/en/event/50123",
+   "type": "tale"
+  },
+  {
    "id": "t51876",
    "title": {
     "en": "Home Alone",
@@ -2080,11 +1730,11 @@
    },
    "categories": [
     "shows",
-    "learn",
     "lights"
    ],
    "company": [
-    "family"
+    "family",
+    "friends"
    ],
    "start": "2026-12-28T13:00:00+04:00",
    "hours": 2,
@@ -2093,7 +1743,7 @@
    "price_min": 5000,
    "price_max": 5000,
    "url": "https://www.tomsarkgh.am/en/event/52038",
-   "type": "for kids"
+   "type": "theater"
   },
   {
    "id": "t52016",
@@ -2119,33 +1769,6 @@
    "price_min": 8000,
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/52016",
-   "type": "for kids"
-  },
-  {
-   "id": "t51950",
-   "title": {
-    "en": "Grindella: New Year's Performance",
-    "hy": "Գրինդելլա․ Ամանորյա ներկայացում",
-    "ru": "Гринделла: Новогоднее представление"
-   },
-   "description": {
-    "en": "Տոմսերի արժեքը՝ 3000-5000 դրամ Կազմակերպիչ՝ Հեքիաթն է կանչում Սկսած 3 տարեկանից յուրաքանչյուր հանդիսատես պետք է ունենա տոմս :"
-   },
-   "categories": [
-    "shows",
-    "learn",
-    "lights"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-28T15:00:00+04:00",
-   "hours": 2,
-   "venue": "HD Arena (Մամուլի շենք)",
-   "area": "",
-   "price_min": 3000,
-   "price_max": 5000,
-   "url": "https://www.tomsarkgh.am/en/event/51950",
    "type": "for kids"
   },
   {
@@ -2291,8 +1914,6 @@
     "en": "Հին Անի Մյուզիք Հոլլ-ի բեմում՝ Արսեն և Արթուր Սաֆարյաններն են… Անմոռանալի զգացողությունների մի ամբողջ վերհուշ` լցված կիթառների թովիչ մեղեդիներով … ՈՒՇԱԴՐՈՒԹՅՈՒՆ Սեղանները միացնելու համար պարտադիր է տոմսերը գնելու…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -2306,7 +1927,7 @@
    "price_min": 6000,
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/44364",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "ksoulyshow12282030",
@@ -2381,32 +2002,6 @@
    "price_min": 3000,
    "price_max": 7000,
    "url": "https://www.tomsarkgh.am/en/event/51906",
-   "type": "for kids"
-  },
-  {
-   "id": "t52018",
-   "title": {
-    "en": "Gaming Workshop",
-    "hy": "Խաղերի արհեստանոց",
-    "ru": "Мастерская игр"
-   },
-   "description": {
-    "en": "Ձեր երեխան սիրում է խաղալ։ Իսկ եթե նա ինքը դառնա խաղի հեղինակը՞։ «Խաղերի արհեստանոց» գործնական միջողառումը 12-16 տարեկանների համար է։ Մասնակիցները մտածում են խաղի գաղափարը, հերոսին և կանոնները, ստեղծում խաղը AI-ի…"
-   },
-   "categories": [
-    "shows",
-    "learn"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2026-12-29T13:30:00+04:00",
-   "hours": 2,
-   "venue": "Woods center",
-   "area": "",
-   "price_min": 8000,
-   "price_max": 8000,
-   "url": "https://www.tomsarkgh.am/en/event/52018",
    "type": "for kids"
   },
   {
@@ -2495,8 +2090,6 @@
     "en": "Դեկտեմբերի 29 - ին Լիվինգսթոնում կկայանա բացառիկ երաժշտական երեկո՝ նվիրված հայկական երաժշտարվեստի մեծանուն վարպետներ Մարտին Վարդազարյանի, Ռոբերտ Ամիրխանյանի, Արամ Սաթյանի և Երվանդ Երզնկյանի ստեղծագործական…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -2510,7 +2103,7 @@
    "price_min": 10000,
    "price_max": 10000,
    "url": "https://www.tomsarkgh.am/en/event/52067",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "ksoulyshow12292030",
@@ -2663,32 +2256,6 @@
    "type": "concert"
   },
   {
-   "id": "t51522",
-   "title": {
-    "en": "Bridal Collection",
-    "hy": "Հարսների Հավաքական",
-    "ru": "Коллекция для невест"
-   },
-   "description": {
-    "en": "16+ Արտերկրում բնակվող հարսները SMS են ստանում, իբր իրենց սկեսրայրը մահանալուց առաջ գանձ է թաքցրել գյուղի տան բակում։ Սկեսուրի ծննդյան պատրվակով հարսները հայտնվում են Հայաստանում և... Տոմսերի արժեքը ՝ 4000-15․000…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-30T19:30:00+04:00",
-   "hours": 2,
-   "venue": "Russian drama theatre named after K. Stanislavsky",
-   "area": "kentron",
-   "price_min": 4000,
-   "price_max": 4000,
-   "url": "https://www.tomsarkgh.am/en/event/51522",
-   "type": "theater"
-  },
-  {
    "id": "t52071",
    "title": {
     "en": "La Dolce Vita | Livingston"
@@ -2697,8 +2264,6 @@
     "en": "Դեկտեմբերի 30-ին Լիվինգսթոնում կկայանա իտալական երաժշտության հմայքով, սիրով և կյանքի հանդեպ անսահման կրքով համեմված տոնական երեկո։ Երեկոյի ընթացքում կհնչեն՝ La Dolce Vita, Amor Amor, Quando, Volare, Hey Mambo, Cosa…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -2712,7 +2277,7 @@
    "price_min": 10000,
    "price_max": 10000,
    "url": "https://www.tomsarkgh.am/en/event/52071",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "t44294",
@@ -2723,8 +2288,6 @@
     "en": "Հին Անի Մյուզիք Հոլլ-ում Ֆորշն ու Դավիթ Մուշեղյանն են… Հին ու նոր մեղեդիներ, սրտից բխող խոսք և անմոռանալի հիշողություններ՝ մեկ բեմում Սայաթ-Նովա 19(Անի Պլազա հյուրանոցի հարևանությամբ) ՈՒՇԱԴՐՈՒԹՅՈՒՆ Սեղանները…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -2738,7 +2301,7 @@
    "price_min": 6000,
    "price_max": 8000,
    "url": "https://www.tomsarkgh.am/en/event/44294",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "s28fc3df912302020",
@@ -2874,8 +2437,8 @@
   {
    "id": "t52053",
    "title": {
-    "en": "New Year's Eve | Sona Rubenyan and Sargis Yeghiazarian",
-    "hy": "Ամանորյա գիշեր | Սոնա Ռուբենյան և Սարգիս Եղիազարիան",
+    "en": "New Year's Eve | Sona Rubenyan and Sargis Yeghiazaryan",
+    "hy": "Ամանորյա գիշեր | Սոնա Ռուբենյան և Սարգիս Եղիազարյան",
     "ru": "Новогодняя ночь | Сона Рубенян и Саркис Егиазарян"
    },
    "description": {
@@ -2896,6 +2459,34 @@
    "price_min": 75000,
    "price_max": 85000,
    "url": "https://www.tomsarkgh.am/en/event/52053",
+   "type": "concert"
+  },
+  {
+   "id": "t52089",
+   "title": {
+    "en": "New Year's Gala Dinner at Harsnaqar",
+    "hy": "Ամանորի Գալա ընթրիք Հարսնաքարում",
+    "ru": "Новогодний гала-ужин в «Арснакар»"
+   },
+   "description": {
+    "en": "Ամանորի ԲԱՑԱՌԻԿ, ՇՔԵՂ և ՈՒՐԱԽ տոնական ԳԱԼԱ ընթրիք ՀԱՐՍՆԱՔԱՐՈՒՄ։ Տպավորիչ համերգային ծրագիր․ Hayat Project Կարեն Բոքսյան Հայություն Բենդ DJ Համեղ հյուրասիրություն տոնական սեղանի շուրջ Welcome Drink Ճոխ և հագեցած…"
+   },
+   "categories": [
+    "live_music",
+    "dancing",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2026-12-31T22:00:00+04:00",
+   "hours": 2,
+   "venue": "Harsnaqar",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.tomsarkgh.am/en/event/52089",
    "type": "concert"
   },
   {
@@ -3064,8 +2655,6 @@
     "en": "On January 2, we’re bringing the true retro après-ski spirit to Pabló Myler, with the best music of the ‘80s and ‘90s and a special winter atmosphere. Expect retro hits, après-ski vibes, your favorite cocktails, and…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -3079,7 +2668,7 @@
    "price_min": 5000,
    "price_max": 5000,
    "url": "https://www.tomsarkgh.am/en/event/52068",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "t51807",
@@ -3108,6 +2697,31 @@
    "price_max": 30000,
    "url": "https://www.tomsarkgh.am/en/event/51807",
    "type": "opera & ballet"
+  },
+  {
+   "id": "ktmasnightthegate01021900",
+   "title": {
+    "en": "CHRISTMAS NIGHT - The Gate"
+   },
+   "description": {
+    "en": "Get ready for a magical Christmas celebration filled with music, lights, and unforgettable moments! This Christmas, leave everything behind and step into a night full of energy, positive vibes, and festive magic. Let…"
+   },
+   "categories": [
+    "live_music",
+    "lights"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-02T19:00:00+04:00",
+   "hours": 2,
+   "venue": "The Gate EVN",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/christmas-night-the-gate",
+   "type": "concert"
   },
   {
    "id": "t43263",
@@ -3243,6 +2857,34 @@
    "type": "concert"
   },
   {
+   "id": "t44328",
+   "title": {
+    "en": "Ruben Hakhverdyan",
+    "hy": "Ռուբեն Հախվերդյան",
+    "ru": "Рубен Ахвердян"
+   },
+   "description": {
+    "en": "Հին Անի Մյուզիք Հոլլ-ի բեմում՝ ՌուբենՀախվերդյանն է… Ջերմ մթնոլորտ, կենդանի երաժշտություն և նոր զգացողություններով լի երեկո… Սայաթ-Նովա 19 (Անի Պլազա հյուրանոցի հարևանությամբ) ՈՒՇԱԴՐՈՒԹՅՈՒՆ Սեղանները միացնելու համար…"
+   },
+   "categories": [
+    "dancing",
+    "food_drink",
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T20:00:00+04:00",
+   "hours": 2,
+   "venue": "Hin Ani Music Hall",
+   "area": "kentron",
+   "price_min": 6000,
+   "price_max": 8000,
+   "url": "https://www.tomsarkgh.am/en/event/44328",
+   "type": "clubs & pubs"
+  },
+  {
    "id": "k1801301071900",
    "title": {
     "en": "P. Tchaikovsky \"THE NUTCRACKER\""
@@ -3329,11 +2971,11 @@
     "en": "Հովհաննես Թումանյան/Հանս Քրիստիան Անդերսեն «Բարկանու՞մ ես» Դերերում՝ Տաթևիկ Ղազարյան Գագիկ Մադոյան Սերգեյ Թովմասյան Անդրանիկ Էթեմեզյան Հարություն Սարգսյան Հայկ Պետրոսյան «Բարկանու՞մ ես» ներկայացումը ողջ ընտանիքի…"
    },
    "categories": [
-    "shows",
-    "learn"
+    "shows"
    ],
    "company": [
-    "family"
+    "friends",
+    "date"
    ],
    "start": "2027-01-09T14:00:00+04:00",
    "hours": 2,
@@ -3342,7 +2984,7 @@
    "price_min": 1000,
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/48143",
-   "type": "for kids"
+   "type": "theater"
   },
   {
    "id": "karmonicorchestra01091600",
@@ -3372,12 +3014,14 @@
    "type": "classical"
   },
   {
-   "id": "k1801601091800",
+   "id": "t47038",
    "title": {
-    "en": "P. Tchaikovsky \"SWAN LAKE\""
+    "en": "P. Tchaikovsky \"SWAN LAKE\"",
+    "hy": "Պ.Չայկովսկի «ԿԱՐԱՊԻ ԼԻՃԸ»",
+    "ru": "П. Чайковский «ЛЕБЕДИНОЕ ОЗЕРО»"
    },
    "description": {
-    "en": "Musical Director And Conductor: Karen Durgaryan(Honored Artist of RA) Conductor: Harutyun Arzumanyan Stage balletmasters: Marius Petipa and Lev Ivanov Balletmaster for Choreographic Revision: Alexey…"
+    "en": "Երաժշտական ղեկավար և դիրիժոր՝ Կարեն Դուրգարյան/ՀՀ վաստակավոր արտիստ/ Դիրիժոր՝ Հարություն Արզումանյան Բեմադրող բալետմայստերներ՝ Մարիուս Պետիպա և Լև Իվանով Խմբագրող բալետմայստեր՝ Ալեքսեյ Ֆադեեչև/ՌԴ ժողովրդական արտիստ/…"
    },
    "categories": [
     "shows",
@@ -3389,11 +3033,11 @@
    ],
    "start": "2027-01-09T18:00:00+04:00",
    "hours": 2,
-   "venue": "Opera and Ballet Theatre",
-   "area": "",
-   "price_min": 6000,
-   "price_max": 6000,
-   "url": "https://ticketon.am/en/event/18016",
+   "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
+   "area": "kentron",
+   "price_min": 5000,
+   "price_max": 28000,
+   "url": "https://www.tomsarkgh.am/en/event/47038",
    "type": "ballet"
   },
   {
@@ -3431,8 +3075,6 @@
     "en": "Հին Անի Մյուզիք Հոլլ-ում Արփին և HayWay Band-ն են… Յուրահատուկ կատարումներ զուգակցված կենդանի նվագակցությամբ՝ ապահովելու Ձեր կատարյալ հանգիստը Սայաթ-Նովա 19(Անի Պլազա հյուրանոցի հարևանությամբ) 3D հատակագիծ՝…"
    },
    "categories": [
-    "dancing",
-    "food_drink",
     "live_music"
    ],
    "company": [
@@ -3446,7 +3088,7 @@
    "price_min": 5000,
    "price_max": 7000,
    "url": "https://www.tomsarkgh.am/en/event/44153",
-   "type": "clubs & pubs"
+   "type": "concert"
   },
   {
    "id": "kMIXCULTURENIGHT01092100",
@@ -3628,6 +3270,55 @@
    "type": "concert"
   },
   {
+   "id": "k1801901141900",
+   "title": {
+    "en": "P. Tchaikovsky \"THE NUTCRACKER\""
+   },
+   "description": {
+    "en": "Musical director and conductor: Karen Durgaryan /Honored Artist of RA / Stage balletmaster: Georgy Kovtun Set and costume designer: Vyacheslav Okunev Ballet in 2 acts, with 1 intermission Total duration : 1 hour 50…"
+   },
+   "categories": [
+    "shows",
+    "dancing"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 5000,
+   "price_max": 5000,
+   "url": "https://ticketon.am/en/event/18019",
+   "type": "ballet"
+  },
+  {
+   "id": "kningofvocalmusic01141900",
+   "title": {
+    "en": "Evening of Vocal Music"
+   },
+   "description": {
+    "en": "On January 14 at 7PM an evening of vocal music awaits you in the beautiful concert hall of Aram Khachaturian Museum! Armenian sacred and spiritual music will be performed by Anna Mayilyan Vocal Trio: Honored Artist…"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Արամ Խաչատրյանի տուն-թանգարան",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/evening-of-vocal-music",
+   "type": "concert"
+  },
+  {
    "id": "kovsoulymusichall02071900",
    "title": {
     "en": "Magamet Dzybov at Souly Music Hall"
@@ -3679,7 +3370,7 @@
  "source": {
   "name": "Tomsarkgh.am",
   "url": "https://www.tomsarkgh.am",
-  "updated": "2026-12-24T14:42+04:00"
+  "updated": "2026-12-25T14:51+04:00"
  },
  "tz": "Asia/Yerevan",
  "sources": [
