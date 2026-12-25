@@ -45,7 +45,7 @@ def dance_events(now: datetime, horizon: datetime) -> list[dict]:
                 "id": f"d{s['id']}{d.strftime('%m%d')}",
                 "title": {"en": s["title"]},
                 "description": {"en": s["description"] + " Times can change: check the organizer's page before you go."},
-                "categories": ["dancing", "learn"] if is_class else ["dancing", "live_music"],
+                "categories": ["dancing", "learn"] if is_class else ["dancing"],
                 "company": ["solo", "friends", "date"],
                 "start": start.isoformat(), "hours": s["hours"], "venue": s["venue"], "area": s["area"],
                 "price_min": s["price"][0], "price_max": s["price"][1], "url": s["url"],

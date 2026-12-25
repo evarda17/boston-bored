@@ -46,7 +46,8 @@ KEYWORDS = {
     "chill": ["meditation", "yoga", "reading", "book", "library"],
 }
 FAMILY = ["family", "families", "kids", "children", "all ages", "story time", "storytime"]
-BORING = ["office hours", "by phone", "consultation", "immigration", "tax prep", "abutters", "meeting", "hearing", "info session", "clinic", "support group",
+BORING = ["enrollment", "assistance", "de-escalation", "training", "webinar", "orientation", "application",
+          "office hours", "by phone", "consultation", "immigration", "tax prep", "abutters", "meeting", "hearing", "info session", "clinic", "support group",
           "public comment", "workshop for businesses", "certification", "zoning", "council"]
 AREA_WORDS = {
     "cambridge_somerville": ["cambridge", "somerville", "02139", "02138", "02142", "02140", "02143", "02144"],
@@ -61,10 +62,15 @@ AREA_WORDS = {
 
 
 def get(client: httpx.Client, url: str, **params) -> httpx.Response:
-    time.sleep(1.0)  # crawl delay
-    r = client.get(url, params=params, headers=HEADERS, timeout=30)
-    r.raise_for_status()
-    return r
+    for attempt in range(3):            # MIT's calendar is sometimes slow: retry before giving up
+        time.sleep(1.0 + 4 * attempt)   # crawl delay, then back off
+        try:
+            r = client.get(url, params=params, headers=HEADERS, timeout=60)
+            r.raise_for_status()
+            return r
+        except (httpx.TimeoutException, httpx.TransportError):
+            if attempt == 2:
+                raise
 
 
 def area_for(text: str) -> str:
@@ -197,13 +203,16 @@ def main() -> None:
     now = datetime.now(TZ)
     horizon = now + timedelta(days=21)
     events = []
+    previous = city.get("events", [])
     with httpx.Client(follow_redirects=True) as client:
-        for name, fn in [("MIT", mit_events), ("City of Boston", boston_gov_events)]:
+        for name, fn, prefix in [("MIT", mit_events, "m"), ("City of Boston", boston_gov_events, "b")]:
             try:
                 got = fn(client, now, horizon)
             except (httpx.HTTPError, ET.ParseError, ValueError) as err:
-                print(f"{name} skipped: {err}")
-                got = []
+                # keep yesterday's still-upcoming events from this source rather than losing them all
+                got = [e for e in previous if e.get("id", "").startswith(prefix) and "start" in e
+                       and datetime.fromisoformat(e["start"]) >= now - timedelta(hours=1)]
+                print(f"{name} failed ({err}); kept {len(got)} upcoming events from the last refresh")
             print(f"{len(got)} events from {name}")
             events += got
     dance = dance_events(now, horizon)

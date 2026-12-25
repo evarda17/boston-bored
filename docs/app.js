@@ -177,6 +177,11 @@ function textScore(e, query) {
   return hit / q.size;
 }
 
+// Dance nights are plentiful (one per studio per night), so they don't get to crowd a list
+// unless the person asked for dancing.
+const isDance = (e) => (e.type || "").startsWith("dance");
+function capOK(chosen, c, cap) { return !isDance(c.e) || chosen.filter((d) => isDance(d.e)).length < cap; }
+
 // A weekly night (same title) shows up once: its best-ranked date.
 function onePerSeries(list) {
   const seen = new Set();
@@ -190,16 +195,19 @@ function recommend(city, a, k = 5) {
   const now = new Date(), today = new Date(); today.setHours(0, 0, 0, 0);
   const tt = t();
   const query = [...a.mood.map((m) => tt.mood[m]), ...a.company.map((c) => tt.company[c]), a.text].join(" ");
-  const scored = city.events.filter((e) => passes(e, a, city, now, today)).map((e) => {
+  const scored = city.events.filter((e) => passes(e, a, city, now, today))
+    .filter((e) => !a.mood.length || a.mood.some((m) => e.categories.includes(m)))   // picked a mood? only matching ideas
+    .map((e) => {
     const mood = a.mood.length ? a.mood.filter((m) => e.categories.includes(m)).length / a.mood.length : 0.5;
     const comp = a.company.length ? (a.company.some((c) => e.company.includes(c)) ? 1 : 0) : 0.5;
     return { e, s: W.mood * mood + W.text * textScore(e, query) + W.company * comp };
   }).sort((x, y) => y.s - x.s);
   onePerSeries(scored);
-  const chosen = [];
+  const chosen = [], danceCap = a.mood.includes("dancing") ? k : 2;
   while (scored.length && chosen.length < k) {
-    let best = 0, bestVal = -Infinity;
+    let best = -1, bestVal = -Infinity;
     scored.forEach((c, i) => {
+      if (!capOK(chosen, c, danceCap) && scored.some((o) => capOK(chosen, o, danceCap))) return;
       const overlap = chosen.length ? Math.max(...chosen.map((d) => {
         const A = new Set(c.e.categories), B = new Set(d.e.categories);
         const inter = [...A].filter((x) => B.has(x)).length;
@@ -208,6 +216,7 @@ function recommend(city, a, k = 5) {
       const val = 0.8 * c.s - 0.2 * overlap;
       if (val > bestVal) { bestVal = val; best = i; }
     });
+    if (best < 0) break;
     chosen.push(scored.splice(best, 1)[0]);
   }
   return chosen.map(({ e }) => ({ e, start: eventTimes(e, today).start }));
@@ -226,8 +235,9 @@ function surprise(city, k = 3) {
   onePerSeries(pool);
   const chosen = [];
   while (pool.length && chosen.length < k) {
-    let best = 0, bestVal = -Infinity;
+    let best = -1, bestVal = -Infinity;
     pool.forEach((c, i) => {
+      if (!capOK(chosen, c, 1) && pool.some((o) => capOK(chosen, o, 1))) return;
       const overlap = chosen.length ? Math.max(...chosen.map((d) => {
         const A = new Set(c.e.categories), B = new Set(d.e.categories);
         return [...A].filter((v) => B.has(v)).length / new Set([...A, ...B]).size;
@@ -235,6 +245,7 @@ function surprise(city, k = 3) {
       const val = 0.6 * c.s - 0.4 * overlap;               // stronger variety than the quiz
       if (val > bestVal) { bestVal = val; best = i; }
     });
+    if (best < 0) break;
     chosen.push(pool.splice(best, 1)[0]);
   }
   return chosen.sort((a, b) => a.start - b.start).map(({ e, start }) => ({ e, start }));
