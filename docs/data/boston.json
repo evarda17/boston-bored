@@ -1187,13 +1187,88 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "m54718068327025",
+   "title": {
+    "en": "The “Choose To Be Human” Kickoff Event"
+   },
+   "description": {
+    "en": "The Octet Collaborative is launching a new “Choose To Be Human” initiative to help students develop wisdom, resilience, and agency in the age of AI. Please join us at the Media Lab for our kickoff event on the…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T08:30:00-05:00",
+   "hours": 5,
+   "venue": "MIT Media Lab (E14) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/choose-to-be-human-kickoff-conference",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "ddantes-sat0116",
+   "title": {
+    "en": "Dante's Salsa & Bachata"
+   },
+   "description": {
+    "en": "Beginner-friendly salsa & bachata class 9–10pm, then social dancing (salsa, bachata, merengue) until about 1am. 21+, full bar. Some Saturdays are special theme parties: check before going. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T20:40:00-05:00",
+   "hours": 4.3,
+   "venue": "Dante Alighieri Society, 41 Hampshire St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.salsavida.com/event/massachusetts/cambridge/dantes-salsa-bachata/",
+   "type": "dance social"
+  },
+  {
+   "id": "dhavana-sat0116",
+   "title": {
+    "en": "Bachata/Salsa Saturdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 9:15–10:15pm, then Boston's biggest weekly Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T21:15:00-05:00",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-25T16:12-05:00"
+  "updated": "2026-12-26T11:38-05:00"
  },
  "sources": [
   {
