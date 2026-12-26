@@ -147,3 +147,20 @@ textarea { width: 100%; margin-top: 16px; padding: 12px 14px; border-radius: 14p
 .note a { color: inherit; }
 .hidden { display: none; }
 @media (prefers-reduced-motion: reduce) { .progress > div { transition: none; } }
+
+/* Feedback: small thumbs on each ticket, a short form under the results */
+.tk-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.fb-thumbs { display: inline-flex; gap: 2px; flex: none; }
+.fb-t { border: 1.5px solid transparent; background: none; color: var(--muted); padding: 4px 6px; border-radius: 4px;
+        cursor: pointer; line-height: 0; }
+.fb-t.down svg { transform: rotate(180deg); }
+.fb-t:hover { border-color: var(--line); color: var(--ink); }
+.fb-t[aria-pressed="true"] { background: var(--band); color: var(--on-city); border-color: var(--band); }
+.fb-box { margin-top: 30px; padding: 16px 18px; border: 1.5px dashed var(--line); border-radius: 14px; background: var(--card);
+          display: grid; gap: 10px; }
+.fb-ask { margin: 0; font: 800 17px/1.2 var(--display); }
+.fb-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.fb-box textarea { margin-top: 0; min-height: 56px; }
+.fb-box .btn { justify-self: start; }
+.fb-thanks { margin: 0; color: var(--muted); font-size: 14px; }
+.fb-box :disabled { opacity: .6; cursor: default; }

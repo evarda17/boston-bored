@@ -4,7 +4,7 @@
 const T = {
   en: {
     start: ["How do you want to pick?", "Answer a few questions, or let us choose."],
-    seePrice: "Price on site", pickMood: "Tell it my mood", pickMoodHint: "Five quick questions, ideas that fit.",
+    seePrice: "Price on site", fbUp: "Good pick", fbDown: "Not for me", fbAsk: "Did this help?", fbYes: "Yes", fbNo: "Not really", fbPlaceholder: "Anything to fix or add? Optional, and anonymous.", fbSend: "Send", fbThanks: "Thanks, got it. This goes straight to the person building the app.", pickMood: "Tell it my mood", pickMoodHint: "Five quick questions, ideas that fit.",
     surprise: "Surprise me", surpriseHint: "No questions. A few good ideas for the next few days.",
     surpriseTitle: "A few ideas for you", again2: "Surprise me again",
     title: (c) => `Bored in ${c}?`,
@@ -32,7 +32,7 @@ const T = {
   },
   ru: {
     start: ["Как выбираем?", "Ответьте на пару вопросов или доверьтесь нам."],
-    seePrice: "Цена на сайте", pickMood: "По настроению", pickMoodHint: "Пять быстрых вопросов и идеи под вас.",
+    seePrice: "Цена на сайте", fbUp: "Хороший вариант", fbDown: "Не моё", fbAsk: "Было полезно?", fbYes: "Да", fbNo: "Не очень", fbPlaceholder: "Что исправить или добавить? Необязательно и анонимно.", fbSend: "Отправить", fbThanks: "Спасибо, получили. Отзыв сразу уходит автору приложения.", pickMood: "По настроению", pickMoodHint: "Пять быстрых вопросов и идеи под вас.",
     surprise: "Удивите меня", surpriseHint: "Без вопросов. Несколько хороших идей на ближайшие дни.",
     surpriseTitle: "Несколько идей для вас", again2: "Ещё варианты",
     title: (c) => `Скучно в ${c === "Бостон" ? "Бостоне" : "Ереване"}?`,
@@ -60,7 +60,7 @@ const T = {
   },
   hy: {
     start: ["Ինչպե՞ս ընտրենք", "Պատասխանիր մի քանի հարցի կամ թող մենք ընտրենք։"],
-    seePrice: "Գինը կայքում", pickMood: "Ըստ տրամադրության", pickMoodHint: "Հինգ արագ հարց և քեզ հարմար գաղափարներ։",
+    seePrice: "Գինը կայքում", fbUp: "Լավ տարբերակ է", fbDown: "Ինձ համար չէ", fbAsk: "Օգտակա՞ր էր", fbYes: "Այո", fbNo: "Ոչ այնքան", fbPlaceholder: "Ի՞նչ ուղղել կամ ավելացնել։ Պարտադիր չէ, անանուն է։", fbSend: "Ուղարկել", fbThanks: "Շնորհակալություն, ստացանք։ Կարծիքն ուղիղ գնում է հավելվածի հեղինակին։", pickMood: "Ըստ տրամադրության", pickMoodHint: "Հինգ արագ հարց և քեզ հարմար գաղափարներ։",
     surprise: "Զարմացրու ինձ", surpriseHint: "Առանց հարցերի։ Մի քանի լավ գաղափար մոտակա օրերի համար։",
     surpriseTitle: "Մի քանի գաղափար քեզ համար", again2: "Այլ տարբերակներ",
     title: (c) => `Ձանձրանո՞ւմ ես ${c === "Բոստոն" ? "Բոստոնում" : "Երևանում"}`,
@@ -386,7 +386,7 @@ function ticket(e, start, city, i) {
         <h3>${L(e.title)}</h3>
         <p class="why">${why(e, start, city, true)}</p>
         ${L(e.description) ? `<p class="desc">${L(e.description)}</p>` : ""}
-        <p class="venue">${e.venue}</p>
+        <div class="tk-foot"><p class="venue">${e.venue}</p>${thumbs(e)}</div>
       </div>
       <div class="tk-stub">
         <span class="price${price || free ? "" : " unknown"}">${price || tt.seePrice}</span>
@@ -394,6 +394,66 @@ function ticket(e, start, city, i) {
         ${e.url ? `<a class="tix" href="${e.url}" target="_blank" rel="noopener">${tt.tickets}</a>` : ""}
       </div>
     </article>`;
+}
+
+// Feedback: thumbs on each ticket, plus "Did this help?" under the results. Each response
+// is sent anonymously to a Google Form (its sheet is where feedback is read). No names,
+// no device ids: only the vote or comment and the context needed to act on it.
+const FEEDBACK = window.BORED_FEEDBACK || null;   // set in feedback-config.js
+const voted = new Map();                           // event id -> "up" | "down", this visit only
+function sendFeedback(fields) {
+  if (!FEEDBACK || !FEEDBACK.form) return false;
+  const body = new URLSearchParams();
+  const ctx = { city: state.city, lang: state.lang, path: state.surprise ? "surprise" : "mood",
+                answers: state.surprise ? "" : JSON.stringify(state.answers) };
+  for (const [k, v] of Object.entries({ ...ctx, ...fields })) if (FEEDBACK.fields[k] && v != null) body.append(FEEDBACK.fields[k], String(v).slice(0, 2000));
+  fetch(FEEDBACK.form, { method: "POST", mode: "no-cors", body }).catch(() => {});
+  return true;
+}
+const THUMB = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M2 21h3V9H2v12zm19.6-10.1c.3-.4.4-.8.4-1.3 0-1.1-.9-2-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 8 6 8.5 6 9v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.1-.5.1-.7v-1.1z"/></svg>';
+function thumbs(e) {
+  if (!FEEDBACK) return "";
+  const tt = t(), v = voted.get(e.id);
+  return `<span class="fb-thumbs" role="group" aria-label="${tt.fbAsk}">
+    <button class="fb-t" data-ev="${e.id}" data-v="up" aria-pressed="${v === "up"}" title="${tt.fbUp}" aria-label="${tt.fbUp}">${THUMB}</button>
+    <button class="fb-t down" data-ev="${e.id}" data-v="down" aria-pressed="${v === "down"}" title="${tt.fbDown}" aria-label="${tt.fbDown}">${THUMB}</button></span>`;
+}
+function feedbackBox() {
+  if (!FEEDBACK) return "";
+  const tt = t();
+  return `<form class="fb-box" id="fbBox">
+    <p class="fb-ask">${tt.fbAsk}</p>
+    <div class="fb-row" role="group" aria-label="${tt.fbAsk}">
+      <button type="button" class="chip" data-help="yes" aria-pressed="false">${tt.fbYes}</button>
+      <button type="button" class="chip" data-help="no" aria-pressed="false">${tt.fbNo}</button></div>
+    <textarea id="fbText" maxlength="1500" placeholder="${tt.fbPlaceholder}" aria-label="${tt.fbPlaceholder}"></textarea>
+    <button type="submit" class="btn primary">${tt.fbSend}</button>
+    <p class="fb-thanks hidden" role="status">${tt.fbThanks}</p></form>`;
+}
+function wireFeedback(recs) {
+  const byId = new Map(recs.map(({ e }) => [String(e.id), e]));
+  document.querySelectorAll(".fb-t").forEach((b) => b.onclick = () => {
+    const e = byId.get(b.dataset.ev); if (!e) return;
+    const v = voted.get(e.id) === b.dataset.v ? "clear" : b.dataset.v;
+    if (v === "clear") voted.delete(e.id); else voted.set(e.id, v);
+    b.parentElement.querySelectorAll(".fb-t").forEach((x) => x.setAttribute("aria-pressed", String(voted.get(e.id) === x.dataset.v)));
+    sendFeedback({ kind: "ticket", vote: v, event: `${e.id} | ${e.title.en || L(e.title)} | ${e.venue}`, tags: e.categories.join(",") });
+  });
+  const box = $("fbBox"); if (!box) return;
+  let help = "";
+  box.querySelectorAll("[data-help]").forEach((b) => b.onclick = () => {
+    help = help === b.dataset.help ? "" : b.dataset.help;
+    box.querySelectorAll("[data-help]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.help === help)));
+  });
+  box.onsubmit = (ev) => {
+    ev.preventDefault();
+    const text = $("fbText").value.trim();
+    if (!help && !text) { $("fbText").focus(); return; }
+    sendFeedback({ kind: "overall", vote: help, comment: text,
+                   event: recs.map(({ e }) => e.title.en || L(e.title)).join(" / ") });
+    box.querySelectorAll("button, textarea").forEach((x) => x.disabled = true);
+    box.querySelector(".fb-thanks").classList.remove("hidden");
+  };
 }
 
 function show(city) {
@@ -406,7 +466,9 @@ function show(city) {
     (recs.length ? `<div class="tickets">${recs.map(({ e, start }, i) => ticket(e, start, city, i)).join("")}</div>`
       : `<p class="empty">${tt.none}</p>`) +
     `<div class="nav"><button class="btn ghost" id="again">${tt.again}</button>
-      ${state.surprise ? `<button class="btn primary" id="reshuffle">${tt.again2}</button>` : ""}</div>`;
+      ${state.surprise ? `<button class="btn primary" id="reshuffle">${tt.again2}</button>` : ""}</div>` +
+    (recs.length ? feedbackBox() : "");
+  wireFeedback(recs);
   $("again").onclick = () => { state.step = -1; state.surprise = false; state.answers = EMPTY();
     res.classList.add("hidden"); $("quiz").classList.remove("hidden"); render(); };
   if ($("reshuffle")) $("reshuffle").onclick = () => { state.seed += 7; show(city); window.scrollTo({ top: 0 }); };
