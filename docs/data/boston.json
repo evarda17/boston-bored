@@ -56,56 +56,6 @@
  ],
  "events": [
   {
-   "id": "ddantes-sat1226",
-   "title": {
-    "en": "Dante's Salsa & Bachata"
-   },
-   "description": {
-    "en": "Beginner-friendly salsa & bachata class 9–10pm, then social dancing (salsa, bachata, merengue) until about 1am. 21+, full bar. Some Saturdays are special theme parties: check before going. Times can change: check the organizer's page before you go."
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-26T20:40:00-05:00",
-   "hours": 4.3,
-   "venue": "Dante Alighieri Society, 41 Hampshire St",
-   "area": "cambridge_somerville",
-   "price_min": 15,
-   "price_max": 15,
-   "url": "https://www.salsavida.com/event/massachusetts/cambridge/dantes-salsa-bachata/",
-   "type": "dance social"
-  },
-  {
-   "id": "dhavana-sat1226",
-   "title": {
-    "en": "Bachata/Salsa Saturdays at Havana Club"
-   },
-   "description": {
-    "en": "Lessons 9:15–10:15pm, then Boston's biggest weekly Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-26T21:15:00-05:00",
-   "hours": 4.75,
-   "venue": "Havana Club, 288 Green St",
-   "area": "cambridge_somerville",
-   "price_min": 15,
-   "price_max": 15,
-   "url": "https://www.havanaclubsalsa.com/",
-   "type": "dance social"
-  },
-  {
    "id": "dhavana-sun1227",
    "title": {
     "en": "Bachata Sundays at Havana Club"
@@ -479,6 +429,33 @@
    "price_max": -1,
    "url": "https://calendar.mit.edu/event/iap-workshop-brazilian-culture-through-rhythm",
    "type": "iap (independent activities period)"
+  },
+  {
+   "id": "m54886842068288",
+   "title": {
+    "en": "The Tango Experience: IAP Beginner Tango Class Series"
+   },
+   "description": {
+    "en": "All are invited to this special community IAP class series, \"The Tango Experience\". This is a new beginner tango class series on Thursday evenings in January 2027. Who is this for? People new to tango who are looking…"
+   },
+   "categories": [
+    "dancing",
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-07T19:00:00-05:00",
+   "hours": 2,
+   "venue": "Mango Studio (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 120,
+   "price_max": 120,
+   "url": "https://calendar.mit.edu/event/the-tango-experience-iap-beginner-tango-class-series-jan-2027",
+   "type": "athletics/recreation"
   },
   {
    "id": "dhavana-thu0107",
@@ -1063,6 +1040,33 @@
    "type": "iap (independent activities period)"
   },
   {
+   "id": "m54886842068288",
+   "title": {
+    "en": "The Tango Experience: IAP Beginner Tango Class Series"
+   },
+   "description": {
+    "en": "All are invited to this special community IAP class series, \"The Tango Experience\". This is a new beginner tango class series on Thursday evenings in January 2027. Who is this for? People new to tango who are looking…"
+   },
+   "categories": [
+    "dancing",
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-14T18:30:00-05:00",
+   "hours": 2,
+   "venue": "Mango Studio (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 120,
+   "price_max": 120,
+   "url": "https://calendar.mit.edu/event/the-tango-experience-iap-beginner-tango-class-series-jan-2027",
+   "type": "athletics/recreation"
+  },
+  {
    "id": "dsaborcito-barco0114",
    "title": {
     "en": "Saborcito @ El Barco: Salsa/Bachata Night"
@@ -1214,6 +1218,157 @@
    "type": "conferences/seminars/lectures"
   },
   {
+   "id": "m54482405254711",
+   "title": {
+    "en": "2027 IAP Kyudo: Art of Japanese Archery"
+   },
+   "description": {
+    "en": "Currently only taking names for WAITING LIST Kyudo, Japanese archery, means the \"way of the bow\" and is one of the three disciplines of Japanese samurai. Kyudo is based on standing Zen meditation as a means of…"
+   },
+   "categories": [
+    "outdoors",
+    "chill"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T13:00:00-05:00",
+   "hours": 4,
+   "venue": "Zesiger Sports (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 20,
+   "price_max": 20,
+   "url": "https://calendar.mit.edu/event/2027-iap-kyudo-art-of-japanese-archery",
+   "type": "athletics/recreation"
+  },
+  {
+   "id": "bresparksfranklinpark",
+   "title": {
+    "en": "حلوى سمورز في الحدائق - حديقة فرانكلين"
+   },
+   "description": {
+    "en": "انضموا إلينا كل سبتين هذا الشتاء في حديقة في منطقتكم لتناول مشروب الكاكاو الساخن، والمارشميلو المحمص، والباعة المحليين، وألعاب الحديقة، وقضاء وقت ممتع. استمتعوا بالهواء الطلق هذا الشتاء مع مشروب الكاكاو الساخن،…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T13:00:00-05:00",
+   "hours": 3,
+   "venue": "Franklin Park",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/ar/calendar/smores-parks-franklin-park",
+   "type": "city event"
+  },
+  {
+   "id": "bresparksfranklinpark",
+   "title": {
+    "en": "S&#39;mores en los parques - Parque Franklin"
+   },
+   "description": {
+    "en": "Acompáñanos cada dos sábados este invierno en un parque de tu barrio para disfrutar de una tarde de chocolate caliente, malvaviscos asados, vendedores locales, juegos al aire libre y mucha diversión. ¡Sal a disfrutar…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T13:00:00-05:00",
+   "hours": 3,
+   "venue": "Franklin Park",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/es/calendar/smores-parks-franklin-park",
+   "type": "city event"
+  },
+  {
+   "id": "bresparksfranklinpark",
+   "title": {
+    "en": "S&#39;mores nan Pak yo - Franklin Park"
+   },
+   "description": {
+    "en": "Vin jwenn nou chak de samdi sezon fredi sa a nan yon pak nan katye w la pou yon chokola cho nan apremidi, s'mores, machann lokal yo, jwèt sou gazon, ak amizman. Soti deyò ivè sa a pou bwè kèk chokola cho, achte nan…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T13:00:00-05:00",
+   "hours": 3,
+   "venue": "Franklin Park",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/ht/calendar/smores-parks-franklin-park",
+   "type": "city event"
+  },
+  {
+   "id": "bresparksfranklinpark",
+   "title": {
+    "en": "S&#39;mores ngoài trời trong công viên - Công viên Franklin"
+   },
+   "description": {
+    "en": "Hãy cùng chúng tôi tham gia vào mỗi thứ Bảy cách tuần trong mùa đông này tại một công viên gần nhà bạn để thưởng thức sôcôla nóng, kẹo dẻo nướng, các gian hàng địa phương, trò chơi ngoài trời và nhiều hoạt động vui…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-16T13:00:00-05:00",
+   "hours": 3,
+   "venue": "Franklin Park",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/vi/calendar/smores-parks-franklin-park",
+   "type": "city event"
+  },
+  {
+   "id": "m54841623183850",
+   "title": {
+    "en": "Frozen Tea"
+   },
+   "description": {
+    "en": "Our Annual Frozen Tea has sold out every year, and we’re delighted to welcome families back to MIT Endicott House for another afternoon of winter magic. Step inside the mansion for a festive afternoon tea with…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "family",
+    "friends",
+    "solo"
+   ],
+   "start": "2027-01-16T14:00:00-05:00",
+   "hours": 2,
+   "venue": "MIT Endicott House (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 4,
+   "price_max": 80,
+   "url": "https://calendar.mit.edu/event/frozen-tea",
+   "type": "community event"
+  },
+  {
    "id": "ddantes-sat0116",
    "title": {
     "en": "Dante's Salsa & Bachata"
@@ -1262,13 +1417,38 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "dhavana-sun0117",
+   "title": {
+    "en": "Bachata Sundays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 7:15–8:45pm, practice dancing until 9:45pm. 18+. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-17T19:15:00-05:00",
+   "hours": 2.5,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-26T11:38-05:00"
+  "updated": "2026-12-27T12:05-05:00"
  },
  "sources": [
   {
