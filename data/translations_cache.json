@@ -92,6 +92,10 @@
   "en": "New Year's Stop",
   "ru": "Новогодняя остановка"
  },
+ "Ամանորյա գալա ընթրիք": {
+  "en": "New Year's Gala Dinner",
+  "ru": "Новогодний гала-ужин"
+ },
  "Ամանորյա գիշեր | Սոնա Ռուբենյան և Սարգիս Եղիազարիան": {
   "en": "New Year's Eve | Sona Rubenyan and Sargis Yeghiazarian",
   "ru": "Новогодняя ночь | Сона Рубенян и Саркис Егиазарян"
@@ -115,6 +119,10 @@
  "Անտեր Ground. It’s a joke": {
   "en": "Untethered Ground. It’s a joke.",
   "ru": "Необработанная земля. Это шутка."
+ },
+ "Առյուծն ու խաղալիքը": {
+  "en": "The Lion and the Toy",
+  "ru": "Лев и игрушка"
  },
  "Արհեստական բանականություն (AI)": {
   "en": "Artificial Intelligence (AI)",
@@ -171,6 +179,10 @@
  "ԵՐԵՎԱՆ ԳԱԼԱ": {
   "en": "YEREVAN GALA",
   "ru": "ЕРЕВАН ГАЛА"
+ },
+ "Երեք խոզուկ": {
+  "en": "The Three Little Pigs",
+  "ru": "Три поросенка"
  },
  "Երկրից մինչև աստղեր": {
   "en": "From Earth to the Stars",
@@ -231,6 +243,10 @@
  "Կլաուսն ու Կլամպուսը": {
   "en": "Klaus and Krampus",
   "ru": "Клаус и Крампус"
+ },
+ "Կոկորդիլոսը": {
+  "en": "The crocodile",
+  "ru": "Крокодил"
  },
  "Համերգ նվ. Հովհաննես Չեքիջյանին": {
   "en": "Concert dedicated to Hovhannes Chekijian",
@@ -294,6 +310,10 @@
  "Ճշմարտության օրացույցը": {
   "en": "The Calendar of Truth",
   "ru": "Календарь истины"
+ },
+ "Մատնաչափիկը": {
+  "en": "The ring finger",
+  "ru": "Линейка"
  },
  "Մարտ ակումբ": {
   "en": "Fight Club",
@@ -394,6 +414,10 @@
  "ՎարչաFest Գալա Համերգ": {
   "en": "VaraFest Gala Concert",
   "ru": "Гала-концерт «ВарачФест»"
+ },
+ "Վերջին կանգառ": {
+  "en": "Last stop",
+  "ru": "Конечная остановка"
  },
  "Վիեննա Գալա": {
   "en": "Vienna Gala",
