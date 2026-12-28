@@ -56,31 +56,6 @@
  ],
  "events": [
   {
-   "id": "dhavana-sun1227",
-   "title": {
-    "en": "Bachata Sundays at Havana Club"
-   },
-   "description": {
-    "en": "Bachata lessons 7:15–8:45pm, practice dancing until 9:45pm. 18+. Times can change: check the organizer's page before you go."
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-27T19:15:00-05:00",
-   "hours": 2.5,
-   "venue": "Havana Club, 288 Green St",
-   "area": "cambridge_somerville",
-   "price_min": 15,
-   "price_max": 15,
-   "url": "https://www.havanaclubsalsa.com/",
-   "type": "dance social"
-  },
-  {
    "id": "dhavana-mon1228",
    "title": {
     "en": "Bachata Mondays at Havana Club"
@@ -281,6 +256,107 @@
    "type": "dance social"
   },
   {
+   "id": "bfitnesszumbacristian",
+   "title": {
+    "en": "Parks Fitness : Zumba avec Cristian"
+   },
+   "description": {
+    "en": "Participez à des cours de fitness GRATUITS dispensés par l'un de nos instructeurs certifiés. Ces cours sont proposés en partenariat par le Département des parcs et des loisirs de Boston et la Commission de santé…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-04T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Pino Community Center",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/fr/calendar/parks-fitness-zumba-cristian",
+   "type": "city event"
+  },
+  {
+   "id": "bfitnesszumbacristian",
+   "title": {
+    "en": "Parks Fitness: Zumba ak Cristian"
+   },
+   "description": {
+    "en": "Patisipe nan klas fizik GRATIS ke youn nan enstriktè sètifye nou yo ofri. Klas nou yo se yon patenarya ant Depatman Pak ak Lwazi Boston ak Komisyon Sante Piblik Boston. Seri a patwone pa Blue Cross Blue Shield of…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-04T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Pino Community Center",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/ht/calendar/parks-fitness-zumba-cristian",
+   "type": "city event"
+  },
+  {
+   "id": "bfitnesszumbacristian",
+   "title": {
+    "en": "Jirdhiska Beeraha: Zumba oo la socda Cristian"
+   },
+   "description": {
+    "en": "Ka qayb qaado fasallada jimicsiga ee BILAASHKA ah oo uu bixiyo mid ka mid ah macallimiintayada shahaadaysan. Fasalladayadu waa iskaashi ka dhexeeya Waaxda Beeraha iyo Madadaalada ee Boston iyo Guddiga Caafimaadka…"
+   },
+   "categories": [
+    "food_drink"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-04T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Pino Community Center",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/so/calendar/parks-fitness-zumba-cristian",
+   "type": "city event"
+  },
+  {
+   "id": "bfitnesszumbacristian",
+   "title": {
+    "en": "Parks Fitness: Zumba with Cristian"
+   },
+   "description": {
+    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
+   },
+   "categories": [
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-04T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Pino Community Center",
+   "area": "",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/parks-fitness-zumba-cristian",
+   "type": "city event"
+  },
+  {
    "id": "dhavana-mon0104",
    "title": {
     "en": "Bachata Mondays at Havana Club"
@@ -304,6 +380,158 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "bncefitnessclassjulia",
+   "title": {
+    "en": "Parks Fitness: Clase de baile fitness Bota Fogo con Julia"
+   },
+   "description": {
+    "en": "Participa en clases de fitness gratuitas impartidas por uno de nuestros instructores certificados. Estas clases son fruto de la colaboración entre el Departamento de Parques y Recreación de Boston y la Comisión de…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Jackson Mann Community Center",
+   "area": "allston_brighton",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/es/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
+   "type": "city event"
+  },
+  {
+   "id": "bncefitnessclassjulia",
+   "title": {
+    "en": "Parks Fitness: Klas Dans Bota Fogo ak Julia"
+   },
+   "description": {
+    "en": "Patisipe nan klas fizik GRATIS ke youn nan enstriktè sètifye nou yo ofri. Klas nou yo se yon patenarya ant Depatman Pak ak Lwazi Boston ak Komisyon Sante Piblik Boston. Seri a patwone pa Blue Cross Blue Shield of…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Jackson Mann Community Center",
+   "area": "allston_brighton",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/ht/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
+   "type": "city event"
+  },
+  {
+   "id": "bncefitnessclassjulia",
+   "title": {
+    "en": "Фитнес-центр Parks Fitness: танцевальный фитнес-класс Bota Fogo с Юлией."
+   },
+   "description": {
+    "en": "Примите участие в БЕСПЛАТНЫХ фитнес-классах, проводимых одним из наших сертифицированных инструкторов. Наши занятия проводятся в рамках партнерства между Департаментом парков и отдыха Бостона и Комиссией…"
+   },
+   "categories": [
+    "outdoors",
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Jackson Mann Community Center",
+   "area": "allston_brighton",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/ru/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
+   "type": "city event"
+  },
+  {
+   "id": "bncefitnessclassjulia",
+   "title": {
+    "en": "Parks Fitness: Lớp thể dục kết hợp khiêu vũ Bota Fogo với Julia"
+   },
+   "description": {
+    "en": "Hãy tham gia các lớp thể dục MIỄN PHÍ do một trong những huấn luyện viên được chứng nhận của chúng tôi hướng dẫn. Các lớp học là sự hợp tác giữa Sở Công viên và Giải trí Boston và Ủy ban Y tế Công cộng Boston. Chuỗi…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Jackson Mann Community Center",
+   "area": "allston_brighton",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/vi/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
+   "type": "city event"
+  },
+  {
+   "id": "bncefitnessclassjulia",
+   "title": {
+    "en": "Parks Fitness：Julia 的 Bota Fogo 舞蹈健身课"
+   },
+   "description": {
+    "en": "参加由我们认证教练提供的免费健身课程。我们的课程由波士顿公园与娱乐部门和波士顿公共卫生委员会合作举办，并由麻省蓝十字蓝盾保险公司赞助。 BotaFogo，意为“点燃”，是一种将舞蹈和健身完美结合的绝佳运动。与其他舞蹈健身项目类似，它包含有氧运动和一些力量训练。BotaFogo…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Jackson Mann Community Center",
+   "area": "allston_brighton",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/zh-hans/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
+   "type": "city event"
+  },
+  {
+   "id": "bncefitnessclassjulia",
+   "title": {
+    "en": "Parks Fitness: Bota Fogo Dance Fitness Class with Julia"
+   },
+   "description": {
+    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
+   },
+   "categories": [
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Jackson Mann Community Center",
+   "area": "allston_brighton",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
+   "type": "city event"
   },
   {
    "id": "dhavana-tue0105",
@@ -379,6 +607,159 @@
    "price_max": -1,
    "url": "https://calendar.mit.edu/event/mit-japan-program-ikebana-workshop",
    "type": "iap (independent activities period)"
+  },
+  {
+   "id": "bcbslinedancingangela",
+   "title": {
+    "en": "Parks Fitness : Danse en ligne BCBS avec Angela"
+   },
+   "description": {
+    "en": "Participez à des cours de fitness GRATUITS dispensés par l'un de nos instructeurs certifiés. Ces cours sont proposés en partenariat par le Département des parcs et des loisirs de Boston et la Commission de santé…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T19:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Mattahunt Community Center",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/fr/calendar/parks-fitness-bcbs-line-dancing-angela",
+   "type": "city event"
+  },
+  {
+   "id": "bcbslinedancingangela",
+   "title": {
+    "en": "Parks Fitness: Dans an liy BCBS ak Angela"
+   },
+   "description": {
+    "en": "Patisipe nan klas fizik GRATIS ke youn nan enstriktè sètifye nou yo ofri. Klas nou yo se yon patenarya ant Depatman Pak ak Lwazi Boston ak Komisyon Sante Piblik Boston. Seri a patwone pa Blue Cross Blue Shield of…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T19:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Mattahunt Community Center",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/ht/calendar/parks-fitness-bcbs-line-dancing-angela",
+   "type": "city event"
+  },
+  {
+   "id": "bcbslinedancingangela",
+   "title": {
+    "en": "Jirdhiska Beeraha: BCBS Line oo qoob ka ciyaareysa Angela"
+   },
+   "description": {
+    "en": "Ka qayb qaado fasallada jimicsiga ee BILAASHKA ah oo uu bixiyo mid ka mid ah macallimiintayada shahaadaysan. Fasalladayadu waa iskaashi ka dhexeeya Waaxda Beeraha iyo Madadaalada ee Boston iyo Guddiga Caafimaadka…"
+   },
+   "categories": [
+    "food_drink"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T19:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Mattahunt Community Center",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/so/calendar/parks-fitness-bcbs-line-dancing-angela",
+   "type": "city event"
+  },
+  {
+   "id": "bcbslinedancingangela",
+   "title": {
+    "en": "Parks Fitness：与Angela一起跳BCBS排舞"
+   },
+   "description": {
+    "en": "参加由我们认证教练提供的免费健身课程。我们的课程由波士顿公园与娱乐部门和波士顿公共卫生委员会合作举办，并由麻省蓝十字蓝盾保险公司赞助。 和波士顿节奏骑士一起踏步、跺脚、滑步吧！无需舞伴——只需带上你的活力，准备好尽情摇摆！这是健身和娱乐的完美方式。学习像“Boots on the Ground”这样风靡网络的舞步，为婚礼、烧烤和聚会做好准备！🎶✨ 点击下方链接在 Eventbrite…"
+   },
+   "categories": [
+    "outdoors"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T19:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Mattahunt Community Center",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/zh-hans/calendar/parks-fitness-bcbs-line-dancing-angela",
+   "type": "city event"
+  },
+  {
+   "id": "bcbslinedancingangela",
+   "title": {
+    "en": "Parks Fitness: BCBS Line Dancing with Angela"
+   },
+   "description": {
+    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
+   },
+   "categories": [
+    "dancing",
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T19:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Mattahunt Community Center",
+   "area": "jp_roxbury",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/parks-fitness-bcbs-line-dancing-angela",
+   "type": "city event"
+  },
+  {
+   "id": "btnessyogakarmacloned",
+   "title": {
+    "en": "Parks Fitness: Yoga con Karma - Clonado"
+   },
+   "description": {
+    "en": "Participa en clases de fitness gratuitas impartidas por uno de nuestros instructores certificados. Estas clases son fruto de la colaboración entre el Departamento de Parques y Recreación de Boston y la Comisión de…"
+   },
+   "categories": [
+    "outdoors",
+    "chill"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-07T11:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Hyde Park Community Center",
+   "area": "jp_roxbury",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.boston.gov/es/calendar/parks-fitness-yoga-karma-cloned",
+   "type": "city event"
   },
   {
    "id": "m54781419815704",
@@ -1244,106 +1625,6 @@
    "type": "athletics/recreation"
   },
   {
-   "id": "bresparksfranklinpark",
-   "title": {
-    "en": "حلوى سمورز في الحدائق - حديقة فرانكلين"
-   },
-   "description": {
-    "en": "انضموا إلينا كل سبتين هذا الشتاء في حديقة في منطقتكم لتناول مشروب الكاكاو الساخن، والمارشميلو المحمص، والباعة المحليين، وألعاب الحديقة، وقضاء وقت ممتع. استمتعوا بالهواء الطلق هذا الشتاء مع مشروب الكاكاو الساخن،…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-16T13:00:00-05:00",
-   "hours": 3,
-   "venue": "Franklin Park",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/ar/calendar/smores-parks-franklin-park",
-   "type": "city event"
-  },
-  {
-   "id": "bresparksfranklinpark",
-   "title": {
-    "en": "S&#39;mores en los parques - Parque Franklin"
-   },
-   "description": {
-    "en": "Acompáñanos cada dos sábados este invierno en un parque de tu barrio para disfrutar de una tarde de chocolate caliente, malvaviscos asados, vendedores locales, juegos al aire libre y mucha diversión. ¡Sal a disfrutar…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-16T13:00:00-05:00",
-   "hours": 3,
-   "venue": "Franklin Park",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/es/calendar/smores-parks-franklin-park",
-   "type": "city event"
-  },
-  {
-   "id": "bresparksfranklinpark",
-   "title": {
-    "en": "S&#39;mores nan Pak yo - Franklin Park"
-   },
-   "description": {
-    "en": "Vin jwenn nou chak de samdi sezon fredi sa a nan yon pak nan katye w la pou yon chokola cho nan apremidi, s'mores, machann lokal yo, jwèt sou gazon, ak amizman. Soti deyò ivè sa a pou bwè kèk chokola cho, achte nan…"
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-16T13:00:00-05:00",
-   "hours": 3,
-   "venue": "Franklin Park",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/ht/calendar/smores-parks-franklin-park",
-   "type": "city event"
-  },
-  {
-   "id": "bresparksfranklinpark",
-   "title": {
-    "en": "S&#39;mores ngoài trời trong công viên - Công viên Franklin"
-   },
-   "description": {
-    "en": "Hãy cùng chúng tôi tham gia vào mỗi thứ Bảy cách tuần trong mùa đông này tại một công viên gần nhà bạn để thưởng thức sôcôla nóng, kẹo dẻo nướng, các gian hàng địa phương, trò chơi ngoài trời và nhiều hoạt động vui…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-16T13:00:00-05:00",
-   "hours": 3,
-   "venue": "Franklin Park",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/vi/calendar/smores-parks-franklin-park",
-   "type": "city event"
-  },
-  {
    "id": "m54841623183850",
    "title": {
     "en": "Frozen Tea"
@@ -1419,6 +1700,57 @@
    "type": "dance social"
   },
   {
+   "id": "m54482405254711",
+   "title": {
+    "en": "2027 IAP Kyudo: Art of Japanese Archery"
+   },
+   "description": {
+    "en": "Currently only taking names for WAITING LIST Kyudo, Japanese archery, means the \"way of the bow\" and is one of the three disciplines of Japanese samurai. Kyudo is based on standing Zen meditation as a means of…"
+   },
+   "categories": [
+    "outdoors",
+    "chill"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-17T12:30:00-05:00",
+   "hours": 5,
+   "venue": "Zesiger Sports (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 20,
+   "price_max": 20,
+   "url": "https://calendar.mit.edu/event/2027-iap-kyudo-art-of-japanese-archery",
+   "type": "athletics/recreation"
+  },
+  {
+   "id": "m54841665715292",
+   "title": {
+    "en": "Frozen Tea"
+   },
+   "description": {
+    "en": "Our Annual Frozen Tea has sold out every year, and we’re delighted to welcome families back to MIT Endicott House for another afternoon of winter magic. Step inside the mansion for a festive afternoon tea with…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "family",
+    "friends",
+    "solo"
+   ],
+   "start": "2027-01-17T14:00:00-05:00",
+   "hours": 2,
+   "venue": "MIT Endicott House (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 4,
+   "price_max": 80,
+   "url": "https://calendar.mit.edu/event/copy-of-frozen-tea",
+   "type": "community event"
+  },
+  {
    "id": "dhavana-sun0117",
    "title": {
     "en": "Bachata Sundays at Havana Club"
@@ -1442,13 +1774,90 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "dryt-salsa-monwed0118",
+   "title": {
+    "en": "Beginner Salsa class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner salsa series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-18T19:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
+  },
+  {
+   "id": "dryt-bachata-monwed0118",
+   "title": {
+    "en": "Beginner Bachata class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner bachata series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-18T20:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
+  },
+  {
+   "id": "dhavana-mon0118",
+   "title": {
+    "en": "Bachata Mondays at Havana Club"
+   },
+   "description": {
+    "en": "Bachata lessons 8:15–9:15pm, then social dancing until midnight. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-18T20:15:00-05:00",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-27T12:05-05:00"
+  "updated": "2026-12-28T16:06-05:00"
  },
  "sources": [
   {
