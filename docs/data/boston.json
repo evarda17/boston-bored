@@ -56,31 +56,6 @@
  ],
  "events": [
   {
-   "id": "dhavana-mon1228",
-   "title": {
-    "en": "Bachata Mondays at Havana Club"
-   },
-   "description": {
-    "en": "Bachata lessons 8:15–9:15pm, then social dancing until midnight. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-28T20:15:00-05:00",
-   "hours": 3.75,
-   "venue": "Havana Club, 288 Green St",
-   "area": "cambridge_somerville",
-   "price_min": 15,
-   "price_max": 15,
-   "url": "https://www.havanaclubsalsa.com/",
-   "type": "dance social"
-  },
-  {
    "id": "dhavana-tue1229",
    "title": {
     "en": "Salsa/Bachata Tuesdays at Havana Club"
@@ -258,6 +233,32 @@
   {
    "id": "bfitnesszumbacristian",
    "title": {
+    "en": "Parks Fitness: Zumba with Cristian"
+   },
+   "description": {
+    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
+   },
+   "categories": [
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-04T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Pino Community Center",
+   "area": "",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/parks-fitness-zumba-cristian",
+   "type": "city event"
+  },
+  {
+   "id": "bfitnesszumbacristian",
+   "title": {
     "en": "Parks Fitness : Zumba avec Cristian"
    },
    "description": {
@@ -331,32 +332,6 @@
    "type": "city event"
   },
   {
-   "id": "bfitnesszumbacristian",
-   "title": {
-    "en": "Parks Fitness: Zumba with Cristian"
-   },
-   "description": {
-    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
-   },
-   "categories": [
-    "outdoors",
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-04T18:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Pino Community Center",
-   "area": "",
-   "price_min": 0,
-   "price_max": 0,
-   "url": "https://www.boston.gov/calendar/parks-fitness-zumba-cristian",
-   "type": "city event"
-  },
-  {
    "id": "dhavana-mon0104",
    "title": {
     "en": "Bachata Mondays at Havana Club"
@@ -380,6 +355,32 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "bncefitnessclassjulia",
+   "title": {
+    "en": "Parks Fitness: Bota Fogo Dance Fitness Class with Julia"
+   },
+   "description": {
+    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
+   },
+   "categories": [
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-05T18:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Jackson Mann Community Center",
+   "area": "allston_brighton",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
+   "type": "city event"
   },
   {
    "id": "bncefitnessclassjulia",
@@ -508,32 +509,6 @@
    "type": "city event"
   },
   {
-   "id": "bncefitnessclassjulia",
-   "title": {
-    "en": "Parks Fitness: Bota Fogo Dance Fitness Class with Julia"
-   },
-   "description": {
-    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
-   },
-   "categories": [
-    "outdoors",
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-05T18:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Jackson Mann Community Center",
-   "area": "allston_brighton",
-   "price_min": 0,
-   "price_max": 0,
-   "url": "https://www.boston.gov/calendar/parks-fitness-bota-fogo-dance-fitness-class-julia",
-   "type": "city event"
-  },
-  {
    "id": "dhavana-tue0105",
    "title": {
     "en": "Salsa/Bachata Tuesdays at Havana Club"
@@ -607,6 +582,33 @@
    "price_max": -1,
    "url": "https://calendar.mit.edu/event/mit-japan-program-ikebana-workshop",
    "type": "iap (independent activities period)"
+  },
+  {
+   "id": "bcbslinedancingangela",
+   "title": {
+    "en": "Parks Fitness: BCBS Line Dancing with Angela"
+   },
+   "description": {
+    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
+   },
+   "categories": [
+    "dancing",
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-06T19:00:00-05:00",
+   "hours": 1,
+   "venue": "BCYF Mattahunt Community Center",
+   "area": "jp_roxbury",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/parks-fitness-bcbs-line-dancing-angela",
+   "type": "city event"
   },
   {
    "id": "bcbslinedancingangela",
@@ -709,42 +711,16 @@
    "type": "city event"
   },
   {
-   "id": "bcbslinedancingangela",
+   "id": "brksfitnessyogaamanda",
    "title": {
-    "en": "Parks Fitness: BCBS Line Dancing with Angela"
+    "en": "Parks Fitness: Yoga with Amanda"
    },
    "description": {
     "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
    },
    "categories": [
-    "dancing",
     "outdoors",
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-06T19:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Mattahunt Community Center",
-   "area": "jp_roxbury",
-   "price_min": 0,
-   "price_max": 0,
-   "url": "https://www.boston.gov/calendar/parks-fitness-bcbs-line-dancing-angela",
-   "type": "city event"
-  },
-  {
-   "id": "btnessyogakarmacloned",
-   "title": {
-    "en": "Parks Fitness: Yoga con Karma - Clonado"
-   },
-   "description": {
-    "en": "Participa en clases de fitness gratuitas impartidas por uno de nuestros instructores certificados. Estas clases son fruto de la colaboración entre el Departamento de Parques y Recreación de Boston y la Comisión de…"
-   },
-   "categories": [
-    "outdoors",
+    "learn",
     "chill"
    ],
    "company": [
@@ -756,9 +732,9 @@
    "hours": 1,
    "venue": "BCYF Hyde Park Community Center",
    "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/es/calendar/parks-fitness-yoga-karma-cloned",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.boston.gov/calendar/parks-fitness-yoga-amanda",
    "type": "city event"
   },
   {
@@ -1851,13 +1827,113 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "m51251276953629",
+   "title": {
+    "en": "Build for Ukraine 2027 (EC.S01/EC.S11)"
+   },
+   "description": {
+    "en": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-19T10:00:00-05:00",
+   "hours": 4,
+   "venue": "Building E38 (MIT Welcome Center) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11",
+   "type": "workshops/fairs"
+  },
+  {
+   "id": "m54805737957710",
+   "title": {
+    "en": "Personal to Political: Creative Storytelling with Climate Data"
+   },
+   "description": {
+    "en": "This activity is an exploration of civic data that bridges personal experiences and open public data related to climate. We will host a series of activities that ask participants to collect, analyze, and build data…"
+   },
+   "categories": [
+    "art"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-19T10:00:00-05:00",
+   "hours": 3,
+   "venue": "W41-4101 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/personal-to-political-creative-storytelling-with-climate-data",
+   "type": "exhibits"
+  },
+  {
+   "id": "m54692079234189",
+   "title": {
+    "en": "CS3 IAP 2027 Seminar Series – Climate Models and Policy in Practice"
+   },
+   "description": {
+    "en": "Explore the fascinating intersection of climate science, modeling, and policy through this engaging two-day seminar series presented by the MIT Center for Sustainability Science and Strategy (CS3). Participants will…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-19T12:30:00-05:00",
+   "hours": 4,
+   "venue": "Building 32 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/Climate-Models-and-Policy-in-Practice",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "dhavana-tue0119",
+   "title": {
+    "en": "Salsa/Bachata Tuesdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 8:15–9:45pm, social until 11:30pm. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-19T20:15:00-05:00",
+   "hours": 3.25,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-28T16:06-05:00"
+  "updated": "2026-12-29T13:17-05:00"
  },
  "sources": [
   {
