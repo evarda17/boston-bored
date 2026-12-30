@@ -56,31 +56,6 @@
  ],
  "events": [
   {
-   "id": "dhavana-tue1229",
-   "title": {
-    "en": "Salsa/Bachata Tuesdays at Havana Club"
-   },
-   "description": {
-    "en": "Lessons 8:15–9:45pm, social until 11:30pm. 18+. Bring cash for admission. Times can change: check the organizer's page before you go."
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-29T20:15:00-05:00",
-   "hours": 3.25,
-   "venue": "Havana Club, 288 Green St",
-   "area": "cambridge_somerville",
-   "price_min": 15,
-   "price_max": 15,
-   "url": "https://www.havanaclubsalsa.com/",
-   "type": "dance social"
-  },
-  {
    "id": "dbarco-nye1231",
    "title": {
     "en": "New Year's Eve 2027 at El Barco"
@@ -582,160 +557,6 @@
    "price_max": -1,
    "url": "https://calendar.mit.edu/event/mit-japan-program-ikebana-workshop",
    "type": "iap (independent activities period)"
-  },
-  {
-   "id": "bcbslinedancingangela",
-   "title": {
-    "en": "Parks Fitness: BCBS Line Dancing with Angela"
-   },
-   "description": {
-    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
-   },
-   "categories": [
-    "dancing",
-    "outdoors",
-    "learn"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-06T19:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Mattahunt Community Center",
-   "area": "jp_roxbury",
-   "price_min": 0,
-   "price_max": 0,
-   "url": "https://www.boston.gov/calendar/parks-fitness-bcbs-line-dancing-angela",
-   "type": "city event"
-  },
-  {
-   "id": "bcbslinedancingangela",
-   "title": {
-    "en": "Parks Fitness : Danse en ligne BCBS avec Angela"
-   },
-   "description": {
-    "en": "Participez à des cours de fitness GRATUITS dispensés par l'un de nos instructeurs certifiés. Ces cours sont proposés en partenariat par le Département des parcs et des loisirs de Boston et la Commission de santé…"
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-06T19:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Mattahunt Community Center",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/fr/calendar/parks-fitness-bcbs-line-dancing-angela",
-   "type": "city event"
-  },
-  {
-   "id": "bcbslinedancingangela",
-   "title": {
-    "en": "Parks Fitness: Dans an liy BCBS ak Angela"
-   },
-   "description": {
-    "en": "Patisipe nan klas fizik GRATIS ke youn nan enstriktè sètifye nou yo ofri. Klas nou yo se yon patenarya ant Depatman Pak ak Lwazi Boston ak Komisyon Sante Piblik Boston. Seri a patwone pa Blue Cross Blue Shield of…"
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-06T19:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Mattahunt Community Center",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/ht/calendar/parks-fitness-bcbs-line-dancing-angela",
-   "type": "city event"
-  },
-  {
-   "id": "bcbslinedancingangela",
-   "title": {
-    "en": "Jirdhiska Beeraha: BCBS Line oo qoob ka ciyaareysa Angela"
-   },
-   "description": {
-    "en": "Ka qayb qaado fasallada jimicsiga ee BILAASHKA ah oo uu bixiyo mid ka mid ah macallimiintayada shahaadaysan. Fasalladayadu waa iskaashi ka dhexeeya Waaxda Beeraha iyo Madadaalada ee Boston iyo Guddiga Caafimaadka…"
-   },
-   "categories": [
-    "food_drink"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-06T19:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Mattahunt Community Center",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/so/calendar/parks-fitness-bcbs-line-dancing-angela",
-   "type": "city event"
-  },
-  {
-   "id": "bcbslinedancingangela",
-   "title": {
-    "en": "Parks Fitness：与Angela一起跳BCBS排舞"
-   },
-   "description": {
-    "en": "参加由我们认证教练提供的免费健身课程。我们的课程由波士顿公园与娱乐部门和波士顿公共卫生委员会合作举办，并由麻省蓝十字蓝盾保险公司赞助。 和波士顿节奏骑士一起踏步、跺脚、滑步吧！无需舞伴——只需带上你的活力，准备好尽情摇摆！这是健身和娱乐的完美方式。学习像“Boots on the Ground”这样风靡网络的舞步，为婚礼、烧烤和聚会做好准备！🎶✨ 点击下方链接在 Eventbrite…"
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-06T19:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Mattahunt Community Center",
-   "area": "jp_roxbury",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.boston.gov/zh-hans/calendar/parks-fitness-bcbs-line-dancing-angela",
-   "type": "city event"
-  },
-  {
-   "id": "brksfitnessyogaamanda",
-   "title": {
-    "en": "Parks Fitness: Yoga with Amanda"
-   },
-   "description": {
-    "en": "Participate in FREE fitness classes offered by one of our certified instructors. Our classes are a partnership between the Boston Parks and Recreation Department and the Boston Public Health Commission. The series is…"
-   },
-   "categories": [
-    "outdoors",
-    "learn",
-    "chill"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-07T11:00:00-05:00",
-   "hours": 1,
-   "venue": "BCYF Hyde Park Community Center",
-   "area": "jp_roxbury",
-   "price_min": 0,
-   "price_max": 0,
-   "url": "https://www.boston.gov/calendar/parks-fitness-yoga-amanda",
-   "type": "city event"
   },
   {
    "id": "m54781419815704",
@@ -1927,13 +1748,165 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "m51251276953629",
+   "title": {
+    "en": "Build for Ukraine 2027 (EC.S01/EC.S11)"
+   },
+   "description": {
+    "en": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-20T10:00:00-05:00",
+   "hours": 4,
+   "venue": "Building E38 (MIT Welcome Center) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11",
+   "type": "workshops/fairs"
+  },
+  {
+   "id": "m54805737957710",
+   "title": {
+    "en": "Personal to Political: Creative Storytelling with Climate Data"
+   },
+   "description": {
+    "en": "This activity is an exploration of civic data that bridges personal experiences and open public data related to climate. We will host a series of activities that ask participants to collect, analyze, and build data…"
+   },
+   "categories": [
+    "art"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-20T10:00:00-05:00",
+   "hours": 3,
+   "venue": "W41-4101 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/personal-to-political-creative-storytelling-with-climate-data",
+   "type": "exhibits"
+  },
+  {
+   "id": "m54666417647588",
+   "title": {
+    "en": "Disagreeing Well"
+   },
+   "description": {
+    "en": "In these polarized times, what does it mean to hold a constructive dialogue? This professional development certificate program includes four workshop sessions on \"disagreeing well,” designed to equip you with skills…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-20T11:00:00-05:00",
+   "hours": 2,
+   "venue": "Building W11 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/disagreeing-well-8296",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "m54692079234189",
+   "title": {
+    "en": "CS3 IAP 2027 Seminar Series – Climate Models and Policy in Practice"
+   },
+   "description": {
+    "en": "Explore the fascinating intersection of climate science, modeling, and policy through this engaging two-day seminar series presented by the MIT Center for Sustainability Science and Strategy (CS3). Participants will…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-20T12:30:00-05:00",
+   "hours": 4,
+   "venue": "Building 32 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/Climate-Models-and-Policy-in-Practice",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "dryt-salsa-monwed0120",
+   "title": {
+    "en": "Beginner Salsa class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner salsa series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-20T19:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
+  },
+  {
+   "id": "dryt-bachata-monwed0120",
+   "title": {
+    "en": "Beginner Bachata class at Rumba y Timbal"
+   },
+   "description": {
+    "en": "New beginner bachata series (Mon + Wed). Paid with an 8-class pass ($70) or a membership; no partner needed. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-20T20:00:00-05:00",
+   "hours": 1,
+   "venue": "Rumba y Timbal, 7 Temple St",
+   "area": "cambridge_somerville",
+   "price_min": 70,
+   "price_max": 70,
+   "url": "https://www.rumbaytimbal.com/",
+   "type": "dance class"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-29T13:17-05:00"
+  "updated": "2026-12-30T12:59-05:00"
  },
  "sources": [
   {
