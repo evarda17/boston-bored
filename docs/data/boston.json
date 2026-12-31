@@ -1850,6 +1850,31 @@
    "type": "conferences/seminars/lectures"
   },
   {
+   "id": "m54834608264124",
+   "title": {
+    "en": "Tango Night @ Lou's"
+   },
+   "description": {
+    "en": "Happy new year! Join us for an evening of Argentine tango music, dancing, and socializing at Lou’s! Please book in advance. We cap tickets to keep the floor comfortable, and last two times we sold out with a long…"
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-20T19:00:00-05:00",
+   "hours": 4,
+   "venue": "Lou's Harvard Square, Live Music Room (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 20,
+   "url": "https://calendar.mit.edu/event/tango-night-lous-jan-2027",
+   "type": "meetings/gatherings"
+  },
+  {
    "id": "dryt-salsa-monwed0120",
    "title": {
     "en": "Beginner Salsa class at Rumba y Timbal"
@@ -1900,13 +1925,114 @@
    "price_max": 70,
    "url": "https://www.rumbaytimbal.com/",
    "type": "dance class"
+  },
+  {
+   "id": "m51251276953629",
+   "title": {
+    "en": "Build for Ukraine 2027 (EC.S01/EC.S11)"
+   },
+   "description": {
+    "en": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T10:00:00-05:00",
+   "hours": 4,
+   "venue": "Building E38 (MIT Welcome Center) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11",
+   "type": "workshops/fairs"
+  },
+  {
+   "id": "m54863008514179",
+   "title": {
+    "en": "Beyond Form and Function: Future of Co-Design in the AI-World"
+   },
+   "description": {
+    "en": "If AI can turn requirements into a 3D CAD model, what does it take to lead a design team from concept to launch? Join us for a hands-on workshop to explore where designers exercise judgment when working with AI and…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T13:00:00-05:00",
+   "hours": 3,
+   "venue": "Building 1 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendar.mit.edu/event/beyond-form-and-function-future-of-co-design-in-the-ai-world",
+   "type": "conferences/seminars/lectures"
+  },
+  {
+   "id": "m54816453827430",
+   "title": {
+    "en": "Watching Good Movies with Compass"
+   },
+   "description": {
+    "en": "Come watch some good movies with Compass! Our selected films are science fiction explorations of what it means to be human. Each film screening will be followed by a discussion motivated by core Compass topics and…"
+   },
+   "categories": [
+    "chill",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T13:00:00-05:00",
+   "hours": 3,
+   "venue": "Building 4 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/watching-good-movies-with-compass",
+   "type": "iap (independent activities period)"
+  },
+  {
+   "id": "dhavana-thu0121",
+   "title": {
+    "en": "Bachata Thursdays at Havana Club"
+   },
+   "description": {
+    "en": "Lessons 8:45–9:45pm, dance party until 12:30. 21+. Bring cash for admission. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T20:45:00-05:00",
+   "hours": 3.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-30T12:59-05:00"
+  "updated": "2026-12-31T13:07-05:00"
  },
  "sources": [
   {
