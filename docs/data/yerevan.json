@@ -56,443 +56,6 @@
  ],
  "events": [
   {
-   "id": "t46147",
-   "title": {
-    "en": "Opera Ball",
-    "hy": "Opera Ball / Օպերա Բալլ",
-    "ru": "Оперный бал"
-   },
-   "description": {
-    "en": "ՕՊԵՐԱ-ԲԱԼ Դեկտեմբերի 31-ին Ժամը՝ 18:00-ին Տոմսերի արժեքը՝ 6000-25000դր Կազմակերպիչ՝ Ա.Սպենդիարյանի անվան օպերայի և բալետի ազգային ակադեմիական թատրոն ՊՈԱԿ"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T18:00:00+04:00",
-   "hours": 2,
-   "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
-   "area": "kentron",
-   "price_min": 6000,
-   "price_max": 25000,
-   "url": "https://www.tomsarkgh.am/en/event/46147",
-   "type": "opera & ballet"
-  },
-  {
-   "id": "t51806",
-   "title": {
-    "en": "New Year's Eve in the Opera Basement",
-    "hy": "Ամանորը Օպերայի նկուղում",
-    "ru": "Новый год в подвале Оперы"
-   },
-   "description": {
-    "en": "Ներկայացման մասին Ամանորը Օպերայի նկուղում • Ջազ-Ֆոլկ համերգ Վահագն Հայրապետյան եւ \"Armenian Colors\" Վահագն Հայրապետյան՝ դաշնամուր, վոկալ Ավագ Մարգարյան՝ ժող. գործիքներ Միխաիլ Ֆոմինիխ՝ կոնտրաբաս Կարեն Քոչարյան՝…"
-   },
-   "categories": [
-    "live_music",
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T20:00:00+04:00",
-   "hours": 2,
-   "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
-   "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/51806",
-   "type": "concert"
-  },
-  {
-   "id": "t52053",
-   "title": {
-    "en": "New Year's Eve | Sona Rubenyan and Sargis Yeghiazaryan",
-    "hy": "Ամանորյա գիշեր | Սոնա Ռուբենյան և Սարգիս Եղիազարյան",
-    "ru": "Новогодняя ночь | Сона Рубенян и Саркис Егиазарян"
-   },
-   "description": {
-    "en": "Տարվա ամենաշքեղ հրավառությունը՝ 00։00-ից Երեկոյի սկիզբ՝ ջութակահար Երաժշտական կատարումներ՝ •Sona Rubenyan •Sargis Yeghiazaryan •Prime Band Հաղորդավար՝ Արմեն Հայրապետյան Հյուրերի մուտքը՝ 22։00-ից։ Թող 2027-ի մեկնարկը…"
-   },
-   "categories": [
-    "live_music",
-    "lights"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T22:00:00+04:00",
-   "hours": 2,
-   "venue": "Prime hall",
-   "area": "",
-   "price_min": 75000,
-   "price_max": 85000,
-   "url": "https://www.tomsarkgh.am/en/event/52053",
-   "type": "concert"
-  },
-  {
-   "id": "t52089",
-   "title": {
-    "en": "New Year's Gala Dinner at Harsnaqar",
-    "hy": "Ամանորի Գալա ընթրիք Հարսնաքարում",
-    "ru": "Новогодний гала-ужин в «Арснакар»"
-   },
-   "description": {
-    "en": "Ամանորի ԲԱՑԱՌԻԿ, ՇՔԵՂ և ՈՒՐԱԽ տոնական ԳԱԼԱ ընթրիք ՀԱՐՍՆԱՔԱՐՈՒՄ։ Տպավորիչ համերգային ծրագիր․ Hayat Project Կարեն Բոքսյան Հայություն Բենդ DJ Համեղ հյուրասիրություն տոնական սեղանի շուրջ Welcome Drink Ճոխ և հագեցած…"
-   },
-   "categories": [
-    "food_drink",
-    "live_music",
-    "dancing"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T22:00:00+04:00",
-   "hours": 2,
-   "venue": "Harsnaqar",
-   "area": "",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/52089",
-   "type": "concert"
-  },
-  {
-   "id": "t51803",
-   "title": {
-    "en": "Festive Concert: New Year with the Stars",
-    "hy": "Տոնական համերգ. Ամանորն աստղերի հետ",
-    "ru": "Праздничный концерт. Новый год со звездами"
-   },
-   "description": {
-    "en": "ԱՄԱՆՈՐՆ ԱՍՏՂԵՐԻ ՀԵՏ ՕՊԵՐԱՅԻՆ ԹԱՏՐՈՆՈՒՄ Ամանորի անմոռանալի գիշերն Օպերային թատրոնում՝ աստղային համերգով, շքեղ պարահանդեսով եւ տոնական հյուրասիրությամբ Դեկտեմբերի 31 22։00-00:00 Օպերային թատրոնի բեմում հանդես կգան…"
-   },
-   "categories": [
-    "live_music",
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T22:00:00+04:00",
-   "hours": 2,
-   "venue": "Armenian National Academic Theatre of Opera and Ballet named after Alexander Spendiaryan",
-   "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/51803",
-   "type": "concert"
-  },
-  {
-   "id": "t52104",
-   "title": {
-    "en": "New year night 2027 at Souly"
-   },
-   "description": {
-    "en": "Ձեզ սպասվում է՝ 22:00-ից՝ տոնական գալա ընթրիք՝ տպավորիչ շոու ծրագրերով. - Հարութ Արշակյան ` The Folk Machine Show - LiliOn ` Disco Show - Mark Alex` The Parody Show - Mane Tonoyan - Karen Molitvin 23:00 - Սոնա…"
-   },
-   "categories": [
-    "live_music",
-    "dancing",
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T22:00:00+04:00",
-   "hours": 2,
-   "venue": "Souly Music Hall",
-   "area": "kentron",
-   "price_min": 150000,
-   "price_max": 150000,
-   "url": "https://www.tomsarkgh.am/en/event/52104",
-   "type": "concert"
-  },
-  {
-   "id": "t52077",
-   "title": {
-    "en": "New Year's Gala Dinner",
-    "hy": "Ամանորյա գալա ընթրիք",
-    "ru": "Новогодний гала-ужин"
-   },
-   "description": {
-    "en": "Դեկտեմբերի 31-ին O₂ Gardens Restaurant-ում Ձեզ սպասում է տոնական ու անմոռանալի ամանորյա գիշեր: Ձեզ համար պատրաստել ենք երկու տարբերակ. Տարբերակ 1 — 23.000 դրամ / անձ Կենդանի երաժշտություն բենդի կատարմամբ և DJ…"
-   },
-   "categories": [
-    "food_drink",
-    "live_music",
-    "dancing"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T22:00:00+04:00",
-   "hours": 2,
-   "venue": "O₂ Gardens Café & Restaurant",
-   "area": "",
-   "price_min": 23000,
-   "price_max": 50000,
-   "url": "https://www.tomsarkgh.am/en/event/52077",
-   "type": "concert"
-  },
-  {
-   "id": "t41683",
-   "title": {
-    "en": "Santa Claus at Your Home",
-    "hy": "Ձմեռ Պապը Ձեր Տանը",
-    "ru": "Дед Мороз у вас дома"
-   },
-   "description": {
-    "en": "Եթե Դուք ցանկանում եք, որ Ձեր երեխայի Ամանորը եւ Սուրբ Ծնունդն անցնեն հետաքրքիր եւ անմոռանալի, ապա նախօրոք գրանցվեք եւ Ձմեռ պապն ու Ձյունանուշը նվերներով * կայցելեն Ձեր բնակարան: * երկու երեխայի համար նախատեսված…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "family",
-    "friends"
-   ],
-   "start": "2026-12-31T22:30:00+04:00",
-   "hours": 2,
-   "venue": "Yerevan",
-   "area": "",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/41683",
-   "type": "tale"
-  },
-  {
-   "id": "t51943",
-   "title": {
-    "en": "The Grand Countdown 2027 | Livingston"
-   },
-   "description": {
-    "en": "Ամանորի գիշերը Լիվինգսթոնում սպասվում է տարվա հիշարժան ու տպավորիչ երեկոն։ Դեկտեմբերի 31-ին դիմավորեք 2027 թվականը՝ բարձրաճաշակ երաժշտության, բարձրակարգ սպասարկման և բարձր խոհանոցի տոնական մթնոլորտում։ The Grand…"
-   },
-   "categories": [
-    "live_music"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T22:30:00+04:00",
-   "hours": 2,
-   "venue": "«Livingston» Restaurant",
-   "area": "",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/51943",
-   "type": "concert"
-  },
-  {
-   "id": "t51841",
-   "title": {
-    "en": "New Year's Gala Dinner | Arman Hovhannisyan, Khoren Levonyan, Erik Karapetyan, Orchestra by Adana Complex",
-    "hy": "Ամանորյա Գալա ընթրիք | Արման Հովհաննիսյան , Խորեն Լևոնյան, Էրիկ Կարապետյան, Orchestra by Adana Complex",
-    "ru": "Новогодний гала-ужин | Арман Оганесян, Хорен Левонян, Эрик Карапетян, оркестр Adana Complex"
-   },
-   "description": {
-    "en": "ԱՄԱՆՈՐՅԱ ԳԱԼԱ ԸՆԹՐԻՔ Դիմավորե՛ք 2027 թվականը ADANA COMPLEX-ում։ Դեկտեմբերի 31-ին հրավիրում ենք Ձեզ ամանորյա շքեղ Գալա երեկոյի՝ լի երաժշտությամբ, տոնական ընթրիքով և անմոռանալի պահերով։ Երեկոյի երաժշտական գունապնակը…"
-   },
-   "categories": [
-    "live_music",
-    "food_drink"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T23:00:00+04:00",
-   "hours": 2,
-   "venue": "Adana Complex",
-   "area": "",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/51841",
-   "type": "concert"
-  },
-  {
-   "id": "t50808",
-   "title": {
-    "en": "Dophamin | New Year's Eve"
-   },
-   "description": {
-    "en": "Get ready for an unforgettable Sunday night! We’re bringing the ultimate vibes to the stage with Dophamin. Join us for a live performance that’s all about high energy, incredible vocals, and pure musical magic.…"
-   },
-   "categories": [
-    "shows",
-    "live_music"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T23:00:00+04:00",
-   "hours": 2,
-   "venue": "Kami music club",
-   "area": "kentron",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/50808",
-   "type": "clubs & pubs"
-  },
-  {
-   "id": "t52063",
-   "title": {
-    "en": "New year club night"
-   },
-   "description": {
-    "en": "2026 OUT. 2027 IN. Start the night at home on Dec 31. At 01:00 AM on Jan 1, we meet at Bak75 for a proper New Year ClubNight Late-night Christmas energy till morning DATE: 01.01.2027 (New Year Night) START: 01:00 AM…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-01T01:00:00+04:00",
-   "hours": 2,
-   "venue": "BAK75",
-   "area": "kentron",
-   "price_min": 4000,
-   "price_max": 4000,
-   "url": "https://www.tomsarkgh.am/en/event/52063",
-   "type": "clubs & pubs"
-  },
-  {
-   "id": "kbak75newyear202701010100",
-   "title": {
-    "en": "2026 OUT. 2027 IN. | BAK75"
-   },
-   "description": {
-    "en": "2026 OUT. 2027 IN. Start the night at home on Dec 31. At 01:00 AM on Jan 1, we meet at Bak75 for a proper New Year ClubNight Late-night Christmas energy till morning DATE: 01.01.2027 (New Year Night) START: 01:00 AM…"
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-01T01:00:00+04:00",
-   "hours": 2,
-   "venue": "Bak 75",
-   "area": "",
-   "price_min": 4000,
-   "price_max": 4000,
-   "url": "https://ticketon.am/en/event/bak-75-new-year-2027",
-   "type": "clubs"
-  },
-  {
-   "id": "t52064",
-   "title": {
-    "en": "New Year's Traveling Theater",
-    "hy": "Ամանորյա շարժական թատրոն",
-    "ru": "Новогодний передвижной театр"
-   },
-   "description": {
-    "en": "ԱՄԱՆՈՐՅԱ ՏԻԿՆԻԿԱՅԻՆ ՆԵՐԿԱՅԱՑՈՒՄՆԵՐ՝ MIMI ՍՏՈւԴԻԱՅԻՑ Mimi ստուդիան առաջարկում է ամանորյա ինտերակտիվ, զվարճալի, երաժշտական և ուսուցողական տիկնիկային ներկայացումներ՝ Ձեր նախընտրած վայրում։ Ներկայացումները կարող են…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2027-01-01T12:00:00+04:00",
-   "hours": 2,
-   "venue": "Yerevan",
-   "area": "",
-   "price_min": 55000,
-   "price_max": 55000,
-   "url": "https://www.tomsarkgh.am/en/event/52064",
-   "type": "puppetry"
-  },
-  {
-   "id": "k1461401011416",
-   "title": {
-    "en": "TEST"
-   },
-   "description": {
-    "en": "Photo and video Share"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-01T14:16:00+04:00",
-   "hours": 2,
-   "venue": "ARI standup club",
-   "area": "",
-   "price_min": 113,
-   "price_max": 113,
-   "url": "https://ticketon.am/en/event/14614",
-   "type": "stand up"
-  },
-  {
-   "id": "k1119701011600",
-   "title": {
-    "en": "test"
-   },
-   "description": {
-    "en": "Թեստային միջոցառում վայրը ՝ Համալիր Վայրը ՝ STOP CLUB Photo and video Share"
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-01T16:00:00+04:00",
-   "hours": 2,
-   "venue": "Karen Demirtchian Sport/Concert Complex",
-   "area": "",
-   "price_min": 100,
-   "price_max": 100,
-   "url": "https://ticketon.am/en/event/11197",
-   "type": "clubs"
-  },
-  {
-   "id": "t51965",
-   "title": {
-    "en": "Santa Claus' House / Дом Деда Мороза",
-    "hy": "Ձմեռ Պապի Տուն / Дом Деда Мороза",
-    "ru": "Дом Деда Мороза"
-   },
-   "description": {
-    "en": "ՁՄԵՌ ՊԱՊԻ ՏՈՒՆ ԲԱՐԻ ԳԱԼՈՒՍՏ ՁՄԵՌ ՊԱՊԻ ՏՈՒՆ։ 1,5 ժամ տևողությամբ յուրահատուկ ամանորյա շոու երեխաների համար՝ Երևանում։ Հեքիաթով ու հրաշքներով լի ծրագիր՝ Հրաշագործներ թիմի կողմից։ ՁԵԶ ՍՊԱՍՈՒՄ ԵՆ՝ Քվեստ-էքսկուրսիա Ձմեռ…"
-   },
-   "categories": [
-    "shows"
-   ],
-   "company": [
-    "family"
-   ],
-   "start": "2027-01-02T11:00:00+04:00",
-   "hours": 2,
-   "venue": "Victory Park",
-   "area": "",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.tomsarkgh.am/en/event/51965",
-   "type": "for kids"
-  },
-  {
    "id": "t51858",
    "title": {
     "en": "Santa 911",
@@ -515,6 +78,57 @@
    "price_min": 1500,
    "price_max": 4000,
    "url": "https://www.tomsarkgh.am/en/event/51858",
+   "type": "puppetry"
+  },
+  {
+   "id": "t41683",
+   "title": {
+    "en": "Santa Claus at Your Home",
+    "hy": "Ձմեռ Պապը Ձեր Տանը",
+    "ru": "Дед Мороз у вас дома"
+   },
+   "description": {
+    "en": "Եթե Դուք ցանկանում եք, որ Ձեր երեխայի Ամանորը եւ Սուրբ Ծնունդն անցնեն հետաքրքիր եւ անմոռանալի, ապա նախօրոք գրանցվեք եւ Ձմեռ պապն ու Ձյունանուշը նվերներով * կայցելեն Ձեր բնակարան: * երկու երեխայի համար նախատեսված…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "family",
+    "friends"
+   ],
+   "start": "2027-01-02T12:00:00+04:00",
+   "hours": 2,
+   "venue": "Yerevan",
+   "area": "",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://www.tomsarkgh.am/en/event/41683",
+   "type": "tale"
+  },
+  {
+   "id": "t52064",
+   "title": {
+    "en": "New Year's Traveling Theater",
+    "hy": "Ամանորյա շարժական թատրոն",
+    "ru": "Новогодний передвижной театр"
+   },
+   "description": {
+    "en": "ԱՄԱՆՈՐՅԱ ՏԻԿՆԻԿԱՅԻՆ ՆԵՐԿԱՅԱՑՈՒՄՆԵՐ՝ MIMI ՍՏՈւԴԻԱՅԻՑ Mimi ստուդիան առաջարկում է ամանորյա ինտերակտիվ, զվարճալի, երաժշտական և ուսուցողական տիկնիկային ներկայացումներ՝ Ձեր նախընտրած վայրում։ Ներկայացումները կարող են…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "family"
+   ],
+   "start": "2027-01-02T12:00:00+04:00",
+   "hours": 2,
+   "venue": "Yerevan",
+   "area": "",
+   "price_min": 55000,
+   "price_max": 55000,
+   "url": "https://www.tomsarkgh.am/en/event/52064",
    "type": "puppetry"
   },
   {
@@ -743,30 +357,6 @@
    "price_max": 3000,
    "url": "https://www.tomsarkgh.am/en/event/52106",
    "type": "clubs & pubs"
-  },
-  {
-   "id": "kevanparisnewyork01022000",
-   "title": {
-    "en": "Yerevan - Paris - New York | Livingston"
-   },
-   "description": {
-    "en": "Հունվարի 2-ին Լիվինգսթոնում ձեզ սպասվում է յուրահատուկ երաժշտական ճանապարհորդություն երեք քաղաքներով, երեք մշակույթներով և երեք տարբեր տրամադրություններով։ Երևանյան հարազատ մեղեդիները՝ «Զբոսանք Երևանով», Փարիզի…"
-   },
-   "categories": [
-    "outdoors"
-   ],
-   "company": [
-    "friends",
-    "date"
-   ],
-   "start": "2027-01-02T20:00:00+04:00",
-   "hours": 2,
-   "venue": "Livingston Restaurant",
-   "area": "",
-   "price_min": 10000,
-   "price_max": 10000,
-   "url": "https://ticketon.am/en/event/yerevan-paris-new-york",
-   "type": "other"
   },
   {
    "id": "t50123",
@@ -1727,8 +1317,8 @@
    "hours": 2,
    "venue": "Karen Demirtchian Sport/Concert Complex",
    "area": "",
-   "price_min": 35000,
-   "price_max": 35000,
+   "price_min": 25000,
+   "price_max": 25000,
    "url": "https://ticketon.am/en/event/thomas-anders-yerevan",
    "type": "concert"
   },
@@ -2416,6 +2006,80 @@
    "type": "ballet"
   },
   {
+   "id": "k1825701211900",
+   "title": {
+    "en": "G. Verdi “Traviata”"
+   },
+   "description": {
+    "en": "Musical director and conductor: Vardan Grigoryan Stage director: Gegham Grigoryan /People’s Artist of RA and RL/ Restoration: Irkin Gabitov /Honored Art Worker of RF/ Set designer: Avetis Barseghyan /Honored Painter…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T19:00:00+04:00",
+   "hours": 2,
+   "venue": "Opera and Ballet Theatre",
+   "area": "",
+   "price_min": 3000,
+   "price_max": 3000,
+   "url": "https://ticketon.am/en/event/18257",
+   "type": "ballet"
+  },
+  {
+   "id": "t47682",
+   "title": {
+    "en": "Flowers for Algernon",
+    "hy": "Ծաղիկներ Էլջերնոնի համար",
+    "ru": "Цветы для Элджернона"
+   },
+   "description": {
+    "en": "ԾԱՂԻԿՆԵՐ ԷԼՋԵՐՆՈՆԻ ՀԱՄԱՐ Պարոնյան թատրոնի փոքր բեմ՝ «Երվանդ Ղազանչյան» թատերասրահ Հեղինակ՝ Դենիել Քիզ Բեմադրություն և բեմականացում՝ Սամսոն Մովսեսյան Նկարիչ՝ Աննա Գրիգորյան Դերերում՝ Արման Սիմիկյան, Մարիամ Ղազանչյան,…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T20:00:00+04:00",
+   "hours": 2,
+   "venue": "State theatre of musical comedy after Hakob Paronyan",
+   "area": "kentron",
+   "price_min": 4000,
+   "price_max": 4000,
+   "url": "https://www.tomsarkgh.am/en/event/47682",
+   "type": "theater"
+  },
+  {
+   "id": "t45151",
+   "title": {
+    "en": "Nemra / Hin Ani Music Hall"
+   },
+   "description": {
+    "en": "Հին Անի Մյուզիք Հոլլ-ի բեմում՝ Nemra Band-ն է… Հունվարի 21 | 20:00 Մթնոլորտ, որտեղ յուրաքանչյուր նոտա դառնում է հիշողություն, իսկ երեկոն՝ առանձնահատուկ Տոմսերի արժեքներն են 9000 և 12.000 և 14.000դրամ: ՈՒՇԱԴՐՈՒԹՅՈՒՆ…"
+   },
+   "categories": [
+    "live_music"
+   ],
+   "company": [
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T20:00:00+04:00",
+   "hours": 2,
+   "venue": "Hin Ani Music Hall",
+   "area": "kentron",
+   "price_min": 9000,
+   "price_max": 14000,
+   "url": "https://www.tomsarkgh.am/en/event/45151",
+   "type": "concert"
+  },
+  {
    "id": "kovsoulymusichall02071900",
    "title": {
     "en": "Magamet Dzybov at Souly Music Hall"
@@ -2467,7 +2131,7 @@
  "source": {
   "name": "Tomsarkgh.am",
   "url": "https://www.tomsarkgh.am",
-  "updated": "2026-12-31T15:17+04:00"
+  "updated": "2027-01-01T15:28+04:00"
  },
  "tz": "Asia/Yerevan",
  "sources": [
