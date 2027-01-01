@@ -56,31 +56,6 @@
  ],
  "events": [
   {
-   "id": "dbarco-nye1231",
-   "title": {
-    "en": "New Year's Eve 2027 at El Barco"
-   },
-   "description": {
-    "en": "New Year's Eve party with music and dancing, 9pm–2am. Ticket prices are on the event page. Times can change: check the organizer's page before you go."
-   },
-   "categories": [
-    "dancing"
-   ],
-   "company": [
-    "solo",
-    "friends",
-    "date"
-   ],
-   "start": "2026-12-31T21:00:00-05:00",
-   "hours": 5,
-   "venue": "El Barco, 50 Dalton St",
-   "area": "downtown_backbay",
-   "price_min": -1,
-   "price_max": -1,
-   "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-el-barco-tickets-2004929861186",
-   "type": "dance social"
-  },
-  {
    "id": "bbeginningboston",
    "title": {
     "en": "Beginning Boston"
@@ -2003,6 +1978,133 @@
    "type": "iap (independent activities period)"
   },
   {
+   "id": "m54781419815704",
+   "title": {
+    "en": "Touch as a medium: From tactile graphics to haptic art"
+   },
+   "description": {
+    "en": "Tactile graphics encompass a wide range of touch-based experiences, from raised-line drawings and 3-D clay models to textured materials and digitally rendered haptic experiences. While tactile graphics have…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T14:00:00-05:00",
+   "hours": 3,
+   "venue": "Building W41 (MET Warehouse) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/touch-as-a-medium-from-tactile-graphics-to-haptic-art",
+   "type": "iap (independent activities period)"
+  },
+  {
+   "id": "m54735904440136",
+   "title": {
+    "en": "SWAP: Warm Clothing Exchange"
+   },
+   "description": {
+    "en": "Free and open to all! Registration is recommended. Please note that capacity is limited; space is available on a first come, first served basis regardless of registration. Refresh your winter wardrobe with a warm…"
+   },
+   "categories": [
+    "shows"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T16:00:00-05:00",
+   "hours": 2,
+   "venue": "Building E38 (MIT Welcome Center) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendar.mit.edu/event/swap-warm-clothing-exchange-5339",
+   "type": "community event"
+  },
+  {
+   "id": "m54789524950734",
+   "title": {
+    "en": "IAP Workshop: Brazilian Culture Through Rhythm"
+   },
+   "description": {
+    "en": "This hands-on class will use percussion and movement to explore some of Brazil’s influential Native Brazilian and Afro-Brazilian cultural traditions with contemporary percussionist and educator Marcus Santos.…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T17:00:00-05:00",
+   "hours": 2,
+   "venue": "Building 4 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/iap-workshop-brazilian-culture-through-rhythm",
+   "type": "iap (independent activities period)"
+  },
+  {
+   "id": "m54799237719245",
+   "title": {
+    "en": "Public Television Changed My Life Forever and The MIT President Who Made It Happen"
+   },
+   "description": {
+    "en": "This talk will show us how MIT’s 10th President James R. Killian helped to create PBS and NPR. Find out when WGBH really started at MIT and why James Killian became associated with the cast of ZOOM. Parallel to this…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T19:00:00-05:00",
+   "hours": 1,
+   "venue": "34-101 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/public-television-changed-my-life-forever-and-the-mit-president-who-made-it-happen",
+   "type": "iap (independent activities period)"
+  },
+  {
+   "id": "m54886842068288",
+   "title": {
+    "en": "The Tango Experience: IAP Beginner Tango Class Series"
+   },
+   "description": {
+    "en": "All are invited to this special community IAP class series, \"The Tango Experience\". This is a new beginner tango class series on Thursday evenings in January 2027. Who is this for? People new to tango who are looking…"
+   },
+   "categories": [
+    "dancing",
+    "outdoors",
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-21T19:00:00-05:00",
+   "hours": 2,
+   "venue": "Mango Studio (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": 120,
+   "price_max": 120,
+   "url": "https://calendar.mit.edu/event/the-tango-experience-iap-beginner-tango-class-series-jan-2027",
+   "type": "athletics/recreation"
+  },
+  {
    "id": "dhavana-thu0121",
    "title": {
     "en": "Bachata Thursdays at Havana Club"
@@ -2026,13 +2128,88 @@
    "price_max": 15,
    "url": "https://www.havanaclubsalsa.com/",
    "type": "dance social"
+  },
+  {
+   "id": "m51251276953629",
+   "title": {
+    "en": "Build for Ukraine 2027 (EC.S01/EC.S11)"
+   },
+   "description": {
+    "en": "Build for Ukraine Join us for a jproject-based course to work with organizational and institutional stakeholders and end-users to analyze challenges and develop solutions for Ukraine. All those interested in…"
+   },
+   "categories": [
+    "learn"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-22T10:00:00-05:00",
+   "hours": 4,
+   "venue": "Building E38 (MIT Welcome Center) (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/build-for-ukraine-2026-ecs01ecs11",
+   "type": "workshops/fairs"
+  },
+  {
+   "id": "m54805737957710",
+   "title": {
+    "en": "Personal to Political: Creative Storytelling with Climate Data"
+   },
+   "description": {
+    "en": "This activity is an exploration of civic data that bridges personal experiences and open public data related to climate. We will host a series of activities that ask participants to collect, analyze, and build data…"
+   },
+   "categories": [
+    "art"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-22T10:00:00-05:00",
+   "hours": 3,
+   "venue": "W41-4101 (MIT)",
+   "area": "cambridge_somerville",
+   "price_min": -1,
+   "price_max": -1,
+   "url": "https://calendar.mit.edu/event/personal-to-political-creative-storytelling-with-climate-data",
+   "type": "exhibits"
+  },
+  {
+   "id": "dhavana-fri0122",
+   "title": {
+    "en": "Friday Night Bachata/Salsa at Havana Club"
+   },
+   "description": {
+    "en": "Beginner and intermediate lessons 9:15–10:15pm, then a big Latin dance party until 2am. 21+. Bring cash. Times can change: check the organizer's page before you go."
+   },
+   "categories": [
+    "dancing"
+   ],
+   "company": [
+    "solo",
+    "friends",
+    "date"
+   ],
+   "start": "2027-01-22T21:15:00-05:00",
+   "hours": 4.75,
+   "venue": "Havana Club, 288 Green St",
+   "area": "cambridge_somerville",
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://www.havanaclubsalsa.com/",
+   "type": "dance social"
   }
  ],
  "tz": "America/New_York",
  "source": {
   "name": "MIT Events, City of Boston",
   "url": "https://calendar.mit.edu",
-  "updated": "2026-12-31T13:07-05:00"
+  "updated": "2027-01-01T13:29-05:00"
  },
  "sources": [
   {
